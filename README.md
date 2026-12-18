@@ -13,8 +13,35 @@ range and a chance that the grid will be stressed.
 | `cmd/collector`, `internal/` | Go collector: pulls EIA, Open-Meteo and ERCOT data into PostgreSQL |
 | `db/migrations` | SQL schema (applied by `collector migrate`) |
 | `data/raw` | Every raw API response, gzipped (gitignored) |
+| `dbt/` | Clean tables and data tests (`staging` views, `marts` tables) |
+| `models/R` | Baselines (`01_baselines.R`) and the forecast starter (`02_forecast_starter.R`) |
+| `outputs/` | Scored results (CSV) |
+| `scripts/make_holidays.py` | Regenerates `dbt/seeds/holidays.csv` |
 
-Coming next: `dbt/` (clean hourly tables), `models/` (R), `api/` (Go), `dashboard/` (Tableau).
+Coming next: `api/` (Go), `dashboard/` (Tableau).
+
+## Cleaning and modeling
+
+```sh
+cd dbt && ../.venv/bin/dbt build && cd ..   # build tables + run all data tests
+Rscript models/R/01_baselines.R             # baseline and ERCOT errors
+Rscript models/R/02_forecast_starter.R      # your model, scored on 2024 validation
+```
+
+`marts.fct_daily_features` has one row per Central date: the actual peak plus only
+features known at ~10:00 Central the day before (day1 weather forecasts, demand
+through D-2, calendar and holidays). A dbt test checks the lagged demand never comes
+from D-1 or D.
+
+## Baseline results (daily peak, 2022-2025)
+
+| Forecast | Avg error | % error | Bias |
+|---|---|---|---|
+| ERCOT day-ahead | 1,529 MW | 2.6% | +723 MW |
+| Same hour yesterday | 2,863 MW | 4.9% | ~0 |
+| Same hour last week | 5,559 MW | 9.5% | ~0 |
+
+Details by year, season and normal vs extreme days are in `outputs/baselines/`.
 
 ## Setup
 

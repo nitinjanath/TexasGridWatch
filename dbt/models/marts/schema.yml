@@ -19,3 +19,12 @@ models:
           - accepted_values:
               arguments:
                 values: [9]
+  - name: fct_daily_features
+    description: >
+      One row per Central local date with the actual peak (target) and only features known
+      at ~10:00 Central the day before: day1 weather forecasts, demand through D-2, calendar.
+    columns:
+      - name: local_date
+        data_tests: [unique, not_null]
+      - name: peak_mw
+        data_tests: [not_null]
