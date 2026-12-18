@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Runs scripts/daily.sh every day at 9:30 local time (set your Mac to Central time,
+     or adjust the hour). Install: see README, "Go live". If the Mac is asleep at
+     9:30, launchd runs the job when it wakes. -->
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.gridwatch.daily</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>REPO_PATH/scripts/daily.sh</string>
+    </array>
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>9</integer>
+        <key>Minute</key>
+        <integer>30</integer>
+    </dict>
+    <key>StandardOutPath</key>
+    <string>REPO_PATH/logs/launchd.out</string>
+    <key>StandardErrorPath</key>
+    <string>REPO_PATH/logs/launchd.err</string>
+</dict>
+</plist>

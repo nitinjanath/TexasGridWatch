@@ -20,7 +20,8 @@ range and a chance that the grid will be stressed.
 
 | `dashboard/` | CSVs for Tableau Public and a build guide (`dashboard/README.md`) |
 
-Coming next: daily live forecasts and the `api/` (Go).
+| `cmd/api`, `internal/api` | Go API (read-only JSON + CSV downloads) |
+| `scripts/daily.sh` | The daily run: collect, test, forecast tomorrow, monitor |
 
 ## Cleaning and modeling
 
@@ -118,6 +119,39 @@ by a model refit on earlier data only (1,069 days, 45 stress days).
 - 2025 has 3 stress days, too few to judge. At the $1,000 threshold: skill 0.197, AUC 0.84.
 - 2026 (second holdout, 6 stress days): the recent-stress model again beats weather-only
   (Brier skill 0.132 vs 0.069, AUC 0.76).
+
+## Go live
+
+```sh
+./scripts/daily.sh                   # collect -> dbt build + tests -> forecast tomorrow -> drift check
+go build -o bin/api ./cmd/api && ./bin/api   # http://localhost:8080
+```
+
+- `models/R/07_forecast_tomorrow.R` refits on every known day and saves tomorrow's peak,
+  80% range and stress chance to `forecasts.daily_forecast`. The database **rejects a
+  forecast issued after its day has started and blocks any edit or delete**; the first
+  forecast issued for a day is the official one (`forecasts.official`).
+- dbt scores each official forecast once its day is over (`marts.fct_live_scores`) and
+  `marts.fct_live_monitor` flags drift over the last 28 scored days.
+- If a run is missed, the next one fills the data gap (10-day lookback); the missed day
+  simply has no official forecast.
+
+API:
+
+| Endpoint | Returns |
+|---|---|
+| `GET /v1/forecast/latest`, `GET /v1/forecast/{YYYY-MM-DD}` | Official forecast, range, stress chance, inputs |
+| `GET /v1/scores?from=&to=` | Live forecasts vs actual and ERCOT (default last 30 days) |
+| `GET /v1/status` | Drift check |
+| `GET /v1/downloads`, `GET /v1/downloads/{file}.csv` | Out-of-sample history for download |
+
+Schedule it every morning (macOS):
+
+```sh
+sed "s#REPO_PATH#$PWD#g" scripts/com.gridwatch.daily.plist > ~/Library/LaunchAgents/com.gridwatch.daily.plist
+launchctl load ~/Library/LaunchAgents/com.gridwatch.daily.plist
+# remove: launchctl unload ~/Library/LaunchAgents/com.gridwatch.daily.plist
+```
 
 ## Known data limits
 

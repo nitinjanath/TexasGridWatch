@@ -14,3 +14,8 @@ sources:
   - name: ref
     tables:
       - name: locations
+  - name: forecasts
+    description: Live forecasts written by models/R/07_forecast_tomorrow.R (append-only).
+    tables:
+      - name: official
+        description: First forecast issued for each target date.

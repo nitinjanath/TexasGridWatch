@@ -36,3 +36,9 @@ models:
           - accepted_values:
               arguments:
                 values: [23, 24, 25]
+  - name: fct_live_scores
+    columns:
+      - name: local_date
+        data_tests: [unique, not_null]
+  - name: fct_live_monitor
+    description: One row; drift status over the last 28 scored live forecasts.
