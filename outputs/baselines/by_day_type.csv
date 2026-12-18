@@ -1,0 +1,7 @@
+day_type,forecast,days,mae_mw,mape_pct,rmse_mw,bias_mw,worst_mw
+extreme (top 5% of year),same_hour_yesterday,76,1038.6,1.3,1594.8,-739.9,5420
+extreme (top 5% of year),ercot,76,1192.4,1.5,1394.3,710.7,2891
+extreme (top 5% of year),same_hour_last_week,76,2395.7,3,3291,-2239.2,10877
+normal,ercot,1382,1547.4,2.6,2115.2,723.9,10518
+normal,same_hour_yesterday,1384,2963.4,5.1,4108.8,31.1,20926
+normal,same_hour_last_week,1378,5733.6,9.9,7729.1,93.7,32164

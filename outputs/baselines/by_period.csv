@@ -1,0 +1,7 @@
+period,forecast,days,mae_mw,mape_pct,rmse_mw,bias_mw,worst_mw
+test (2025+),ercot,362,1613.1,2.5,2153.3,901.3,9765
+test (2025+),same_hour_yesterday,364,3002.7,4.8,4088.1,-31.4,14303
+test (2025+),same_hour_last_week,364,5731.1,9.3,7799,-157.1,32164
+train (before 2025),ercot,1096,1501.1,2.6,2060.4,664.4,10518
+train (before 2025),same_hour_yesterday,1096,2816.9,5,3993,-1.6,20926
+train (before 2025),same_hour_last_week,1090,5501.7,9.6,7481.1,14.8,31598

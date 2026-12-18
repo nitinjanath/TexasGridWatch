@@ -1,0 +1,1461 @@
+local_date,n_hours,actual,same_hour_yesterday,same_hour_last_week,ercot,year,month,season,period,day_type
+2022-01-01,24,46108,46427,NA,41980,2022,1,winter (Dec-Feb),train (before 2025),normal
+2022-01-02,24,52453,46108,NA,51860,2022,1,winter (Dec-Feb),train (before 2025),normal
+2022-01-03,24,57624,52453,NA,60591,2022,1,winter (Dec-Feb),train (before 2025),normal
+2022-01-04,24,53674,57624,NA,55194,2022,1,winter (Dec-Feb),train (before 2025),normal
+2022-01-05,24,46898,53674,NA,46194,2022,1,winter (Dec-Feb),train (before 2025),normal
+2022-01-06,24,51101,46898,NA,51697,2022,1,winter (Dec-Feb),train (before 2025),normal
+2022-01-07,24,56841,51101,46427,56580,2022,1,winter (Dec-Feb),train (before 2025),normal
+2022-01-08,24,44722,56841,46108,42677,2022,1,winter (Dec-Feb),train (before 2025),normal
+2022-01-09,24,45412,44722,52453,44599,2022,1,winter (Dec-Feb),train (before 2025),normal
+2022-01-10,24,51100,45412,57624,52024,2022,1,winter (Dec-Feb),train (before 2025),normal
+2022-01-11,24,53119,51100,53674,52220,2022,1,winter (Dec-Feb),train (before 2025),normal
+2022-01-12,24,49037,53119,46898,49473,2022,1,winter (Dec-Feb),train (before 2025),normal
+2022-01-13,24,49595,49037,51101,48029,2022,1,winter (Dec-Feb),train (before 2025),normal
+2022-01-14,24,47135,49595,56841,45825,2022,1,winter (Dec-Feb),train (before 2025),normal
+2022-01-15,24,53138,47135,44722,54586,2022,1,winter (Dec-Feb),train (before 2025),normal
+2022-01-16,24,53004,53138,45412,53417,2022,1,winter (Dec-Feb),train (before 2025),normal
+2022-01-17,24,53590,53004,51100,54245,2022,1,winter (Dec-Feb),train (before 2025),normal
+2022-01-18,24,47966,53590,53119,45882,2022,1,winter (Dec-Feb),train (before 2025),normal
+2022-01-19,24,46834,47966,49037,43978,2022,1,winter (Dec-Feb),train (before 2025),normal
+2022-01-20,24,62025,46834,49595,62016,2022,1,winter (Dec-Feb),train (before 2025),normal
+2022-01-21,24,63504,62025,47135,64603,2022,1,winter (Dec-Feb),train (before 2025),normal
+2022-01-22,24,57995,63504,53138,59873,2022,1,winter (Dec-Feb),train (before 2025),normal
+2022-01-23,24,49034,57995,53004,53240,2022,1,winter (Dec-Feb),train (before 2025),normal
+2022-01-24,24,48193,49034,53590,50232,2022,1,winter (Dec-Feb),train (before 2025),normal
+2022-01-25,24,49004,48193,47966,50395,2022,1,winter (Dec-Feb),train (before 2025),normal
+2022-01-26,24,53813,49004,46834,52728,2022,1,winter (Dec-Feb),train (before 2025),normal
+2022-01-27,24,50838,53813,62025,53143,2022,1,winter (Dec-Feb),train (before 2025),normal
+2022-01-28,24,52905,50838,63504,53697,2022,1,winter (Dec-Feb),train (before 2025),normal
+2022-01-29,24,52830,52905,57995,51083,2022,1,winter (Dec-Feb),train (before 2025),normal
+2022-01-30,24,46402,52830,49034,46353,2022,1,winter (Dec-Feb),train (before 2025),normal
+2022-01-31,24,43679,46402,48193,45642,2022,1,winter (Dec-Feb),train (before 2025),normal
+2022-02-01,24,42240,43679,49004,43113,2022,2,winter (Dec-Feb),train (before 2025),normal
+2022-02-02,24,52517,42240,53813,49138,2022,2,winter (Dec-Feb),train (before 2025),normal
+2022-02-03,24,67857,52517,50838,66541,2022,2,winter (Dec-Feb),train (before 2025),normal
+2022-02-04,24,68862,67857,52905,73511,2022,2,winter (Dec-Feb),train (before 2025),normal
+2022-02-05,24,64178,68862,52830,63666,2022,2,winter (Dec-Feb),train (before 2025),normal
+2022-02-06,24,57164,64178,46402,58060,2022,2,winter (Dec-Feb),train (before 2025),normal
+2022-02-07,24,54154,57164,43679,55350,2022,2,winter (Dec-Feb),train (before 2025),normal
+2022-02-08,24,56625,54154,42240,53425,2022,2,winter (Dec-Feb),train (before 2025),normal
+2022-02-09,24,52762,56625,52517,50453,2022,2,winter (Dec-Feb),train (before 2025),normal
+2022-02-10,24,50167,52762,67857,49680,2022,2,winter (Dec-Feb),train (before 2025),normal
+2022-02-11,24,46995,50167,68862,45464,2022,2,winter (Dec-Feb),train (before 2025),normal
+2022-02-12,24,49244,46995,64178,52276,2022,2,winter (Dec-Feb),train (before 2025),normal
+2022-02-13,24,53793,49244,57164,53011,2022,2,winter (Dec-Feb),train (before 2025),normal
+2022-02-14,24,53141,53793,54154,51858,2022,2,winter (Dec-Feb),train (before 2025),normal
+2022-02-15,24,47876,53141,56625,46939,2022,2,winter (Dec-Feb),train (before 2025),normal
+2022-02-16,24,43469,47876,52762,44486,2022,2,winter (Dec-Feb),train (before 2025),normal
+2022-02-17,24,50044,43469,50167,47564,2022,2,winter (Dec-Feb),train (before 2025),normal
+2022-02-18,24,57760,50044,46995,54297,2022,2,winter (Dec-Feb),train (before 2025),normal
+2022-02-19,24,50649,57760,49244,49077,2022,2,winter (Dec-Feb),train (before 2025),normal
+2022-02-20,24,43284,50649,53793,45731,2022,2,winter (Dec-Feb),train (before 2025),normal
+2022-02-21,24,45741,43284,53141,46719,2022,2,winter (Dec-Feb),train (before 2025),normal
+2022-02-22,24,48535,45741,47876,48597,2022,2,winter (Dec-Feb),train (before 2025),normal
+2022-02-23,24,61643,48535,43469,59193,2022,2,winter (Dec-Feb),train (before 2025),normal
+2022-02-24,24,61053,61643,50044,61560,2022,2,winter (Dec-Feb),train (before 2025),normal
+2022-02-25,24,63848,61053,57760,62574,2022,2,winter (Dec-Feb),train (before 2025),normal
+2022-02-26,24,57111,63848,50649,57284,2022,2,winter (Dec-Feb),train (before 2025),normal
+2022-02-27,24,52857,57111,43284,54549,2022,2,winter (Dec-Feb),train (before 2025),normal
+2022-02-28,24,58597,52857,45741,59533,2022,2,winter (Dec-Feb),train (before 2025),normal
+2022-03-01,24,51493,58597,48535,55127,2022,3,shoulder,train (before 2025),normal
+2022-03-02,24,46228,51493,61643,49556,2022,3,shoulder,train (before 2025),normal
+2022-03-03,24,42760,46228,61053,44343,2022,3,shoulder,train (before 2025),normal
+2022-03-04,24,42474,42760,63848,42611,2022,3,shoulder,train (before 2025),normal
+2022-03-05,24,42990,42474,57111,42789,2022,3,shoulder,train (before 2025),normal
+2022-03-06,24,44596,42990,52857,45236,2022,3,shoulder,train (before 2025),normal
+2022-03-07,24,47506,44596,58597,47152,2022,3,shoulder,train (before 2025),normal
+2022-03-08,24,50726,47506,51493,51170,2022,3,shoulder,train (before 2025),normal
+2022-03-09,24,53784,50726,46228,51884,2022,3,shoulder,train (before 2025),normal
+2022-03-10,24,49668,53784,42760,50074,2022,3,shoulder,train (before 2025),normal
+2022-03-11,24,54324,49668,42474,55799,2022,3,shoulder,train (before 2025),normal
+2022-03-12,24,56401,54324,42990,52551,2022,3,shoulder,train (before 2025),normal
+2022-03-13,23,49453,56401,44596,51074,2022,3,shoulder,train (before 2025),normal
+2022-03-14,24,43401,49453,47506,44383,2022,3,shoulder,train (before 2025),normal
+2022-03-15,24,41487,43401,50726,42060,2022,3,shoulder,train (before 2025),normal
+2022-03-16,24,43494,41487,53784,43314,2022,3,shoulder,train (before 2025),normal
+2022-03-17,24,42785,43494,49668,42454,2022,3,shoulder,train (before 2025),normal
+2022-03-18,24,41774,42785,54324,40363,2022,3,shoulder,train (before 2025),normal
+2022-03-19,24,40893,41774,56401,38742,2022,3,shoulder,train (before 2025),normal
+2022-03-20,24,42030,40893,49453,39391,2022,3,shoulder,train (before 2025),normal
+2022-03-21,24,44973,42030,43401,42662,2022,3,shoulder,train (before 2025),normal
+2022-03-22,24,44892,44973,41487,42891,2022,3,shoulder,train (before 2025),normal
+2022-03-23,24,45756,44892,43494,46174,2022,3,shoulder,train (before 2025),normal
+2022-03-24,24,46476,45756,42785,45633,2022,3,shoulder,train (before 2025),normal
+2022-03-25,24,44595,46476,41774,44987,2022,3,shoulder,train (before 2025),normal
+2022-03-26,24,45794,44595,40893,44499,2022,3,shoulder,train (before 2025),normal
+2022-03-27,24,48412,45794,42030,46903,2022,3,shoulder,train (before 2025),normal
+2022-03-28,24,50875,48412,44973,49066,2022,3,shoulder,train (before 2025),normal
+2022-03-29,24,48973,50875,44892,49835,2022,3,shoulder,train (before 2025),normal
+2022-03-30,24,45715,48973,45756,45959,2022,3,shoulder,train (before 2025),normal
+2022-03-31,24,43255,45715,46476,44339,2022,3,shoulder,train (before 2025),normal
+2022-04-01,24,44322,43255,44595,43399,2022,4,shoulder,train (before 2025),normal
+2022-04-02,24,46990,44322,45794,44209,2022,4,shoulder,train (before 2025),normal
+2022-04-03,24,49258,46990,48412,47046,2022,4,shoulder,train (before 2025),normal
+2022-04-04,24,47528,49258,50875,47260,2022,4,shoulder,train (before 2025),normal
+2022-04-05,24,58477,47528,48973,57549,2022,4,shoulder,train (before 2025),normal
+2022-04-06,24,47827,58477,45715,48554,2022,4,shoulder,train (before 2025),normal
+2022-04-07,24,42526,47827,43255,41961,2022,4,shoulder,train (before 2025),normal
+2022-04-08,24,41418,42526,44322,40065,2022,4,shoulder,train (before 2025),normal
+2022-04-09,24,45639,41418,46990,44218,2022,4,shoulder,train (before 2025),normal
+2022-04-10,24,48140,45639,49258,48930,2022,4,shoulder,train (before 2025),normal
+2022-04-11,24,54471,48140,47528,55737,2022,4,shoulder,train (before 2025),normal
+2022-04-12,24,54426,54471,58477,55171,2022,4,shoulder,train (before 2025),normal
+2022-04-13,24,53334,54426,47827,54987,2022,4,shoulder,train (before 2025),normal
+2022-04-14,24,48723,53334,42526,49636,2022,4,shoulder,train (before 2025),normal
+2022-04-15,24,50532,48723,41418,50728,2022,4,shoulder,train (before 2025),normal
+2022-04-16,24,49374,50532,45639,57987,2022,4,shoulder,train (before 2025),normal
+2022-04-17,24,49545,49374,48140,52140,2022,4,shoulder,train (before 2025),normal
+2022-04-18,24,49519,49545,54471,47682,2022,4,shoulder,train (before 2025),normal
+2022-04-19,24,45059,49519,54426,46535,2022,4,shoulder,train (before 2025),normal
+2022-04-20,24,54632,45059,53334,54351,2022,4,shoulder,train (before 2025),normal
+2022-04-21,24,55715,54632,48723,56296,2022,4,shoulder,train (before 2025),normal
+2022-04-22,24,56102,55715,50532,55802,2022,4,shoulder,train (before 2025),normal
+2022-04-23,24,52309,56102,49374,52976,2022,4,shoulder,train (before 2025),normal
+2022-04-24,24,52372,52309,49545,53116,2022,4,shoulder,train (before 2025),normal
+2022-04-25,24,47589,52372,49519,48171,2022,4,shoulder,train (before 2025),normal
+2022-04-26,24,45503,47589,45059,43157,2022,4,shoulder,train (before 2025),normal
+2022-04-27,24,50167,45503,54632,47524,2022,4,shoulder,train (before 2025),normal
+2022-04-28,24,54200,50167,55715,52141,2022,4,shoulder,train (before 2025),normal
+2022-04-29,24,55415,54200,56102,53656,2022,4,shoulder,train (before 2025),normal
+2022-04-30,24,55457,55415,52309,54007,2022,4,shoulder,train (before 2025),normal
+2022-05-01,24,56055,55457,52372,55101,2022,5,shoulder,train (before 2025),normal
+2022-05-02,24,58442,56055,47589,57351,2022,5,shoulder,train (before 2025),normal
+2022-05-03,24,54027,58442,45503,56390,2022,5,shoulder,train (before 2025),normal
+2022-05-04,24,58966,54027,50167,59530,2022,5,shoulder,train (before 2025),normal
+2022-05-05,24,55201,58966,54200,56201,2022,5,shoulder,train (before 2025),normal
+2022-05-06,24,62777,55201,55415,62241,2022,5,shoulder,train (before 2025),normal
+2022-05-07,24,65669,62777,55457,65840,2022,5,shoulder,train (before 2025),normal
+2022-05-08,24,67469,65669,56055,68095,2022,5,shoulder,train (before 2025),normal
+2022-05-09,24,70722,67469,58442,70949,2022,5,shoulder,train (before 2025),normal
+2022-05-10,24,68730,70722,54027,67559,2022,5,shoulder,train (before 2025),normal
+2022-05-11,24,68456,68730,58966,68686,2022,5,shoulder,train (before 2025),normal
+2022-05-12,24,67794,68456,55201,68700,2022,5,shoulder,train (before 2025),normal
+2022-05-13,24,65189,67794,62777,68248,2022,5,shoulder,train (before 2025),normal
+2022-05-14,24,65970,65189,65669,67037,2022,5,shoulder,train (before 2025),normal
+2022-05-15,24,68570,65970,67469,70185,2022,5,shoulder,train (before 2025),normal
+2022-05-16,24,70282,68570,70722,71249,2022,5,shoulder,train (before 2025),normal
+2022-05-17,24,70816,70282,68730,71483,2022,5,shoulder,train (before 2025),normal
+2022-05-18,24,70261,70816,68456,70107,2022,5,shoulder,train (before 2025),normal
+2022-05-19,24,71183,70261,67794,71294,2022,5,shoulder,train (before 2025),normal
+2022-05-20,24,69787,71183,65189,71596,2022,5,shoulder,train (before 2025),normal
+2022-05-21,24,66891,69787,65970,67714,2022,5,shoulder,train (before 2025),normal
+2022-05-22,24,51259,66891,68570,53796,2022,5,shoulder,train (before 2025),normal
+2022-05-23,24,56306,51259,70282,57799,2022,5,shoulder,train (before 2025),normal
+2022-05-24,24,53412,56306,70816,57886,2022,5,shoulder,train (before 2025),normal
+2022-05-25,24,51661,53412,70261,53436,2022,5,shoulder,train (before 2025),normal
+2022-05-26,24,61440,51661,71183,60205,2022,5,shoulder,train (before 2025),normal
+2022-05-27,24,66850,61440,69787,66381,2022,5,shoulder,train (before 2025),normal
+2022-05-28,24,67189,66850,66891,67292,2022,5,shoulder,train (before 2025),normal
+2022-05-29,24,66427,67189,51259,68383,2022,5,shoulder,train (before 2025),normal
+2022-05-30,24,66973,66427,56306,67414,2022,5,shoulder,train (before 2025),normal
+2022-05-31,24,71697,66973,53412,69593,2022,5,shoulder,train (before 2025),normal
+2022-06-01,24,68332,71697,51661,69737,2022,6,summer (Jun-Sep),train (before 2025),normal
+2022-06-02,24,64628,68332,61440,64568,2022,6,summer (Jun-Sep),train (before 2025),normal
+2022-06-03,24,62232,64628,66850,66503,2022,6,summer (Jun-Sep),train (before 2025),normal
+2022-06-04,24,62706,62232,67189,65790,2022,6,summer (Jun-Sep),train (before 2025),normal
+2022-06-05,24,68040,62706,66427,69984,2022,6,summer (Jun-Sep),train (before 2025),normal
+2022-06-06,24,72376,68040,66973,73560,2022,6,summer (Jun-Sep),train (before 2025),normal
+2022-06-07,24,72772,72376,71697,75341,2022,6,summer (Jun-Sep),train (before 2025),normal
+2022-06-08,24,69710,72772,68332,74884,2022,6,summer (Jun-Sep),train (before 2025),normal
+2022-06-09,24,72599,69710,64628,75566,2022,6,summer (Jun-Sep),train (before 2025),normal
+2022-06-10,24,73880,72599,62232,76169,2022,6,summer (Jun-Sep),train (before 2025),normal
+2022-06-11,24,74375,73880,62706,75852,2022,6,summer (Jun-Sep),train (before 2025),normal
+2022-06-12,24,74911,74375,68040,76563,2022,6,summer (Jun-Sep),train (before 2025),normal
+2022-06-13,24,74525,74911,72376,76757,2022,6,summer (Jun-Sep),train (before 2025),normal
+2022-06-14,24,73552,74525,72772,75138,2022,6,summer (Jun-Sep),train (before 2025),normal
+2022-06-15,24,72663,73552,69710,73518,2022,6,summer (Jun-Sep),train (before 2025),normal
+2022-06-16,24,75125,72663,72599,76191,2022,6,summer (Jun-Sep),train (before 2025),normal
+2022-06-17,24,74804,75125,73880,75962,2022,6,summer (Jun-Sep),train (before 2025),normal
+2022-06-18,24,72467,74804,74375,72715,2022,6,summer (Jun-Sep),train (before 2025),normal
+2022-06-19,24,73801,72467,74911,72876,2022,6,summer (Jun-Sep),train (before 2025),normal
+2022-06-20,24,76576,73801,74525,76067,2022,6,summer (Jun-Sep),train (before 2025),normal
+2022-06-21,24,76056,76576,73552,76693,2022,6,summer (Jun-Sep),train (before 2025),normal
+2022-06-22,24,75944,76056,72663,77421,2022,6,summer (Jun-Sep),train (before 2025),normal
+2022-06-23,24,76597,75944,75125,77628,2022,6,summer (Jun-Sep),train (before 2025),normal
+2022-06-24,24,76355,76597,74804,78031,2022,6,summer (Jun-Sep),train (before 2025),normal
+2022-06-25,24,74965,76355,72467,75566,2022,6,summer (Jun-Sep),train (before 2025),normal
+2022-06-26,24,75382,74965,73801,74617,2022,6,summer (Jun-Sep),train (before 2025),normal
+2022-06-27,24,72009,75382,76576,70142,2022,6,summer (Jun-Sep),train (before 2025),normal
+2022-06-28,24,66601,72009,76056,69987,2022,6,summer (Jun-Sep),train (before 2025),normal
+2022-06-29,24,70056,66601,75944,69315,2022,6,summer (Jun-Sep),train (before 2025),normal
+2022-06-30,24,69723,70056,76597,69243,2022,6,summer (Jun-Sep),train (before 2025),normal
+2022-07-01,24,70482,69723,76355,68624,2022,7,summer (Jun-Sep),train (before 2025),normal
+2022-07-02,24,71428,70482,74965,71120,2022,7,summer (Jun-Sep),train (before 2025),normal
+2022-07-03,24,72353,71428,75382,72822,2022,7,summer (Jun-Sep),train (before 2025),normal
+2022-07-04,24,74164,72353,72009,73918,2022,7,summer (Jun-Sep),train (before 2025),normal
+2022-07-05,24,77478,74164,66601,76713,2022,7,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2022-07-06,24,77066,77478,70056,76916,2022,7,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2022-07-07,24,77166,77066,69723,79227,2022,7,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2022-07-08,24,78213,77166,70482,79849,2022,7,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2022-07-09,24,77350,78213,71428,78283,2022,7,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2022-07-10,24,77284,77350,72353,78178,2022,7,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2022-07-11,24,78265,77284,74164,80520,2022,7,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2022-07-12,24,78401,78265,77478,80058,2022,7,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2022-07-13,24,78292,78401,77066,79544,2022,7,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2022-07-14,24,70226,78292,77166,78411,2022,7,summer (Jun-Sep),train (before 2025),normal
+2022-07-15,24,70007,70226,78213,73301,2022,7,summer (Jun-Sep),train (before 2025),normal
+2022-07-16,24,73613,70007,77350,73031,2022,7,summer (Jun-Sep),train (before 2025),normal
+2022-07-17,24,75321,73613,77284,75981,2022,7,summer (Jun-Sep),train (before 2025),normal
+2022-07-18,24,79026,75321,78265,79469,2022,7,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2022-07-19,24,79625,79026,78401,81138,2022,7,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2022-07-20,24,79830,79625,78292,81476,2022,7,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2022-07-21,24,77797,79830,70226,76799,2022,7,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2022-07-22,24,72455,77797,70007,77870,2022,7,summer (Jun-Sep),train (before 2025),normal
+2022-07-23,24,73985,72455,73613,75830,2022,7,summer (Jun-Sep),train (before 2025),normal
+2022-07-24,24,75330,73985,75321,75528,2022,7,summer (Jun-Sep),train (before 2025),normal
+2022-07-25,24,78760,75330,79026,79240,2022,7,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2022-07-26,24,78576,78760,79625,79169,2022,7,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2022-07-27,24,76171,78576,79830,78448,2022,7,summer (Jun-Sep),train (before 2025),normal
+2022-07-28,24,76229,76171,77797,78300,2022,7,summer (Jun-Sep),train (before 2025),normal
+2022-07-29,24,76582,76229,72455,77612,2022,7,summer (Jun-Sep),train (before 2025),normal
+2022-07-30,24,74119,76582,73985,75935,2022,7,summer (Jun-Sep),train (before 2025),normal
+2022-07-31,24,75367,74119,75330,75952,2022,7,summer (Jun-Sep),train (before 2025),normal
+2022-08-01,24,76089,75367,78760,76847,2022,8,summer (Jun-Sep),train (before 2025),normal
+2022-08-02,24,78371,76089,78576,78806,2022,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2022-08-03,24,78189,78371,76171,79639,2022,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2022-08-04,24,78028,78189,76229,79033,2022,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2022-08-05,24,74227,78028,76582,75920,2022,8,summer (Jun-Sep),train (before 2025),normal
+2022-08-06,24,69768,74227,74119,71895,2022,8,summer (Jun-Sep),train (before 2025),normal
+2022-08-07,24,73435,69768,75367,73755,2022,8,summer (Jun-Sep),train (before 2025),normal
+2022-08-08,24,76690,73435,76089,75391,2022,8,summer (Jun-Sep),train (before 2025),normal
+2022-08-09,24,73809,76690,78371,76741,2022,8,summer (Jun-Sep),train (before 2025),normal
+2022-08-10,24,75063,73809,78189,75175,2022,8,summer (Jun-Sep),train (before 2025),normal
+2022-08-11,24,74160,75063,78028,73334,2022,8,summer (Jun-Sep),train (before 2025),normal
+2022-08-12,24,72683,74160,74227,72530,2022,8,summer (Jun-Sep),train (before 2025),normal
+2022-08-13,24,70608,72683,69768,70854,2022,8,summer (Jun-Sep),train (before 2025),normal
+2022-08-14,24,68981,70608,73435,70379,2022,8,summer (Jun-Sep),train (before 2025),normal
+2022-08-15,24,74330,68981,76690,73537,2022,8,summer (Jun-Sep),train (before 2025),normal
+2022-08-16,24,75567,74330,73809,76093,2022,8,summer (Jun-Sep),train (before 2025),normal
+2022-08-17,24,77618,75567,75063,77121,2022,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2022-08-18,24,67081,77618,74160,71293,2022,8,summer (Jun-Sep),train (before 2025),normal
+2022-08-19,24,63374,67081,72683,71433,2022,8,summer (Jun-Sep),train (before 2025),normal
+2022-08-20,24,65571,63374,70608,69162,2022,8,summer (Jun-Sep),train (before 2025),normal
+2022-08-21,24,62606,65571,68981,64372,2022,8,summer (Jun-Sep),train (before 2025),normal
+2022-08-22,24,61940,62606,74330,63241,2022,8,summer (Jun-Sep),train (before 2025),normal
+2022-08-23,24,63057,61940,75567,63126,2022,8,summer (Jun-Sep),train (before 2025),normal
+2022-08-24,24,62936,63057,77618,65794,2022,8,summer (Jun-Sep),train (before 2025),normal
+2022-08-25,24,67685,62936,67081,67731,2022,8,summer (Jun-Sep),train (before 2025),normal
+2022-08-26,24,68312,67685,63374,68045,2022,8,summer (Jun-Sep),train (before 2025),normal
+2022-08-27,24,69091,68312,65571,68257,2022,8,summer (Jun-Sep),train (before 2025),normal
+2022-08-28,24,71132,69091,62606,68805,2022,8,summer (Jun-Sep),train (before 2025),normal
+2022-08-29,24,68706,71132,61940,69697,2022,8,summer (Jun-Sep),train (before 2025),normal
+2022-08-30,24,60108,68706,63057,66464,2022,8,summer (Jun-Sep),train (before 2025),normal
+2022-08-31,24,64485,60108,62936,66913,2022,8,summer (Jun-Sep),train (before 2025),normal
+2022-09-01,24,61940,64485,67685,65880,2022,9,summer (Jun-Sep),train (before 2025),normal
+2022-09-02,24,61358,61940,68312,65557,2022,9,summer (Jun-Sep),train (before 2025),normal
+2022-09-03,24,60448,61358,69091,59785,2022,9,summer (Jun-Sep),train (before 2025),normal
+2022-09-04,24,57226,60448,71132,62057,2022,9,summer (Jun-Sep),train (before 2025),normal
+2022-09-05,24,62876,57226,68706,64630,2022,9,summer (Jun-Sep),train (before 2025),normal
+2022-09-06,24,66758,62876,60108,66398,2022,9,summer (Jun-Sep),train (before 2025),normal
+2022-09-07,24,66988,66758,64485,69189,2022,9,summer (Jun-Sep),train (before 2025),normal
+2022-09-08,24,65855,66988,61940,67786,2022,9,summer (Jun-Sep),train (before 2025),normal
+2022-09-09,24,66020,65855,61358,66173,2022,9,summer (Jun-Sep),train (before 2025),normal
+2022-09-10,24,64743,66020,60448,66315,2022,9,summer (Jun-Sep),train (before 2025),normal
+2022-09-11,24,61918,64743,57226,63879,2022,9,summer (Jun-Sep),train (before 2025),normal
+2022-09-12,24,65065,61918,62876,63748,2022,9,summer (Jun-Sep),train (before 2025),normal
+2022-09-13,24,66256,65065,66758,68466,2022,9,summer (Jun-Sep),train (before 2025),normal
+2022-09-14,24,65110,66256,66988,67563,2022,9,summer (Jun-Sep),train (before 2025),normal
+2022-09-15,24,64817,65110,65855,65400,2022,9,summer (Jun-Sep),train (before 2025),normal
+2022-09-16,24,66659,64817,66020,67194,2022,9,summer (Jun-Sep),train (before 2025),normal
+2022-09-17,24,67588,66659,64743,67519,2022,9,summer (Jun-Sep),train (before 2025),normal
+2022-09-18,24,68638,67588,61918,68632,2022,9,summer (Jun-Sep),train (before 2025),normal
+2022-09-19,24,70185,68638,65065,72051,2022,9,summer (Jun-Sep),train (before 2025),normal
+2022-09-20,24,70988,70185,66256,73425,2022,9,summer (Jun-Sep),train (before 2025),normal
+2022-09-21,24,70662,70988,65110,73854,2022,9,summer (Jun-Sep),train (before 2025),normal
+2022-09-22,24,70502,70662,64817,73863,2022,9,summer (Jun-Sep),train (before 2025),normal
+2022-09-23,24,70393,70502,66659,73116,2022,9,summer (Jun-Sep),train (before 2025),normal
+2022-09-24,24,68177,70393,67588,67174,2022,9,summer (Jun-Sep),train (before 2025),normal
+2022-09-25,24,68846,68177,68638,67940,2022,9,summer (Jun-Sep),train (before 2025),normal
+2022-09-26,24,63786,68846,70185,64584,2022,9,summer (Jun-Sep),train (before 2025),normal
+2022-09-27,24,60189,63786,70988,61827,2022,9,summer (Jun-Sep),train (before 2025),normal
+2022-09-28,24,61057,60189,70662,60830,2022,9,summer (Jun-Sep),train (before 2025),normal
+2022-09-29,24,58198,61057,70502,57790,2022,9,summer (Jun-Sep),train (before 2025),normal
+2022-09-30,24,55904,58198,70393,55095,2022,9,summer (Jun-Sep),train (before 2025),normal
+2022-10-01,24,53213,55904,68177,52660,2022,10,shoulder,train (before 2025),normal
+2022-10-02,24,52591,53213,68846,52335,2022,10,shoulder,train (before 2025),normal
+2022-10-03,24,55956,52591,63786,56007,2022,10,shoulder,train (before 2025),normal
+2022-10-04,24,56373,55956,60189,57191,2022,10,shoulder,train (before 2025),normal
+2022-10-05,24,58900,56373,61057,59986,2022,10,shoulder,train (before 2025),normal
+2022-10-06,24,59532,58900,58198,61040,2022,10,shoulder,train (before 2025),normal
+2022-10-07,24,54472,59532,55904,60187,2022,10,shoulder,train (before 2025),normal
+2022-10-08,24,52924,54472,53213,56180,2022,10,shoulder,train (before 2025),normal
+2022-10-09,24,53412,52924,52591,56053,2022,10,shoulder,train (before 2025),normal
+2022-10-10,24,57791,53412,55956,58711,2022,10,shoulder,train (before 2025),normal
+2022-10-11,24,56937,57791,56373,57904,2022,10,shoulder,train (before 2025),normal
+2022-10-12,24,66062,56937,58900,64938,2022,10,shoulder,train (before 2025),normal
+2022-10-13,24,58610,66062,59532,59886,2022,10,shoulder,train (before 2025),normal
+2022-10-14,24,58135,58610,54472,58442,2022,10,shoulder,train (before 2025),normal
+2022-10-15,24,61999,58135,52924,61267,2022,10,shoulder,train (before 2025),normal
+2022-10-16,24,55404,61999,53412,57203,2022,10,shoulder,train (before 2025),normal
+2022-10-17,24,44688,55404,57791,48415,2022,10,shoulder,train (before 2025),normal
+2022-10-18,24,41753,44688,56937,45770,2022,10,shoulder,train (before 2025),normal
+2022-10-19,24,41868,41753,66062,47468,2022,10,shoulder,train (before 2025),normal
+2022-10-20,24,46835,41868,58610,47101,2022,10,shoulder,train (before 2025),normal
+2022-10-21,24,52344,46835,58135,52053,2022,10,shoulder,train (before 2025),normal
+2022-10-22,24,53036,52344,61999,52723,2022,10,shoulder,train (before 2025),normal
+2022-10-23,24,54591,53036,55404,53816,2022,10,shoulder,train (before 2025),normal
+2022-10-24,24,51285,54591,44688,52521,2022,10,shoulder,train (before 2025),normal
+2022-10-25,24,43881,51285,41753,44952,2022,10,shoulder,train (before 2025),normal
+2022-10-26,24,44521,43881,41868,46426,2022,10,shoulder,train (before 2025),normal
+2022-10-27,24,45000,44521,46835,45915,2022,10,shoulder,train (before 2025),normal
+2022-10-28,24,43920,45000,52344,44857,2022,10,shoulder,train (before 2025),normal
+2022-10-29,24,39706,43920,53036,41029,2022,10,shoulder,train (before 2025),normal
+2022-10-30,24,43302,39706,54591,43746,2022,10,shoulder,train (before 2025),normal
+2022-10-31,24,45459,43302,51285,46381,2022,10,shoulder,train (before 2025),normal
+2022-11-01,24,44351,45459,43881,44410,2022,11,shoulder,train (before 2025),normal
+2022-11-02,24,47032,44351,44521,45704,2022,11,shoulder,train (before 2025),normal
+2022-11-03,24,52121,47032,45000,50476,2022,11,shoulder,train (before 2025),normal
+2022-11-04,24,52789,52121,43920,50442,2022,11,shoulder,train (before 2025),normal
+2022-11-05,24,42566,52789,39706,43133,2022,11,shoulder,train (before 2025),normal
+2022-11-06,24,48533,42566,43302,46719,2022,11,shoulder,train (before 2025),normal
+2022-11-07,24,53322,48533,45459,53443,2022,11,shoulder,train (before 2025),normal
+2022-11-08,24,53263,53322,44351,54953,2022,11,shoulder,train (before 2025),normal
+2022-11-09,24,53360,53263,47032,53261,2022,11,shoulder,train (before 2025),normal
+2022-11-10,24,50420,53360,52121,51997,2022,11,shoulder,train (before 2025),normal
+2022-11-11,24,47551,50420,52789,48895,2022,11,shoulder,train (before 2025),normal
+2022-11-12,24,43981,47551,42566,48069,2022,11,shoulder,train (before 2025),normal
+2022-11-13,24,44895,43981,48533,50723,2022,11,shoulder,train (before 2025),normal
+2022-11-14,24,49743,44895,53322,49508,2022,11,shoulder,train (before 2025),normal
+2022-11-15,24,49764,49743,53263,51392,2022,11,shoulder,train (before 2025),normal
+2022-11-16,24,50749,49764,53360,52073,2022,11,shoulder,train (before 2025),normal
+2022-11-17,24,50878,50749,50420,51322,2022,11,shoulder,train (before 2025),normal
+2022-11-18,24,48859,50878,47551,50552,2022,11,shoulder,train (before 2025),normal
+2022-11-19,24,52109,48859,43981,51466,2022,11,shoulder,train (before 2025),normal
+2022-11-20,24,50941,52109,44895,51518,2022,11,shoulder,train (before 2025),normal
+2022-11-21,24,51243,50941,49743,51495,2022,11,shoulder,train (before 2025),normal
+2022-11-22,24,48843,51243,49764,51208,2022,11,shoulder,train (before 2025),normal
+2022-11-23,24,44380,48843,50749,46367,2022,11,shoulder,train (before 2025),normal
+2022-11-24,24,43215,44380,50878,44580,2022,11,shoulder,train (before 2025),normal
+2022-11-25,24,42712,43215,48859,46276,2022,11,shoulder,train (before 2025),normal
+2022-11-26,24,42669,42712,52109,43221,2022,11,shoulder,train (before 2025),normal
+2022-11-27,24,42930,42669,50941,43341,2022,11,shoulder,train (before 2025),normal
+2022-11-28,24,47701,42930,51243,46224,2022,11,shoulder,train (before 2025),normal
+2022-11-29,24,48192,47701,48843,47313,2022,11,shoulder,train (before 2025),normal
+2022-11-30,24,48187,48192,44380,50592,2022,11,shoulder,train (before 2025),normal
+2022-12-01,24,51066,48187,43215,50916,2022,12,winter (Dec-Feb),train (before 2025),normal
+2022-12-02,24,45435,51066,42712,44558,2022,12,winter (Dec-Feb),train (before 2025),normal
+2022-12-03,24,44396,45435,42669,44994,2022,12,winter (Dec-Feb),train (before 2025),normal
+2022-12-04,24,44974,44396,42930,45183,2022,12,winter (Dec-Feb),train (before 2025),normal
+2022-12-05,24,47780,44974,47701,46280,2022,12,winter (Dec-Feb),train (before 2025),normal
+2022-12-06,24,47869,47780,48192,47804,2022,12,winter (Dec-Feb),train (before 2025),normal
+2022-12-07,24,47977,47869,48187,48611,2022,12,winter (Dec-Feb),train (before 2025),normal
+2022-12-08,24,48413,47977,51066,48152,2022,12,winter (Dec-Feb),train (before 2025),normal
+2022-12-09,24,47491,48413,45435,47090,2022,12,winter (Dec-Feb),train (before 2025),normal
+2022-12-10,24,45317,47491,44396,45799,2022,12,winter (Dec-Feb),train (before 2025),normal
+2022-12-11,24,44684,45317,44974,44428,2022,12,winter (Dec-Feb),train (before 2025),normal
+2022-12-12,24,47438,44684,47780,46221,2022,12,winter (Dec-Feb),train (before 2025),normal
+2022-12-13,24,47883,47438,47869,47258,2022,12,winter (Dec-Feb),train (before 2025),normal
+2022-12-14,24,45703,47883,47977,47166,2022,12,winter (Dec-Feb),train (before 2025),normal
+2022-12-15,24,50289,45703,48413,52679,2022,12,winter (Dec-Feb),train (before 2025),normal
+2022-12-16,24,49839,50289,47491,52378,2022,12,winter (Dec-Feb),train (before 2025),normal
+2022-12-17,24,49253,49839,45317,50410,2022,12,winter (Dec-Feb),train (before 2025),normal
+2022-12-18,24,51464,49253,44684,53313,2022,12,winter (Dec-Feb),train (before 2025),normal
+2022-12-19,24,51338,51464,47438,53765,2022,12,winter (Dec-Feb),train (before 2025),normal
+2022-12-20,24,50121,51338,47883,54016,2022,12,winter (Dec-Feb),train (before 2025),normal
+2022-12-21,24,54132,50121,45703,54209,2022,12,winter (Dec-Feb),train (before 2025),normal
+2022-12-22,24,73656,54132,50289,65550,2022,12,winter (Dec-Feb),train (before 2025),normal
+2022-12-23,24,73976,73656,49839,70971,2022,12,winter (Dec-Feb),train (before 2025),normal
+2022-12-24,24,65587,73976,49253,63800,2022,12,winter (Dec-Feb),train (before 2025),normal
+2022-12-25,24,60881,65587,51464,58060,2022,12,winter (Dec-Feb),train (before 2025),normal
+2022-12-26,24,54530,60881,51338,58663,2022,12,winter (Dec-Feb),train (before 2025),normal
+2022-12-27,24,57915,54530,50121,57074,2022,12,winter (Dec-Feb),train (before 2025),normal
+2022-12-28,24,50678,57915,54132,45828,2022,12,winter (Dec-Feb),train (before 2025),normal
+2022-12-29,24,42791,50678,73656,43860,2022,12,winter (Dec-Feb),train (before 2025),normal
+2022-12-30,24,42378,42791,73976,42338,2022,12,winter (Dec-Feb),train (before 2025),normal
+2022-12-31,24,41852,42378,65587,46097,2022,12,winter (Dec-Feb),train (before 2025),normal
+2023-01-01,24,41844,41852,60881,45913,2023,1,winter (Dec-Feb),train (before 2025),normal
+2023-01-02,24,46499,41844,54530,44805,2023,1,winter (Dec-Feb),train (before 2025),normal
+2023-01-03,24,44398,46499,57915,43578,2023,1,winter (Dec-Feb),train (before 2025),normal
+2023-01-04,24,44248,44398,50678,45587,2023,1,winter (Dec-Feb),train (before 2025),normal
+2023-01-05,24,47485,44248,42791,48274,2023,1,winter (Dec-Feb),train (before 2025),normal
+2023-01-06,24,46486,47485,42378,46681,2023,1,winter (Dec-Feb),train (before 2025),normal
+2023-01-07,24,43078,46486,41852,43709,2023,1,winter (Dec-Feb),train (before 2025),normal
+2023-01-08,24,42299,43078,41844,43569,2023,1,winter (Dec-Feb),train (before 2025),normal
+2023-01-09,24,47099,42299,46499,47214,2023,1,winter (Dec-Feb),train (before 2025),normal
+2023-01-10,24,44846,47099,44398,48067,2023,1,winter (Dec-Feb),train (before 2025),normal
+2023-01-11,24,47672,44846,44248,50294,2023,1,winter (Dec-Feb),train (before 2025),normal
+2023-01-12,24,45746,47672,47485,47402,2023,1,winter (Dec-Feb),train (before 2025),normal
+2023-01-13,24,51420,45746,46486,52532,2023,1,winter (Dec-Feb),train (before 2025),normal
+2023-01-14,24,49559,51420,43078,49348,2023,1,winter (Dec-Feb),train (before 2025),normal
+2023-01-15,24,42665,49559,42299,43804,2023,1,winter (Dec-Feb),train (before 2025),normal
+2023-01-16,24,45752,42665,47099,46044,2023,1,winter (Dec-Feb),train (before 2025),normal
+2023-01-17,24,45703,45752,44846,47271,2023,1,winter (Dec-Feb),train (before 2025),normal
+2023-01-18,24,44644,45703,47672,44105,2023,1,winter (Dec-Feb),train (before 2025),normal
+2023-01-19,24,45030,44644,45746,47329,2023,1,winter (Dec-Feb),train (before 2025),normal
+2023-01-20,24,46120,45030,51420,49351,2023,1,winter (Dec-Feb),train (before 2025),normal
+2023-01-21,24,44622,46120,49559,46785,2023,1,winter (Dec-Feb),train (before 2025),normal
+2023-01-22,24,45542,44622,42665,47263,2023,1,winter (Dec-Feb),train (before 2025),normal
+2023-01-23,24,54701,45542,45752,54072,2023,1,winter (Dec-Feb),train (before 2025),normal
+2023-01-24,24,51821,54701,45703,52793,2023,1,winter (Dec-Feb),train (before 2025),normal
+2023-01-25,24,54480,51821,44644,55582,2023,1,winter (Dec-Feb),train (before 2025),normal
+2023-01-26,24,57620,54480,45030,57203,2023,1,winter (Dec-Feb),train (before 2025),normal
+2023-01-27,24,55961,57620,46120,54784,2023,1,winter (Dec-Feb),train (before 2025),normal
+2023-01-28,24,44961,55961,44622,44941,2023,1,winter (Dec-Feb),train (before 2025),normal
+2023-01-29,24,50737,44961,45542,47787,2023,1,winter (Dec-Feb),train (before 2025),normal
+2023-01-30,24,62807,50737,54701,57504,2023,1,winter (Dec-Feb),train (before 2025),normal
+2023-01-31,24,65552,62807,51821,65601,2023,1,winter (Dec-Feb),train (before 2025),normal
+2023-02-01,24,63418,65552,54480,65977,2023,2,winter (Dec-Feb),train (before 2025),normal
+2023-02-02,24,59802,63418,57620,63493,2023,2,winter (Dec-Feb),train (before 2025),normal
+2023-02-03,24,60434,59802,55961,63132,2023,2,winter (Dec-Feb),train (before 2025),normal
+2023-02-04,24,53398,60434,44961,55913,2023,2,winter (Dec-Feb),train (before 2025),normal
+2023-02-05,24,44715,53398,50737,48146,2023,2,winter (Dec-Feb),train (before 2025),normal
+2023-02-06,24,44281,44715,62807,46465,2023,2,winter (Dec-Feb),train (before 2025),normal
+2023-02-07,24,46845,44281,65552,46619,2023,2,winter (Dec-Feb),train (before 2025),normal
+2023-02-08,24,48255,46845,63418,48081,2023,2,winter (Dec-Feb),train (before 2025),normal
+2023-02-09,24,53299,48255,59802,51562,2023,2,winter (Dec-Feb),train (before 2025),normal
+2023-02-10,24,50471,53299,60434,53128,2023,2,winter (Dec-Feb),train (before 2025),normal
+2023-02-11,24,53492,50471,53398,52675,2023,2,winter (Dec-Feb),train (before 2025),normal
+2023-02-12,24,50919,53492,44715,50965,2023,2,winter (Dec-Feb),train (before 2025),normal
+2023-02-13,24,49164,50919,44281,49368,2023,2,winter (Dec-Feb),train (before 2025),normal
+2023-02-14,24,45030,49164,46845,44448,2023,2,winter (Dec-Feb),train (before 2025),normal
+2023-02-15,24,46580,45030,48255,49032,2023,2,winter (Dec-Feb),train (before 2025),normal
+2023-02-16,24,51911,46580,53299,51022,2023,2,winter (Dec-Feb),train (before 2025),normal
+2023-02-17,24,58468,51911,50471,57664,2023,2,winter (Dec-Feb),train (before 2025),normal
+2023-02-18,24,53887,58468,53492,53439,2023,2,winter (Dec-Feb),train (before 2025),normal
+2023-02-19,24,44851,53887,50919,45668,2023,2,winter (Dec-Feb),train (before 2025),normal
+2023-02-20,24,47315,44851,49164,47504,2023,2,winter (Dec-Feb),train (before 2025),normal
+2023-02-21,24,50182,47315,45030,52008,2023,2,winter (Dec-Feb),train (before 2025),normal
+2023-02-22,24,50226,50182,46580,50373,2023,2,winter (Dec-Feb),train (before 2025),normal
+2023-02-23,24,48504,50226,51911,48638,2023,2,winter (Dec-Feb),train (before 2025),normal
+2023-02-24,24,48612,48504,58468,52064,2023,2,winter (Dec-Feb),train (before 2025),normal
+2023-02-25,24,46836,48612,53887,49408,2023,2,winter (Dec-Feb),train (before 2025),normal
+2023-02-26,24,46142,46836,44851,46752,2023,2,winter (Dec-Feb),train (before 2025),normal
+2023-02-27,24,48548,46142,47315,47412,2023,2,winter (Dec-Feb),train (before 2025),normal
+2023-02-28,24,50599,48548,50182,51149,2023,2,winter (Dec-Feb),train (before 2025),normal
+2023-03-01,24,50365,50599,50226,51326,2023,3,shoulder,train (before 2025),normal
+2023-03-02,24,49338,50365,48504,50432,2023,3,shoulder,train (before 2025),normal
+2023-03-03,24,42747,49338,48612,45258,2023,3,shoulder,train (before 2025),normal
+2023-03-04,24,43167,42747,46836,42820,2023,3,shoulder,train (before 2025),normal
+2023-03-05,24,45752,43167,46142,43853,2023,3,shoulder,train (before 2025),normal
+2023-03-06,24,51114,45752,48548,49997,2023,3,shoulder,train (before 2025),normal
+2023-03-07,24,50236,51114,50599,53163,2023,3,shoulder,train (before 2025),normal
+2023-03-08,24,50185,50236,50365,51504,2023,3,shoulder,train (before 2025),normal
+2023-03-09,24,50498,50185,49338,51736,2023,3,shoulder,train (before 2025),normal
+2023-03-10,24,48163,50498,42747,46944,2023,3,shoulder,train (before 2025),normal
+2023-03-11,24,52079,48163,43167,50270,2023,3,shoulder,train (before 2025),normal
+2023-03-12,23,46263,52079,45752,46628,2023,3,shoulder,train (before 2025),normal
+2023-03-13,24,44175,46263,51114,45985,2023,3,shoulder,train (before 2025),normal
+2023-03-14,24,44025,44175,50236,45024,2023,3,shoulder,train (before 2025),normal
+2023-03-15,24,44363,44025,50185,44223,2023,3,shoulder,train (before 2025),normal
+2023-03-16,24,46858,44363,50498,45668,2023,3,shoulder,train (before 2025),normal
+2023-03-17,24,47798,46858,48163,49362,2023,3,shoulder,train (before 2025),normal
+2023-03-18,24,46705,47798,52079,48245,2023,3,shoulder,train (before 2025),normal
+2023-03-19,24,47898,46705,46263,52019,2023,3,shoulder,train (before 2025),normal
+2023-03-20,24,51910,47898,44175,52620,2023,3,shoulder,train (before 2025),normal
+2023-03-21,24,45830,51910,44025,46053,2023,3,shoulder,train (before 2025),normal
+2023-03-22,24,50471,45830,44363,50679,2023,3,shoulder,train (before 2025),normal
+2023-03-23,24,52989,50471,46858,52770,2023,3,shoulder,train (before 2025),normal
+2023-03-24,24,51172,52989,47798,50065,2023,3,shoulder,train (before 2025),normal
+2023-03-25,24,47540,51172,46705,45149,2023,3,shoulder,train (before 2025),normal
+2023-03-26,24,47661,47540,47898,45821,2023,3,shoulder,train (before 2025),normal
+2023-03-27,24,47463,47661,51910,47695,2023,3,shoulder,train (before 2025),normal
+2023-03-28,24,44227,47463,45830,44999,2023,3,shoulder,train (before 2025),normal
+2023-03-29,24,44394,44227,50471,44276,2023,3,shoulder,train (before 2025),normal
+2023-03-30,24,48209,44394,52989,46572,2023,3,shoulder,train (before 2025),normal
+2023-03-31,24,53246,48209,51172,55060,2023,3,shoulder,train (before 2025),normal
+2023-04-01,24,48566,53246,47540,50100,2023,4,shoulder,train (before 2025),normal
+2023-04-02,24,51120,48566,47661,49265,2023,4,shoulder,train (before 2025),normal
+2023-04-03,24,61223,51120,47463,60861,2023,4,shoulder,train (before 2025),normal
+2023-04-04,24,55622,61223,44227,59511,2023,4,shoulder,train (before 2025),normal
+2023-04-05,24,46223,55622,44394,47259,2023,4,shoulder,train (before 2025),normal
+2023-04-06,24,44297,46223,48209,46278,2023,4,shoulder,train (before 2025),normal
+2023-04-07,24,43795,44297,53246,44600,2023,4,shoulder,train (before 2025),normal
+2023-04-08,24,42214,43795,48566,42222,2023,4,shoulder,train (before 2025),normal
+2023-04-09,24,42942,42214,51120,43427,2023,4,shoulder,train (before 2025),normal
+2023-04-10,24,45488,42942,61223,45935,2023,4,shoulder,train (before 2025),normal
+2023-04-11,24,47977,45488,55622,46812,2023,4,shoulder,train (before 2025),normal
+2023-04-12,24,48861,47977,46223,47463,2023,4,shoulder,train (before 2025),normal
+2023-04-13,24,51134,48861,44297,49556,2023,4,shoulder,train (before 2025),normal
+2023-04-14,24,50727,51134,43795,52159,2023,4,shoulder,train (before 2025),normal
+2023-04-15,24,55806,50727,42214,56235,2023,4,shoulder,train (before 2025),normal
+2023-04-16,24,45208,55806,42942,44552,2023,4,shoulder,train (before 2025),normal
+2023-04-17,24,48398,45208,45488,47921,2023,4,shoulder,train (before 2025),normal
+2023-04-18,24,49420,48398,47977,47956,2023,4,shoulder,train (before 2025),normal
+2023-04-19,24,55263,49420,48861,53640,2023,4,shoulder,train (before 2025),normal
+2023-04-20,24,53331,55263,51134,53081,2023,4,shoulder,train (before 2025),normal
+2023-04-21,24,50845,53331,50727,52015,2023,4,shoulder,train (before 2025),normal
+2023-04-22,24,46932,50845,55806,46541,2023,4,shoulder,train (before 2025),normal
+2023-04-23,24,41656,46932,45208,45338,2023,4,shoulder,train (before 2025),normal
+2023-04-24,24,44490,41656,48398,45717,2023,4,shoulder,train (before 2025),normal
+2023-04-25,24,47704,44490,49420,46617,2023,4,shoulder,train (before 2025),normal
+2023-04-26,24,51945,47704,55263,51196,2023,4,shoulder,train (before 2025),normal
+2023-04-27,24,48950,51945,53331,49926,2023,4,shoulder,train (before 2025),normal
+2023-04-28,24,51824,48950,50845,54049,2023,4,shoulder,train (before 2025),normal
+2023-04-29,24,41903,51824,46932,43598,2023,4,shoulder,train (before 2025),normal
+2023-04-30,24,51720,41903,41656,50103,2023,4,shoulder,train (before 2025),normal
+2023-05-01,24,53545,51720,44490,54634,2023,5,shoulder,train (before 2025),normal
+2023-05-02,24,53002,53545,47704,53334,2023,5,shoulder,train (before 2025),normal
+2023-05-03,24,56582,53002,51945,56452,2023,5,shoulder,train (before 2025),normal
+2023-05-04,24,56078,56582,48950,57941,2023,5,shoulder,train (before 2025),normal
+2023-05-05,24,68343,56078,51824,65747,2023,5,shoulder,train (before 2025),normal
+2023-05-06,24,62172,68343,41903,64075,2023,5,shoulder,train (before 2025),normal
+2023-05-07,24,54650,62172,51720,60514,2023,5,shoulder,train (before 2025),normal
+2023-05-08,24,63025,54650,53545,65603,2023,5,shoulder,train (before 2025),normal
+2023-05-09,24,54709,63025,53002,61802,2023,5,shoulder,train (before 2025),normal
+2023-05-10,24,53083,54709,56582,57881,2023,5,shoulder,train (before 2025),normal
+2023-05-11,24,64453,53083,56078,61763,2023,5,shoulder,train (before 2025),normal
+2023-05-12,24,64673,64453,68343,64793,2023,5,shoulder,train (before 2025),normal
+2023-05-13,24,51808,64673,62172,60144,2023,5,shoulder,train (before 2025),normal
+2023-05-14,24,51972,51808,54650,55869,2023,5,shoulder,train (before 2025),normal
+2023-05-15,24,58106,51972,63025,60137,2023,5,shoulder,train (before 2025),normal
+2023-05-16,24,55969,58106,54709,58583,2023,5,shoulder,train (before 2025),normal
+2023-05-17,24,61340,55969,53083,60330,2023,5,shoulder,train (before 2025),normal
+2023-05-18,24,65247,61340,64453,64344,2023,5,shoulder,train (before 2025),normal
+2023-05-19,24,66233,65247,64673,66894,2023,5,shoulder,train (before 2025),normal
+2023-05-20,24,54825,66233,51808,55699,2023,5,shoulder,train (before 2025),normal
+2023-05-21,24,49317,54825,51972,48258,2023,5,shoulder,train (before 2025),normal
+2023-05-22,24,61088,49317,58106,59174,2023,5,shoulder,train (before 2025),normal
+2023-05-23,24,64114,61088,55969,64158,2023,5,shoulder,train (before 2025),normal
+2023-05-24,24,62399,64114,61340,63067,2023,5,shoulder,train (before 2025),normal
+2023-05-25,24,61143,62399,65247,62645,2023,5,shoulder,train (before 2025),normal
+2023-05-26,24,62455,61143,66233,63131,2023,5,shoulder,train (before 2025),normal
+2023-05-27,24,58920,62455,54825,59146,2023,5,shoulder,train (before 2025),normal
+2023-05-28,24,57215,58920,49317,58155,2023,5,shoulder,train (before 2025),normal
+2023-05-29,24,60756,57215,61088,61139,2023,5,shoulder,train (before 2025),normal
+2023-05-30,24,63891,60756,64114,64202,2023,5,shoulder,train (before 2025),normal
+2023-05-31,24,66779,63891,62399,65473,2023,5,shoulder,train (before 2025),normal
+2023-06-01,24,66427,66779,61143,66635,2023,6,summer (Jun-Sep),train (before 2025),normal
+2023-06-02,24,67519,66427,62455,68179,2023,6,summer (Jun-Sep),train (before 2025),normal
+2023-06-03,24,65770,67519,58920,65505,2023,6,summer (Jun-Sep),train (before 2025),normal
+2023-06-04,24,58573,65770,57215,60484,2023,6,summer (Jun-Sep),train (before 2025),normal
+2023-06-05,24,59547,58573,60756,62772,2023,6,summer (Jun-Sep),train (before 2025),normal
+2023-06-06,24,62275,59547,63891,64578,2023,6,summer (Jun-Sep),train (before 2025),normal
+2023-06-07,24,67394,62275,66779,68361,2023,6,summer (Jun-Sep),train (before 2025),normal
+2023-06-08,24,67663,67394,66427,70980,2023,6,summer (Jun-Sep),train (before 2025),normal
+2023-06-09,24,72895,67663,67519,74825,2023,6,summer (Jun-Sep),train (before 2025),normal
+2023-06-10,24,70968,72895,65770,72133,2023,6,summer (Jun-Sep),train (before 2025),normal
+2023-06-11,24,73986,70968,58573,75169,2023,6,summer (Jun-Sep),train (before 2025),normal
+2023-06-12,24,71968,73986,59547,74449,2023,6,summer (Jun-Sep),train (before 2025),normal
+2023-06-13,24,67450,71968,62275,76192,2023,6,summer (Jun-Sep),train (before 2025),normal
+2023-06-14,24,73091,67450,67394,76636,2023,6,summer (Jun-Sep),train (before 2025),normal
+2023-06-15,24,76607,73091,67663,79089,2023,6,summer (Jun-Sep),train (before 2025),normal
+2023-06-16,24,75404,76607,72895,79362,2023,6,summer (Jun-Sep),train (before 2025),normal
+2023-06-17,24,74632,75404,70968,76753,2023,6,summer (Jun-Sep),train (before 2025),normal
+2023-06-18,24,74001,74632,73986,77301,2023,6,summer (Jun-Sep),train (before 2025),normal
+2023-06-19,24,79311,74001,71968,81806,2023,6,summer (Jun-Sep),train (before 2025),normal
+2023-06-20,24,79211,79311,67450,81191,2023,6,summer (Jun-Sep),train (before 2025),normal
+2023-06-21,24,77759,79211,73091,81294,2023,6,summer (Jun-Sep),train (before 2025),normal
+2023-06-22,24,73981,77759,76607,75348,2023,6,summer (Jun-Sep),train (before 2025),normal
+2023-06-23,24,75912,73981,75404,77262,2023,6,summer (Jun-Sep),train (before 2025),normal
+2023-06-24,24,77282,75912,74632,78855,2023,6,summer (Jun-Sep),train (before 2025),normal
+2023-06-25,24,78968,77282,74001,82287,2023,6,summer (Jun-Sep),train (before 2025),normal
+2023-06-26,24,80155,78968,79311,82177,2023,6,summer (Jun-Sep),train (before 2025),normal
+2023-06-27,24,80823,80155,79211,83040,2023,6,summer (Jun-Sep),train (before 2025),normal
+2023-06-28,24,80005,80823,77759,82156,2023,6,summer (Jun-Sep),train (before 2025),normal
+2023-06-29,24,80095,80005,73981,81768,2023,6,summer (Jun-Sep),train (before 2025),normal
+2023-06-30,24,78261,80095,75912,81376,2023,6,summer (Jun-Sep),train (before 2025),normal
+2023-07-01,24,70079,78261,77282,78060,2023,7,summer (Jun-Sep),train (before 2025),normal
+2023-07-02,24,69614,70079,78968,71029,2023,7,summer (Jun-Sep),train (before 2025),normal
+2023-07-03,24,75442,69614,80155,77943,2023,7,summer (Jun-Sep),train (before 2025),normal
+2023-07-04,24,72168,75442,80823,75380,2023,7,summer (Jun-Sep),train (before 2025),normal
+2023-07-05,24,75814,72168,80005,78193,2023,7,summer (Jun-Sep),train (before 2025),normal
+2023-07-06,24,68220,75814,80095,71463,2023,7,summer (Jun-Sep),train (before 2025),normal
+2023-07-07,24,72329,68220,78261,75402,2023,7,summer (Jun-Sep),train (before 2025),normal
+2023-07-08,24,75165,72329,70079,74957,2023,7,summer (Jun-Sep),train (before 2025),normal
+2023-07-09,24,74747,75165,69614,76515,2023,7,summer (Jun-Sep),train (before 2025),normal
+2023-07-10,24,79692,74747,75442,80806,2023,7,summer (Jun-Sep),train (before 2025),normal
+2023-07-11,24,78802,79692,72168,80893,2023,7,summer (Jun-Sep),train (before 2025),normal
+2023-07-12,24,81347,78802,75814,83455,2023,7,summer (Jun-Sep),train (before 2025),normal
+2023-07-13,24,81393,81347,68220,84278,2023,7,summer (Jun-Sep),train (before 2025),normal
+2023-07-14,24,80855,81393,72329,84137,2023,7,summer (Jun-Sep),train (before 2025),normal
+2023-07-15,24,78444,80855,75165,81241,2023,7,summer (Jun-Sep),train (before 2025),normal
+2023-07-16,24,74164,78444,74747,78001,2023,7,summer (Jun-Sep),train (before 2025),normal
+2023-07-17,24,81907,74164,79692,83584,2023,7,summer (Jun-Sep),train (before 2025),normal
+2023-07-18,24,82579,81907,78802,84756,2023,7,summer (Jun-Sep),train (before 2025),normal
+2023-07-19,24,82466,82579,81347,83532,2023,7,summer (Jun-Sep),train (before 2025),normal
+2023-07-20,24,82099,82466,81393,83379,2023,7,summer (Jun-Sep),train (before 2025),normal
+2023-07-21,24,81301,82099,80855,82768,2023,7,summer (Jun-Sep),train (before 2025),normal
+2023-07-22,24,77861,81301,78444,79905,2023,7,summer (Jun-Sep),train (before 2025),normal
+2023-07-23,24,75613,77861,74164,80039,2023,7,summer (Jun-Sep),train (before 2025),normal
+2023-07-24,24,81360,75613,81907,82945,2023,7,summer (Jun-Sep),train (before 2025),normal
+2023-07-25,24,81739,81360,82579,83115,2023,7,summer (Jun-Sep),train (before 2025),normal
+2023-07-26,24,81610,81739,82466,82563,2023,7,summer (Jun-Sep),train (before 2025),normal
+2023-07-27,24,80793,81610,82099,82004,2023,7,summer (Jun-Sep),train (before 2025),normal
+2023-07-28,24,80048,80793,81301,81137,2023,7,summer (Jun-Sep),train (before 2025),normal
+2023-07-29,24,78707,80048,77861,79765,2023,7,summer (Jun-Sep),train (before 2025),normal
+2023-07-30,24,80916,78707,75613,80362,2023,7,summer (Jun-Sep),train (before 2025),normal
+2023-07-31,24,83046,80916,81360,84332,2023,7,summer (Jun-Sep),train (before 2025),normal
+2023-08-01,24,83598,83046,81739,85254,2023,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2023-08-02,24,83402,83598,81610,84335,2023,8,summer (Jun-Sep),train (before 2025),normal
+2023-08-03,24,83514,83402,80793,84364,2023,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2023-08-04,24,83364,83514,80048,84991,2023,8,summer (Jun-Sep),train (before 2025),normal
+2023-08-05,24,83460,83364,78707,83651,2023,8,summer (Jun-Sep),train (before 2025),normal
+2023-08-06,24,82690,83460,80916,84309,2023,8,summer (Jun-Sep),train (before 2025),normal
+2023-08-07,24,83849,82690,83046,86067,2023,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2023-08-08,24,83079,83849,83598,84708,2023,8,summer (Jun-Sep),train (before 2025),normal
+2023-08-09,24,83961,83079,83402,86021,2023,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2023-08-10,24,85432,83961,83514,86621,2023,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2023-08-11,24,84922,85432,83364,86017,2023,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2023-08-12,24,84607,84922,83460,84768,2023,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2023-08-13,24,84596,84607,82690,84308,2023,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2023-08-14,24,84757,84596,83849,85261,2023,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2023-08-15,24,79975,84757,83079,81879,2023,8,summer (Jun-Sep),train (before 2025),normal
+2023-08-16,24,80311,79975,83961,80786,2023,8,summer (Jun-Sep),train (before 2025),normal
+2023-08-17,24,84755,80311,85432,85348,2023,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2023-08-18,24,84973,84755,84922,86895,2023,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2023-08-19,24,84790,84973,84607,84290,2023,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2023-08-20,24,85122,84790,84596,84075,2023,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2023-08-21,24,84582,85122,84757,86120,2023,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2023-08-22,24,78832,84582,79975,80352,2023,8,summer (Jun-Sep),train (before 2025),normal
+2023-08-23,24,84252,78832,80311,83285,2023,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2023-08-24,24,84242,84252,84755,85278,2023,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2023-08-25,24,84196,84242,84973,85236,2023,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2023-08-26,24,81653,84196,84790,82270,2023,8,summer (Jun-Sep),train (before 2025),normal
+2023-08-27,24,80389,81653,85122,81175,2023,8,summer (Jun-Sep),train (before 2025),normal
+2023-08-28,24,77978,80389,84582,79877,2023,8,summer (Jun-Sep),train (before 2025),normal
+2023-08-29,24,76797,77978,78832,77375,2023,8,summer (Jun-Sep),train (before 2025),normal
+2023-08-30,24,77349,76797,84252,77960,2023,8,summer (Jun-Sep),train (before 2025),normal
+2023-08-31,24,78136,77349,84242,79224,2023,8,summer (Jun-Sep),train (before 2025),normal
+2023-09-01,24,76727,78136,84196,76911,2023,9,summer (Jun-Sep),train (before 2025),normal
+2023-09-02,24,75299,76727,81653,75990,2023,9,summer (Jun-Sep),train (before 2025),normal
+2023-09-03,24,75408,75299,80389,75183,2023,9,summer (Jun-Sep),train (before 2025),normal
+2023-09-04,24,78447,75408,77978,79550,2023,9,summer (Jun-Sep),train (before 2025),normal
+2023-09-05,24,81671,78447,76797,80280,2023,9,summer (Jun-Sep),train (before 2025),normal
+2023-09-06,24,82692,81671,77349,82625,2023,9,summer (Jun-Sep),train (before 2025),normal
+2023-09-07,24,83913,82692,78136,83688,2023,9,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2023-09-08,24,84185,83913,76727,84912,2023,9,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2023-09-09,24,77668,84185,75299,78780,2023,9,summer (Jun-Sep),train (before 2025),normal
+2023-09-10,24,73293,77668,75408,73814,2023,9,summer (Jun-Sep),train (before 2025),normal
+2023-09-11,24,71476,73293,78447,71530,2023,9,summer (Jun-Sep),train (before 2025),normal
+2023-09-12,24,69004,71476,81671,68925,2023,9,summer (Jun-Sep),train (before 2025),normal
+2023-09-13,24,65730,69004,82692,66901,2023,9,summer (Jun-Sep),train (before 2025),normal
+2023-09-14,24,62558,65730,83913,67717,2023,9,summer (Jun-Sep),train (before 2025),normal
+2023-09-15,24,63563,62558,84185,69585,2023,9,summer (Jun-Sep),train (before 2025),normal
+2023-09-16,24,60630,63563,77668,65918,2023,9,summer (Jun-Sep),train (before 2025),normal
+2023-09-17,24,67359,60630,73293,69806,2023,9,summer (Jun-Sep),train (before 2025),normal
+2023-09-18,24,71294,67359,71476,72335,2023,9,summer (Jun-Sep),train (before 2025),normal
+2023-09-19,24,72180,71294,69004,72180,2023,9,summer (Jun-Sep),train (before 2025),normal
+2023-09-20,24,74428,72180,65730,73795,2023,9,summer (Jun-Sep),train (before 2025),normal
+2023-09-21,24,75479,74428,62558,75008,2023,9,summer (Jun-Sep),train (before 2025),normal
+2023-09-22,24,77756,75479,63563,75486,2023,9,summer (Jun-Sep),train (before 2025),normal
+2023-09-23,24,77765,77756,60630,76480,2023,9,summer (Jun-Sep),train (before 2025),normal
+2023-09-24,24,77104,77765,67359,77340,2023,9,summer (Jun-Sep),train (before 2025),normal
+2023-09-25,24,74041,77104,71294,74443,2023,9,summer (Jun-Sep),train (before 2025),normal
+2023-09-26,24,73216,74041,72180,73949,2023,9,summer (Jun-Sep),train (before 2025),normal
+2023-09-27,24,73337,73216,74428,74200,2023,9,summer (Jun-Sep),train (before 2025),normal
+2023-09-28,24,74927,73337,75479,74562,2023,9,summer (Jun-Sep),train (before 2025),normal
+2023-09-29,24,74509,74927,77756,74042,2023,9,summer (Jun-Sep),train (before 2025),normal
+2023-09-30,24,71616,74509,77765,71566,2023,9,summer (Jun-Sep),train (before 2025),normal
+2023-10-01,24,67638,71616,77104,70366,2023,10,shoulder,train (before 2025),normal
+2023-10-02,24,68979,67638,74041,71109,2023,10,shoulder,train (before 2025),normal
+2023-10-03,24,66128,68979,73216,69872,2023,10,shoulder,train (before 2025),normal
+2023-10-04,24,71555,66128,73337,69256,2023,10,shoulder,train (before 2025),normal
+2023-10-05,24,55328,71555,74927,62371,2023,10,shoulder,train (before 2025),normal
+2023-10-06,24,59642,55328,74509,58640,2023,10,shoulder,train (before 2025),normal
+2023-10-07,24,46678,59642,71616,46824,2023,10,shoulder,train (before 2025),normal
+2023-10-08,24,48031,46678,67638,46887,2023,10,shoulder,train (before 2025),normal
+2023-10-09,24,56833,48031,68979,55870,2023,10,shoulder,train (before 2025),normal
+2023-10-10,24,54163,56833,66128,55978,2023,10,shoulder,train (before 2025),normal
+2023-10-11,24,50254,54163,71555,58578,2023,10,shoulder,train (before 2025),normal
+2023-10-12,24,56888,50254,55328,57867,2023,10,shoulder,train (before 2025),normal
+2023-10-13,24,61058,56888,59642,60849,2023,10,shoulder,train (before 2025),normal
+2023-10-14,24,45772,61058,46678,48310,2023,10,shoulder,train (before 2025),normal
+2023-10-15,24,45254,45772,48031,44767,2023,10,shoulder,train (before 2025),normal
+2023-10-16,24,45620,45254,56833,45802,2023,10,shoulder,train (before 2025),normal
+2023-10-17,24,47218,45620,54163,47425,2023,10,shoulder,train (before 2025),normal
+2023-10-18,24,51435,47218,50254,51114,2023,10,shoulder,train (before 2025),normal
+2023-10-19,24,56434,51435,56888,56762,2023,10,shoulder,train (before 2025),normal
+2023-10-20,24,61216,56434,61058,62801,2023,10,shoulder,train (before 2025),normal
+2023-10-21,24,58031,61216,45772,61196,2023,10,shoulder,train (before 2025),normal
+2023-10-22,24,57275,58031,45254,59056,2023,10,shoulder,train (before 2025),normal
+2023-10-23,24,57268,57275,45620,58813,2023,10,shoulder,train (before 2025),normal
+2023-10-24,24,56047,57268,47218,59746,2023,10,shoulder,train (before 2025),normal
+2023-10-25,24,58053,56047,51435,60823,2023,10,shoulder,train (before 2025),normal
+2023-10-26,24,57853,58053,56434,58669,2023,10,shoulder,train (before 2025),normal
+2023-10-27,24,61348,57853,61216,60440,2023,10,shoulder,train (before 2025),normal
+2023-10-28,24,54229,61348,58031,55189,2023,10,shoulder,train (before 2025),normal
+2023-10-29,24,52396,54229,57275,53201,2023,10,shoulder,train (before 2025),normal
+2023-10-30,24,50878,52396,57268,55347,2023,10,shoulder,train (before 2025),normal
+2023-10-31,24,51643,50878,56047,57474,2023,10,shoulder,train (before 2025),normal
+2023-11-01,24,52910,51643,58053,56956,2023,11,shoulder,train (before 2025),normal
+2023-11-02,24,52357,52910,57853,53930,2023,11,shoulder,train (before 2025),normal
+2023-11-03,24,47075,52357,61348,46822,2023,11,shoulder,train (before 2025),normal
+2023-11-04,24,46140,47075,54229,45997,2023,11,shoulder,train (before 2025),normal
+2023-11-05,24,48507,46140,52396,47533,2023,11,shoulder,train (before 2025),normal
+2023-11-06,24,52643,48507,50878,52290,2023,11,shoulder,train (before 2025),normal
+2023-11-07,24,56710,52643,51643,55524,2023,11,shoulder,train (before 2025),normal
+2023-11-08,24,56881,56710,52910,56552,2023,11,shoulder,train (before 2025),normal
+2023-11-09,24,49746,56881,52357,50589,2023,11,shoulder,train (before 2025),normal
+2023-11-10,24,45620,49746,47075,46870,2023,11,shoulder,train (before 2025),normal
+2023-11-11,24,43822,45620,46140,44591,2023,11,shoulder,train (before 2025),normal
+2023-11-12,24,45192,43822,48507,42961,2023,11,shoulder,train (before 2025),normal
+2023-11-13,24,45673,45192,52643,46039,2023,11,shoulder,train (before 2025),normal
+2023-11-14,24,46248,45673,56710,46532,2023,11,shoulder,train (before 2025),normal
+2023-11-15,24,46221,46248,56881,46775,2023,11,shoulder,train (before 2025),normal
+2023-11-16,24,46539,46221,49746,46342,2023,11,shoulder,train (before 2025),normal
+2023-11-17,24,47520,46539,45620,46690,2023,11,shoulder,train (before 2025),normal
+2023-11-18,24,45059,47520,43822,45311,2023,11,shoulder,train (before 2025),normal
+2023-11-19,24,46010,45059,45192,46932,2023,11,shoulder,train (before 2025),normal
+2023-11-20,24,49513,46010,45673,48974,2023,11,shoulder,train (before 2025),normal
+2023-11-21,24,47733,49513,46248,47746,2023,11,shoulder,train (before 2025),normal
+2023-11-22,24,49799,47733,46221,49499,2023,11,shoulder,train (before 2025),normal
+2023-11-23,24,47265,49799,46539,49334,2023,11,shoulder,train (before 2025),normal
+2023-11-24,24,44388,47265,47520,46892,2023,11,shoulder,train (before 2025),normal
+2023-11-25,24,44804,44388,45059,44194,2023,11,shoulder,train (before 2025),normal
+2023-11-26,24,49060,44804,46010,48968,2023,11,shoulder,train (before 2025),normal
+2023-11-27,24,54761,49060,49513,53546,2023,11,shoulder,train (before 2025),normal
+2023-11-28,24,50903,54761,47733,53560,2023,11,shoulder,train (before 2025),normal
+2023-11-29,24,51095,50903,49799,49980,2023,11,shoulder,train (before 2025),normal
+2023-11-30,24,47142,51095,47265,47700,2023,11,shoulder,train (before 2025),normal
+2023-12-01,24,46042,47142,44388,51095,2023,12,winter (Dec-Feb),train (before 2025),normal
+2023-12-02,24,45705,46042,44804,47035,2023,12,winter (Dec-Feb),train (before 2025),normal
+2023-12-03,24,45413,45705,49060,45810,2023,12,winter (Dec-Feb),train (before 2025),normal
+2023-12-04,24,48243,45413,54761,47316,2023,12,winter (Dec-Feb),train (before 2025),normal
+2023-12-05,24,49650,48243,50903,49980,2023,12,winter (Dec-Feb),train (before 2025),normal
+2023-12-06,24,48874,49650,51095,49385,2023,12,winter (Dec-Feb),train (before 2025),normal
+2023-12-07,24,48782,48874,47142,48586,2023,12,winter (Dec-Feb),train (before 2025),normal
+2023-12-08,24,48175,48782,46042,48595,2023,12,winter (Dec-Feb),train (before 2025),normal
+2023-12-09,24,47314,48175,45705,46823,2023,12,winter (Dec-Feb),train (before 2025),normal
+2023-12-10,24,50472,47314,45413,51370,2023,12,winter (Dec-Feb),train (before 2025),normal
+2023-12-11,24,57234,50472,48243,56250,2023,12,winter (Dec-Feb),train (before 2025),normal
+2023-12-12,24,52571,57234,49650,51438,2023,12,winter (Dec-Feb),train (before 2025),normal
+2023-12-13,24,50115,52571,48874,52802,2023,12,winter (Dec-Feb),train (before 2025),normal
+2023-12-14,24,49356,50115,48782,50285,2023,12,winter (Dec-Feb),train (before 2025),normal
+2023-12-15,24,48125,49356,48175,49179,2023,12,winter (Dec-Feb),train (before 2025),normal
+2023-12-16,24,46806,48125,47314,47333,2023,12,winter (Dec-Feb),train (before 2025),normal
+2023-12-17,24,49233,46806,50472,48023,2023,12,winter (Dec-Feb),train (before 2025),normal
+2023-12-18,24,50814,49233,57234,51256,2023,12,winter (Dec-Feb),train (before 2025),normal
+2023-12-19,24,52863,50814,52571,52682,2023,12,winter (Dec-Feb),train (before 2025),normal
+2023-12-20,24,48259,52863,50115,48572,2023,12,winter (Dec-Feb),train (before 2025),normal
+2023-12-21,24,47849,48259,49356,47508,2023,12,winter (Dec-Feb),train (before 2025),normal
+2023-12-22,24,46220,47849,48125,48017,2023,12,winter (Dec-Feb),train (before 2025),normal
+2023-12-23,24,45568,46220,46806,42091,2023,12,winter (Dec-Feb),train (before 2025),normal
+2023-12-24,24,44673,45568,49233,43942,2023,12,winter (Dec-Feb),train (before 2025),normal
+2023-12-25,24,46372,44673,50814,47693,2023,12,winter (Dec-Feb),train (before 2025),normal
+2023-12-26,24,52116,46372,52863,48086,2023,12,winter (Dec-Feb),train (before 2025),normal
+2023-12-27,24,51583,52116,48259,47659,2023,12,winter (Dec-Feb),train (before 2025),normal
+2023-12-28,24,52748,51583,47849,49115,2023,12,winter (Dec-Feb),train (before 2025),normal
+2023-12-29,24,55809,52748,46220,52056,2023,12,winter (Dec-Feb),train (before 2025),normal
+2023-12-30,24,53032,55809,45568,49545,2023,12,winter (Dec-Feb),train (before 2025),normal
+2023-12-31,24,47666,53032,44673,44828,2023,12,winter (Dec-Feb),train (before 2025),normal
+2024-01-01,24,49452,47666,46372,46823,2024,1,winter (Dec-Feb),train (before 2025),normal
+2024-01-02,24,54173,49452,52116,49494,2024,1,winter (Dec-Feb),train (before 2025),normal
+2024-01-03,24,52678,54173,51583,54271,2024,1,winter (Dec-Feb),train (before 2025),normal
+2024-01-04,24,54184,52678,52748,56438,2024,1,winter (Dec-Feb),train (before 2025),normal
+2024-01-05,24,50384,54184,55809,52095,2024,1,winter (Dec-Feb),train (before 2025),normal
+2024-01-06,24,51248,50384,53032,51526,2024,1,winter (Dec-Feb),train (before 2025),normal
+2024-01-07,24,51837,51248,47666,52713,2024,1,winter (Dec-Feb),train (before 2025),normal
+2024-01-08,24,51261,51837,49452,51571,2024,1,winter (Dec-Feb),train (before 2025),normal
+2024-01-09,24,58814,51261,54173,57676,2024,1,winter (Dec-Feb),train (before 2025),normal
+2024-01-10,24,60977,58814,52678,56612,2024,1,winter (Dec-Feb),train (before 2025),normal
+2024-01-11,24,52739,60977,54184,51914,2024,1,winter (Dec-Feb),train (before 2025),normal
+2024-01-12,24,54688,52739,50384,55656,2024,1,winter (Dec-Feb),train (before 2025),normal
+2024-01-13,24,57439,54688,51248,55115,2024,1,winter (Dec-Feb),train (before 2025),normal
+2024-01-14,24,70974,57439,51837,73324,2024,1,winter (Dec-Feb),train (before 2025),normal
+2024-01-15,24,76339,70974,51261,83561,2024,1,winter (Dec-Feb),train (before 2025),normal
+2024-01-16,24,78155,76339,58814,87055,2024,1,winter (Dec-Feb),train (before 2025),normal
+2024-01-17,24,77370,78155,60977,80856,2024,1,winter (Dec-Feb),train (before 2025),normal
+2024-01-18,24,60103,77370,52739,63101,2024,1,winter (Dec-Feb),train (before 2025),normal
+2024-01-19,24,62802,60103,54688,64777,2024,1,winter (Dec-Feb),train (before 2025),normal
+2024-01-20,24,68723,62802,57439,68840,2024,1,winter (Dec-Feb),train (before 2025),normal
+2024-01-21,24,62434,68723,70974,59209,2024,1,winter (Dec-Feb),train (before 2025),normal
+2024-01-22,24,57966,62434,76339,58771,2024,1,winter (Dec-Feb),train (before 2025),normal
+2024-01-23,24,51156,57966,78155,53266,2024,1,winter (Dec-Feb),train (before 2025),normal
+2024-01-24,24,50170,51156,77370,51686,2024,1,winter (Dec-Feb),train (before 2025),normal
+2024-01-25,24,48337,50170,60103,49268,2024,1,winter (Dec-Feb),train (before 2025),normal
+2024-01-26,24,48061,48337,62802,48383,2024,1,winter (Dec-Feb),train (before 2025),normal
+2024-01-27,24,48647,48061,68723,49959,2024,1,winter (Dec-Feb),train (before 2025),normal
+2024-01-28,24,51597,48647,62434,51815,2024,1,winter (Dec-Feb),train (before 2025),normal
+2024-01-29,24,54806,51597,57966,52475,2024,1,winter (Dec-Feb),train (before 2025),normal
+2024-01-30,24,50751,54806,51156,51331,2024,1,winter (Dec-Feb),train (before 2025),normal
+2024-01-31,24,49430,50751,50170,50879,2024,1,winter (Dec-Feb),train (before 2025),normal
+2024-02-01,24,46361,49430,48337,48450,2024,2,winter (Dec-Feb),train (before 2025),normal
+2024-02-02,24,45477,46361,48061,46393,2024,2,winter (Dec-Feb),train (before 2025),normal
+2024-02-03,24,43725,45477,48647,44825,2024,2,winter (Dec-Feb),train (before 2025),normal
+2024-02-04,24,45926,43725,51597,46183,2024,2,winter (Dec-Feb),train (before 2025),normal
+2024-02-05,24,47542,45926,54806,48164,2024,2,winter (Dec-Feb),train (before 2025),normal
+2024-02-06,24,51134,47542,50751,51337,2024,2,winter (Dec-Feb),train (before 2025),normal
+2024-02-07,24,48126,51134,49430,49527,2024,2,winter (Dec-Feb),train (before 2025),normal
+2024-02-08,24,46390,48126,46361,46816,2024,2,winter (Dec-Feb),train (before 2025),normal
+2024-02-09,24,46468,46390,45477,46191,2024,2,winter (Dec-Feb),train (before 2025),normal
+2024-02-10,24,45369,46468,43725,45492,2024,2,winter (Dec-Feb),train (before 2025),normal
+2024-02-11,24,47923,45369,45926,46886,2024,2,winter (Dec-Feb),train (before 2025),normal
+2024-02-12,24,53122,47923,47542,55795,2024,2,winter (Dec-Feb),train (before 2025),normal
+2024-02-13,24,56029,53122,51134,54900,2024,2,winter (Dec-Feb),train (before 2025),normal
+2024-02-14,24,51071,56029,48126,51545,2024,2,winter (Dec-Feb),train (before 2025),normal
+2024-02-15,24,45477,51071,46390,46891,2024,2,winter (Dec-Feb),train (before 2025),normal
+2024-02-16,24,45709,45477,46468,46606,2024,2,winter (Dec-Feb),train (before 2025),normal
+2024-02-17,24,53925,45709,45369,53143,2024,2,winter (Dec-Feb),train (before 2025),normal
+2024-02-18,24,54999,53925,47923,57603,2024,2,winter (Dec-Feb),train (before 2025),normal
+2024-02-19,24,56182,54999,53122,55099,2024,2,winter (Dec-Feb),train (before 2025),normal
+2024-02-20,24,50117,56182,56029,50633,2024,2,winter (Dec-Feb),train (before 2025),normal
+2024-02-21,24,48196,50117,51071,47720,2024,2,winter (Dec-Feb),train (before 2025),normal
+2024-02-22,24,49124,48196,45477,48328,2024,2,winter (Dec-Feb),train (before 2025),normal
+2024-02-23,24,45448,49124,45709,45566,2024,2,winter (Dec-Feb),train (before 2025),normal
+2024-02-24,24,45288,45448,53925,45592,2024,2,winter (Dec-Feb),train (before 2025),normal
+2024-02-25,24,48105,45288,54999,48018,2024,2,winter (Dec-Feb),train (before 2025),normal
+2024-02-26,24,54001,48105,56182,56437,2024,2,winter (Dec-Feb),train (before 2025),normal
+2024-02-27,24,52635,54001,50117,57173,2024,2,winter (Dec-Feb),train (before 2025),normal
+2024-02-28,24,49929,52635,48196,49580,2024,2,winter (Dec-Feb),train (before 2025),normal
+2024-02-29,24,51628,49929,49124,52708,2024,2,winter (Dec-Feb),train (before 2025),normal
+2024-03-01,24,50274,51628,45448,51303,2024,3,shoulder,train (before 2025),normal
+2024-03-02,24,45560,50274,45288,47005,2024,3,shoulder,train (before 2025),normal
+2024-03-03,24,49239,45560,48105,48074,2024,3,shoulder,train (before 2025),normal
+2024-03-04,24,52987,49239,54001,52139,2024,3,shoulder,train (before 2025),normal
+2024-03-05,24,55317,52987,52635,56484,2024,3,shoulder,train (before 2025),normal
+2024-03-06,24,52417,55317,49929,52206,2024,3,shoulder,train (before 2025),normal
+2024-03-07,24,49292,52417,51628,49644,2024,3,shoulder,train (before 2025),normal
+2024-03-08,24,51306,49292,50274,49872,2024,3,shoulder,train (before 2025),normal
+2024-03-09,24,45014,51306,45560,46066,2024,3,shoulder,train (before 2025),normal
+2024-03-10,23,43280,45014,49239,44982,2024,3,shoulder,train (before 2025),normal
+2024-03-11,24,45636,43280,52987,46195,2024,3,shoulder,train (before 2025),normal
+2024-03-12,24,47144,45636,55317,47513,2024,3,shoulder,train (before 2025),normal
+2024-03-13,24,53344,47144,52417,53096,2024,3,shoulder,train (before 2025),normal
+2024-03-14,24,52717,53344,49292,52334,2024,3,shoulder,train (before 2025),normal
+2024-03-15,24,50091,52717,51306,50166,2024,3,shoulder,train (before 2025),normal
+2024-03-16,24,46348,50091,45014,45879,2024,3,shoulder,train (before 2025),normal
+2024-03-17,24,46166,46348,43280,45530,2024,3,shoulder,train (before 2025),normal
+2024-03-18,24,45779,46166,45636,46937,2024,3,shoulder,train (before 2025),normal
+2024-03-19,24,47723,45779,47144,48452,2024,3,shoulder,train (before 2025),normal
+2024-03-20,24,45785,47723,53344,47361,2024,3,shoulder,train (before 2025),normal
+2024-03-21,24,46639,45785,52717,46612,2024,3,shoulder,train (before 2025),normal
+2024-03-22,24,48185,46639,50091,46789,2024,3,shoulder,train (before 2025),normal
+2024-03-23,24,45231,48185,46348,45369,2024,3,shoulder,train (before 2025),normal
+2024-03-24,24,46506,45231,46166,45592,2024,3,shoulder,train (before 2025),normal
+2024-03-25,24,48251,46506,45779,49097,2024,3,shoulder,train (before 2025),normal
+2024-03-26,24,46617,48251,47723,46273,2024,3,shoulder,train (before 2025),normal
+2024-03-27,24,46593,46617,45785,48451,2024,3,shoulder,train (before 2025),normal
+2024-03-28,24,46660,46593,46639,47949,2024,3,shoulder,train (before 2025),normal
+2024-03-29,24,47750,46660,48185,47851,2024,3,shoulder,train (before 2025),normal
+2024-03-30,24,47494,47750,45231,49409,2024,3,shoulder,train (before 2025),normal
+2024-03-31,24,49091,47494,46506,52038,2024,3,shoulder,train (before 2025),normal
+2024-04-01,24,54791,49091,48251,57428,2024,4,shoulder,train (before 2025),normal
+2024-04-02,24,49747,54791,46617,49922,2024,4,shoulder,train (before 2025),normal
+2024-04-03,24,47421,49747,46593,48074,2024,4,shoulder,train (before 2025),normal
+2024-04-04,24,52662,47421,46660,50782,2024,4,shoulder,train (before 2025),normal
+2024-04-05,24,55240,52662,47750,54191,2024,4,shoulder,train (before 2025),normal
+2024-04-06,24,48996,55240,47494,50383,2024,4,shoulder,train (before 2025),normal
+2024-04-07,24,52065,48996,49091,50990,2024,4,shoulder,train (before 2025),normal
+2024-04-08,24,53156,52065,54791,54144,2024,4,shoulder,train (before 2025),normal
+2024-04-09,24,52391,53156,49747,55565,2024,4,shoulder,train (before 2025),normal
+2024-04-10,24,47443,52391,47421,48323,2024,4,shoulder,train (before 2025),normal
+2024-04-11,24,49544,47443,52662,49936,2024,4,shoulder,train (before 2025),normal
+2024-04-12,24,51350,49544,55240,49037,2024,4,shoulder,train (before 2025),normal
+2024-04-13,24,51653,51350,48996,50597,2024,4,shoulder,train (before 2025),normal
+2024-04-14,24,55778,51653,52065,55206,2024,4,shoulder,train (before 2025),normal
+2024-04-15,24,55719,55778,53156,56527,2024,4,shoulder,train (before 2025),normal
+2024-04-16,24,57055,55719,52391,60626,2024,4,shoulder,train (before 2025),normal
+2024-04-17,24,58990,57055,47443,61106,2024,4,shoulder,train (before 2025),normal
+2024-04-18,24,62602,58990,49544,62543,2024,4,shoulder,train (before 2025),normal
+2024-04-19,24,52862,62602,51350,53621,2024,4,shoulder,train (before 2025),normal
+2024-04-20,24,49057,52862,51653,49605,2024,4,shoulder,train (before 2025),normal
+2024-04-21,24,44671,49057,55778,44150,2024,4,shoulder,train (before 2025),normal
+2024-04-22,24,47253,44671,55719,46939,2024,4,shoulder,train (before 2025),normal
+2024-04-23,24,50147,47253,57055,50161,2024,4,shoulder,train (before 2025),normal
+2024-04-24,24,58363,50147,58990,56720,2024,4,shoulder,train (before 2025),normal
+2024-04-25,24,55438,58363,62602,57736,2024,4,shoulder,train (before 2025),normal
+2024-04-26,24,55441,55438,52862,56502,2024,4,shoulder,train (before 2025),normal
+2024-04-27,24,56453,55441,49057,55864,2024,4,shoulder,train (before 2025),normal
+2024-04-28,24,54162,56453,44671,54183,2024,4,shoulder,train (before 2025),normal
+2024-04-29,24,63135,54162,47253,60042,2024,4,shoulder,train (before 2025),normal
+2024-04-30,24,64254,63135,50147,62122,2024,4,shoulder,train (before 2025),normal
+2024-05-01,24,58769,64254,58363,60930,2024,5,shoulder,train (before 2025),normal
+2024-05-02,24,56671,58769,55438,59642,2024,5,shoulder,train (before 2025),normal
+2024-05-03,24,57653,56671,55441,59817,2024,5,shoulder,train (before 2025),normal
+2024-05-04,24,55730,57653,56453,57008,2024,5,shoulder,train (before 2025),normal
+2024-05-05,24,53693,55730,54162,52649,2024,5,shoulder,train (before 2025),normal
+2024-05-06,24,62885,53693,63135,65343,2024,5,shoulder,train (before 2025),normal
+2024-05-07,24,68991,62885,64254,68016,2024,5,shoulder,train (before 2025),normal
+2024-05-08,24,68911,68991,58769,70787,2024,5,shoulder,train (before 2025),normal
+2024-05-09,24,66908,68911,56671,67790,2024,5,shoulder,train (before 2025),normal
+2024-05-10,24,60498,66908,57653,59886,2024,5,shoulder,train (before 2025),normal
+2024-05-11,24,52950,60498,55730,54931,2024,5,shoulder,train (before 2025),normal
+2024-05-12,24,52041,52950,53693,54047,2024,5,shoulder,train (before 2025),normal
+2024-05-13,24,57213,52041,62885,60130,2024,5,shoulder,train (before 2025),normal
+2024-05-14,24,64494,57213,68991,65275,2024,5,shoulder,train (before 2025),normal
+2024-05-15,24,68485,64494,68911,67040,2024,5,shoulder,train (before 2025),normal
+2024-05-16,24,54902,68485,66908,58517,2024,5,shoulder,train (before 2025),normal
+2024-05-17,24,55649,54902,60498,60905,2024,5,shoulder,train (before 2025),normal
+2024-05-18,24,67115,55649,52950,64046,2024,5,shoulder,train (before 2025),normal
+2024-05-19,24,69561,67115,52041,66156,2024,5,shoulder,train (before 2025),normal
+2024-05-20,24,72248,69561,57213,70838,2024,5,shoulder,train (before 2025),normal
+2024-05-21,24,70941,72248,64494,72556,2024,5,shoulder,train (before 2025),normal
+2024-05-22,24,67984,70941,68485,69359,2024,5,shoulder,train (before 2025),normal
+2024-05-23,24,70902,67984,54902,70852,2024,5,shoulder,train (before 2025),normal
+2024-05-24,24,72687,70902,55649,75277,2024,5,shoulder,train (before 2025),normal
+2024-05-25,24,73748,72687,67115,74278,2024,5,shoulder,train (before 2025),normal
+2024-05-26,24,73752,73748,69561,75126,2024,5,shoulder,train (before 2025),normal
+2024-05-27,24,77120,73752,72248,76098,2024,5,shoulder,train (before 2025),normal
+2024-05-28,24,60909,77120,70941,70181,2024,5,shoulder,train (before 2025),normal
+2024-05-29,24,68850,60909,67984,64478,2024,5,shoulder,train (before 2025),normal
+2024-05-30,24,66067,68850,70902,65675,2024,5,shoulder,train (before 2025),normal
+2024-05-31,24,64184,66067,72687,65765,2024,5,shoulder,train (before 2025),normal
+2024-06-01,24,64199,64184,73748,65102,2024,6,summer (Jun-Sep),train (before 2025),normal
+2024-06-02,24,69024,64199,73752,67470,2024,6,summer (Jun-Sep),train (before 2025),normal
+2024-06-03,24,71574,69024,77120,72293,2024,6,summer (Jun-Sep),train (before 2025),normal
+2024-06-04,24,75531,71574,60909,76484,2024,6,summer (Jun-Sep),train (before 2025),normal
+2024-06-05,24,69182,75531,68850,76112,2024,6,summer (Jun-Sep),train (before 2025),normal
+2024-06-06,24,75414,69182,66067,76563,2024,6,summer (Jun-Sep),train (before 2025),normal
+2024-06-07,24,76251,75414,64184,77473,2024,6,summer (Jun-Sep),train (before 2025),normal
+2024-06-08,24,75758,76251,64199,75336,2024,6,summer (Jun-Sep),train (before 2025),normal
+2024-06-09,24,74938,75758,69024,73620,2024,6,summer (Jun-Sep),train (before 2025),normal
+2024-06-10,24,70757,74938,71574,71519,2024,6,summer (Jun-Sep),train (before 2025),normal
+2024-06-11,24,68596,70757,75531,71750,2024,6,summer (Jun-Sep),train (before 2025),normal
+2024-06-12,24,72135,68596,69182,71778,2024,6,summer (Jun-Sep),train (before 2025),normal
+2024-06-13,24,76013,72135,75414,76217,2024,6,summer (Jun-Sep),train (before 2025),normal
+2024-06-14,24,75856,76013,76251,77484,2024,6,summer (Jun-Sep),train (before 2025),normal
+2024-06-15,24,74757,75856,75758,75101,2024,6,summer (Jun-Sep),train (before 2025),normal
+2024-06-16,24,75393,74757,74938,73766,2024,6,summer (Jun-Sep),train (before 2025),normal
+2024-06-17,24,76099,75393,70757,71691,2024,6,summer (Jun-Sep),train (before 2025),normal
+2024-06-18,24,73435,76099,68596,70578,2024,6,summer (Jun-Sep),train (before 2025),normal
+2024-06-19,24,62858,73435,72135,64700,2024,6,summer (Jun-Sep),train (before 2025),normal
+2024-06-20,24,71604,62858,76013,70300,2024,6,summer (Jun-Sep),train (before 2025),normal
+2024-06-21,24,75245,71604,75856,71334,2024,6,summer (Jun-Sep),train (before 2025),normal
+2024-06-22,24,74826,75245,74757,74183,2024,6,summer (Jun-Sep),train (before 2025),normal
+2024-06-23,24,76270,74826,75393,76328,2024,6,summer (Jun-Sep),train (before 2025),normal
+2024-06-24,24,78079,76270,76099,79213,2024,6,summer (Jun-Sep),train (before 2025),normal
+2024-06-25,24,79048,78079,73435,79103,2024,6,summer (Jun-Sep),train (before 2025),normal
+2024-06-26,24,78955,79048,62858,79974,2024,6,summer (Jun-Sep),train (before 2025),normal
+2024-06-27,24,80080,78955,71604,82086,2024,6,summer (Jun-Sep),train (before 2025),normal
+2024-06-28,24,80024,80080,75245,81184,2024,6,summer (Jun-Sep),train (before 2025),normal
+2024-06-29,24,79693,80024,74826,78549,2024,6,summer (Jun-Sep),train (before 2025),normal
+2024-06-30,24,79655,79693,76270,78553,2024,6,summer (Jun-Sep),train (before 2025),normal
+2024-07-01,24,81200,79655,78079,82586,2024,7,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2024-07-02,24,81108,81200,79048,83122,2024,7,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2024-07-03,24,80711,81108,78955,82154,2024,7,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2024-07-04,24,80689,80711,80080,80187,2024,7,summer (Jun-Sep),train (before 2025),normal
+2024-07-05,24,74013,80689,80024,76531,2024,7,summer (Jun-Sep),train (before 2025),normal
+2024-07-06,24,71277,74013,79693,72885,2024,7,summer (Jun-Sep),train (before 2025),normal
+2024-07-07,24,70636,71277,79655,74801,2024,7,summer (Jun-Sep),train (before 2025),normal
+2024-07-08,24,54728,70636,81200,65246,2024,7,summer (Jun-Sep),train (before 2025),normal
+2024-07-09,24,66122,54728,81108,73199,2024,7,summer (Jun-Sep),train (before 2025),normal
+2024-07-10,24,69382,66122,80711,73335,2024,7,summer (Jun-Sep),train (before 2025),normal
+2024-07-11,24,69905,69382,80689,71427,2024,7,summer (Jun-Sep),train (before 2025),normal
+2024-07-12,24,66755,69905,74013,71883,2024,7,summer (Jun-Sep),train (before 2025),normal
+2024-07-13,24,67630,66755,71277,68432,2024,7,summer (Jun-Sep),train (before 2025),normal
+2024-07-14,24,72744,67630,70636,73273,2024,7,summer (Jun-Sep),train (before 2025),normal
+2024-07-15,24,79706,72744,54728,78405,2024,7,summer (Jun-Sep),train (before 2025),normal
+2024-07-16,24,79843,79706,66122,80683,2024,7,summer (Jun-Sep),train (before 2025),normal
+2024-07-17,24,74434,79843,69382,80822,2024,7,summer (Jun-Sep),train (before 2025),normal
+2024-07-18,24,72014,74434,69905,74518,2024,7,summer (Jun-Sep),train (before 2025),normal
+2024-07-19,24,74121,72014,66755,74109,2024,7,summer (Jun-Sep),train (before 2025),normal
+2024-07-20,24,73106,74121,67630,73031,2024,7,summer (Jun-Sep),train (before 2025),normal
+2024-07-21,24,67197,73106,72744,70157,2024,7,summer (Jun-Sep),train (before 2025),normal
+2024-07-22,24,68578,67197,79706,69121,2024,7,summer (Jun-Sep),train (before 2025),normal
+2024-07-23,24,64897,68578,79843,66315,2024,7,summer (Jun-Sep),train (before 2025),normal
+2024-07-24,24,69376,64897,74434,65958,2024,7,summer (Jun-Sep),train (before 2025),normal
+2024-07-25,24,66614,69376,72014,68161,2024,7,summer (Jun-Sep),train (before 2025),normal
+2024-07-26,24,64396,66614,74121,64652,2024,7,summer (Jun-Sep),train (before 2025),normal
+2024-07-27,24,65673,64396,73106,64519,2024,7,summer (Jun-Sep),train (before 2025),normal
+2024-07-28,24,69800,65673,67197,70554,2024,7,summer (Jun-Sep),train (before 2025),normal
+2024-07-29,24,79784,69800,68578,77611,2024,7,summer (Jun-Sep),train (before 2025),normal
+2024-07-30,24,79436,79784,64897,78688,2024,7,summer (Jun-Sep),train (before 2025),normal
+2024-07-31,24,79682,79436,69376,80362,2024,7,summer (Jun-Sep),train (before 2025),normal
+2024-08-01,24,80149,79682,66614,80798,2024,8,summer (Jun-Sep),train (before 2025),normal
+2024-08-02,24,80575,80149,64396,83389,2024,8,summer (Jun-Sep),train (before 2025),normal
+2024-08-03,24,79836,80575,65673,81123,2024,8,summer (Jun-Sep),train (before 2025),normal
+2024-08-04,24,76958,79836,69800,78398,2024,8,summer (Jun-Sep),train (before 2025),normal
+2024-08-05,24,79914,76958,79784,82375,2024,8,summer (Jun-Sep),train (before 2025),normal
+2024-08-06,24,80764,79914,79436,83157,2024,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2024-08-07,24,83477,80764,79682,84874,2024,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2024-08-08,24,83778,83477,80149,85137,2024,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2024-08-09,24,79673,83778,80575,81355,2024,8,summer (Jun-Sep),train (before 2025),normal
+2024-08-10,24,79036,79673,79836,77706,2024,8,summer (Jun-Sep),train (before 2025),normal
+2024-08-11,24,80894,79036,76958,78703,2024,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2024-08-12,24,83118,80894,79914,81824,2024,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2024-08-13,24,83067,83118,80764,82567,2024,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2024-08-14,24,83033,83067,83477,82715,2024,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2024-08-15,24,83248,83033,83778,83186,2024,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2024-08-16,24,83611,83248,79673,84798,2024,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2024-08-17,24,82878,83611,79036,83167,2024,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2024-08-18,24,83266,82878,80894,83899,2024,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2024-08-19,24,85263,83266,83118,86594,2024,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2024-08-20,24,85544,85263,83067,85921,2024,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2024-08-21,24,85036,85544,83033,83909,2024,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2024-08-22,24,84962,85036,83248,83258,2024,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2024-08-23,24,84550,84962,83611,82757,2024,8,summer (Jun-Sep),train (before 2025),extreme (top 5% of year)
+2024-08-24,24,80035,84550,82878,80110,2024,8,summer (Jun-Sep),train (before 2025),normal
+2024-08-25,24,79688,80035,83266,80573,2024,8,summer (Jun-Sep),train (before 2025),normal
+2024-08-26,24,74588,79688,85263,78676,2024,8,summer (Jun-Sep),train (before 2025),normal
+2024-08-27,24,75198,74588,85544,78293,2024,8,summer (Jun-Sep),train (before 2025),normal
+2024-08-28,24,76885,75198,85036,77083,2024,8,summer (Jun-Sep),train (before 2025),normal
+2024-08-29,24,73000,76885,84962,73241,2024,8,summer (Jun-Sep),train (before 2025),normal
+2024-08-30,24,72944,73000,84550,73453,2024,8,summer (Jun-Sep),train (before 2025),normal
+2024-08-31,24,72338,72944,80035,70312,2024,8,summer (Jun-Sep),train (before 2025),normal
+2024-09-01,24,67800,72338,79688,70510,2024,9,summer (Jun-Sep),train (before 2025),normal
+2024-09-02,24,66586,67800,74588,64962,2024,9,summer (Jun-Sep),train (before 2025),normal
+2024-09-03,24,61988,66586,75198,62922,2024,9,summer (Jun-Sep),train (before 2025),normal
+2024-09-04,24,63522,61988,76885,65669,2024,9,summer (Jun-Sep),train (before 2025),normal
+2024-09-05,24,66539,63522,73000,67051,2024,9,summer (Jun-Sep),train (before 2025),normal
+2024-09-06,24,65781,66539,72944,66524,2024,9,summer (Jun-Sep),train (before 2025),normal
+2024-09-07,24,63648,65781,72338,63396,2024,9,summer (Jun-Sep),train (before 2025),normal
+2024-09-08,24,61429,63648,67800,60117,2024,9,summer (Jun-Sep),train (before 2025),normal
+2024-09-09,24,64978,61429,66586,63162,2024,9,summer (Jun-Sep),train (before 2025),normal
+2024-09-10,24,66800,64978,61988,66050,2024,9,summer (Jun-Sep),train (before 2025),normal
+2024-09-11,24,65750,66800,63522,67567,2024,9,summer (Jun-Sep),train (before 2025),normal
+2024-09-12,24,67886,65750,66539,70414,2024,9,summer (Jun-Sep),train (before 2025),normal
+2024-09-13,24,73668,67886,65781,75849,2024,9,summer (Jun-Sep),train (before 2025),normal
+2024-09-14,24,73249,73668,63648,75643,2024,9,summer (Jun-Sep),train (before 2025),normal
+2024-09-15,24,72846,73249,61429,75089,2024,9,summer (Jun-Sep),train (before 2025),normal
+2024-09-16,24,73395,72846,64978,75258,2024,9,summer (Jun-Sep),train (before 2025),normal
+2024-09-17,24,73476,73395,66800,75963,2024,9,summer (Jun-Sep),train (before 2025),normal
+2024-09-18,24,75975,73476,65750,78208,2024,9,summer (Jun-Sep),train (before 2025),normal
+2024-09-19,24,77929,75975,67886,80414,2024,9,summer (Jun-Sep),train (before 2025),normal
+2024-09-20,24,77823,77929,73668,79181,2024,9,summer (Jun-Sep),train (before 2025),normal
+2024-09-21,24,76518,77823,73249,75336,2024,9,summer (Jun-Sep),train (before 2025),normal
+2024-09-22,24,74479,76518,72846,72026,2024,9,summer (Jun-Sep),train (before 2025),normal
+2024-09-23,24,68588,74479,73395,68867,2024,9,summer (Jun-Sep),train (before 2025),normal
+2024-09-24,24,73552,68588,73476,69734,2024,9,summer (Jun-Sep),train (before 2025),normal
+2024-09-25,24,68839,73552,75975,67499,2024,9,summer (Jun-Sep),train (before 2025),normal
+2024-09-26,24,65759,68839,77929,65075,2024,9,summer (Jun-Sep),train (before 2025),normal
+2024-09-27,24,66352,65759,77823,67938,2024,9,summer (Jun-Sep),train (before 2025),normal
+2024-09-28,24,66881,66352,76518,67352,2024,9,summer (Jun-Sep),train (before 2025),normal
+2024-09-29,24,68024,66881,74479,66831,2024,9,summer (Jun-Sep),train (before 2025),normal
+2024-09-30,24,72394,68024,68588,72526,2024,9,summer (Jun-Sep),train (before 2025),normal
+2024-10-01,24,71701,72394,73552,72034,2024,10,shoulder,train (before 2025),normal
+2024-10-02,24,71240,71701,68839,69629,2024,10,shoulder,train (before 2025),normal
+2024-10-03,24,72671,71240,65759,71564,2024,10,shoulder,train (before 2025),normal
+2024-10-04,24,70356,72671,66352,70290,2024,10,shoulder,train (before 2025),normal
+2024-10-05,24,67210,70356,66881,67676,2024,10,shoulder,train (before 2025),normal
+2024-10-06,24,69664,67210,68024,69577,2024,10,shoulder,train (before 2025),normal
+2024-10-07,24,71467,69664,72394,70510,2024,10,shoulder,train (before 2025),normal
+2024-10-08,24,67234,71467,71701,67189,2024,10,shoulder,train (before 2025),normal
+2024-10-09,24,66325,67234,71240,65445,2024,10,shoulder,train (before 2025),normal
+2024-10-10,24,68480,66325,72671,68971,2024,10,shoulder,train (before 2025),normal
+2024-10-11,24,68341,68480,70356,67738,2024,10,shoulder,train (before 2025),normal
+2024-10-12,24,68351,68341,67210,68094,2024,10,shoulder,train (before 2025),normal
+2024-10-13,24,70450,68351,69664,71008,2024,10,shoulder,train (before 2025),normal
+2024-10-14,24,68775,70450,71467,68809,2024,10,shoulder,train (before 2025),normal
+2024-10-15,24,70897,68775,67234,70777,2024,10,shoulder,train (before 2025),normal
+2024-10-16,24,49971,70897,66325,51977,2024,10,shoulder,train (before 2025),normal
+2024-10-17,24,49872,49971,68480,50201,2024,10,shoulder,train (before 2025),normal
+2024-10-18,24,52599,49872,68341,52573,2024,10,shoulder,train (before 2025),normal
+2024-10-19,24,54644,52599,68351,53793,2024,10,shoulder,train (before 2025),normal
+2024-10-20,24,57152,54644,70450,55370,2024,10,shoulder,train (before 2025),normal
+2024-10-21,24,61075,57152,68775,60045,2024,10,shoulder,train (before 2025),normal
+2024-10-22,24,64248,61075,70897,64793,2024,10,shoulder,train (before 2025),normal
+2024-10-23,24,67970,64248,49971,67633,2024,10,shoulder,train (before 2025),normal
+2024-10-24,24,67378,67970,49872,65718,2024,10,shoulder,train (before 2025),normal
+2024-10-25,24,67649,67378,52599,66122,2024,10,shoulder,train (before 2025),normal
+2024-10-26,24,64110,67649,54644,62654,2024,10,shoulder,train (before 2025),normal
+2024-10-27,24,64426,64110,57152,64605,2024,10,shoulder,train (before 2025),normal
+2024-10-28,24,66206,64426,61075,66858,2024,10,shoulder,train (before 2025),normal
+2024-10-29,24,65240,66206,64248,64198,2024,10,shoulder,train (before 2025),normal
+2024-10-30,24,66554,65240,67970,66064,2024,10,shoulder,train (before 2025),normal
+2024-10-31,24,59373,66554,67378,59878,2024,10,shoulder,train (before 2025),normal
+2024-11-01,24,54605,59373,67649,58212,2024,11,shoulder,train (before 2025),normal
+2024-11-02,24,55012,54605,64110,55777,2024,11,shoulder,train (before 2025),normal
+2024-11-03,24,58245,55012,64426,55827,2024,11,shoulder,train (before 2025),normal
+2024-11-04,24,60936,58245,66206,56803,2024,11,shoulder,train (before 2025),normal
+2024-11-05,24,51222,60936,65240,50169,2024,11,shoulder,train (before 2025),normal
+2024-11-06,24,53505,51222,66554,53183,2024,11,shoulder,train (before 2025),normal
+2024-11-07,24,57743,53505,59373,56708,2024,11,shoulder,train (before 2025),normal
+2024-11-08,24,57460,57743,54605,58159,2024,11,shoulder,train (before 2025),normal
+2024-11-09,24,51798,57460,55012,50373,2024,11,shoulder,train (before 2025),normal
+2024-11-10,24,54787,51798,58245,53357,2024,11,shoulder,train (before 2025),normal
+2024-11-11,24,56998,54787,60936,55076,2024,11,shoulder,train (before 2025),normal
+2024-11-12,24,54952,56998,51222,53983,2024,11,shoulder,train (before 2025),normal
+2024-11-13,24,55277,54952,53505,54374,2024,11,shoulder,train (before 2025),normal
+2024-11-14,24,49553,55277,57743,49551,2024,11,shoulder,train (before 2025),normal
+2024-11-15,24,48789,49553,57460,49089,2024,11,shoulder,train (before 2025),normal
+2024-11-16,24,49691,48789,51798,49661,2024,11,shoulder,train (before 2025),normal
+2024-11-17,24,53678,49691,54787,53352,2024,11,shoulder,train (before 2025),normal
+2024-11-18,24,53184,53678,56998,53732,2024,11,shoulder,train (before 2025),normal
+2024-11-19,24,51639,53184,54952,51589,2024,11,shoulder,train (before 2025),normal
+2024-11-20,24,47078,51639,55277,49131,2024,11,shoulder,train (before 2025),normal
+2024-11-21,24,48362,47078,49553,49230,2024,11,shoulder,train (before 2025),normal
+2024-11-22,24,48189,48362,48789,48884,2024,11,shoulder,train (before 2025),normal
+2024-11-23,24,48009,48189,49691,46966,2024,11,shoulder,train (before 2025),normal
+2024-11-24,24,51211,48009,53678,50572,2024,11,shoulder,train (before 2025),normal
+2024-11-25,24,53851,51211,53184,54024,2024,11,shoulder,train (before 2025),normal
+2024-11-26,24,49119,53851,51639,50947,2024,11,shoulder,train (before 2025),normal
+2024-11-27,24,51775,49119,47078,52582,2024,11,shoulder,train (before 2025),normal
+2024-11-28,24,48173,51775,48362,48596,2024,11,shoulder,train (before 2025),normal
+2024-11-29,24,48166,48173,48189,51185,2024,11,shoulder,train (before 2025),normal
+2024-11-30,24,48635,48166,48009,49904,2024,11,shoulder,train (before 2025),normal
+2024-12-01,24,48558,48635,51211,48237,2024,12,winter (Dec-Feb),train (before 2025),normal
+2024-12-02,24,51203,48558,53851,51219,2024,12,winter (Dec-Feb),train (before 2025),normal
+2024-12-03,24,51365,51203,49119,52404,2024,12,winter (Dec-Feb),train (before 2025),normal
+2024-12-04,24,51109,51365,51775,50656,2024,12,winter (Dec-Feb),train (before 2025),normal
+2024-12-05,24,51537,51109,48173,51998,2024,12,winter (Dec-Feb),train (before 2025),normal
+2024-12-06,24,55045,51537,48166,55611,2024,12,winter (Dec-Feb),train (before 2025),normal
+2024-12-07,24,53114,55045,48635,52767,2024,12,winter (Dec-Feb),train (before 2025),normal
+2024-12-08,24,50448,53114,48558,50329,2024,12,winter (Dec-Feb),train (before 2025),normal
+2024-12-09,24,50602,50448,51203,54593,2024,12,winter (Dec-Feb),train (before 2025),normal
+2024-12-10,24,55413,50602,51365,54707,2024,12,winter (Dec-Feb),train (before 2025),normal
+2024-12-11,24,60232,55413,51109,59667,2024,12,winter (Dec-Feb),train (before 2025),normal
+2024-12-12,24,59154,60232,51537,57303,2024,12,winter (Dec-Feb),train (before 2025),normal
+2024-12-13,24,50500,59154,55045,49997,2024,12,winter (Dec-Feb),train (before 2025),normal
+2024-12-14,24,48577,50500,53114,48238,2024,12,winter (Dec-Feb),train (before 2025),normal
+2024-12-15,24,51834,48577,50448,50309,2024,12,winter (Dec-Feb),train (before 2025),normal
+2024-12-16,24,53538,51834,50602,52700,2024,12,winter (Dec-Feb),train (before 2025),normal
+2024-12-17,24,52676,53538,55413,52436,2024,12,winter (Dec-Feb),train (before 2025),normal
+2024-12-18,24,50791,52676,60232,52696,2024,12,winter (Dec-Feb),train (before 2025),normal
+2024-12-19,24,53308,50791,59154,54245,2024,12,winter (Dec-Feb),train (before 2025),normal
+2024-12-20,24,51355,53308,50500,53380,2024,12,winter (Dec-Feb),train (before 2025),normal
+2024-12-21,24,52642,51355,48577,54674,2024,12,winter (Dec-Feb),train (before 2025),normal
+2024-12-22,24,49533,52642,51834,51520,2024,12,winter (Dec-Feb),train (before 2025),normal
+2024-12-23,24,48994,49533,53538,49321,2024,12,winter (Dec-Feb),train (before 2025),normal
+2024-12-24,24,48623,48994,52676,48347,2024,12,winter (Dec-Feb),train (before 2025),normal
+2024-12-25,24,45534,48623,50791,45796,2024,12,winter (Dec-Feb),train (before 2025),normal
+2024-12-26,24,48819,45534,53308,48777,2024,12,winter (Dec-Feb),train (before 2025),normal
+2024-12-27,24,49131,48819,51355,48989,2024,12,winter (Dec-Feb),train (before 2025),normal
+2024-12-28,24,48592,49131,52642,48106,2024,12,winter (Dec-Feb),train (before 2025),normal
+2024-12-29,24,47479,48592,49533,47234,2024,12,winter (Dec-Feb),train (before 2025),normal
+2024-12-30,24,50481,47479,48994,50442,2024,12,winter (Dec-Feb),train (before 2025),normal
+2024-12-31,24,48136,50481,48623,50002,2024,12,winter (Dec-Feb),train (before 2025),normal
+2025-01-01,24,48178,48136,45534,50321,2025,1,winter (Dec-Feb),test (2025+),normal
+2025-01-02,24,51821,48178,48819,52091,2025,1,winter (Dec-Feb),test (2025+),normal
+2025-01-03,24,48871,51821,49131,51330,2025,1,winter (Dec-Feb),test (2025+),normal
+2025-01-04,24,48484,48871,48592,49162,2025,1,winter (Dec-Feb),test (2025+),normal
+2025-01-05,24,57227,48484,47479,54966,2025,1,winter (Dec-Feb),test (2025+),normal
+2025-01-06,24,67828,57227,50481,68509,2025,1,winter (Dec-Feb),test (2025+),normal
+2025-01-07,24,68888,67828,48136,73475,2025,1,winter (Dec-Feb),test (2025+),normal
+2025-01-08,24,67523,68888,48178,70101,2025,1,winter (Dec-Feb),test (2025+),normal
+2025-01-09,24,68334,67523,51821,67607,2025,1,winter (Dec-Feb),test (2025+),normal
+2025-01-10,24,66626,68334,48871,69073,2025,1,winter (Dec-Feb),test (2025+),normal
+2025-01-11,24,67062,66626,48484,67959,2025,1,winter (Dec-Feb),test (2025+),normal
+2025-01-12,24,56609,67062,57227,60454,2025,1,winter (Dec-Feb),test (2025+),normal
+2025-01-13,24,60975,56609,67828,64499,2025,1,winter (Dec-Feb),test (2025+),normal
+2025-01-14,24,63196,60975,68888,63250,2025,1,winter (Dec-Feb),test (2025+),normal
+2025-01-15,24,56827,63196,67523,59397,2025,1,winter (Dec-Feb),test (2025+),normal
+2025-01-16,24,60391,56827,68334,58513,2025,1,winter (Dec-Feb),test (2025+),normal
+2025-01-17,24,55664,60391,66626,55207,2025,1,winter (Dec-Feb),test (2025+),normal
+2025-01-18,24,55641,55664,67062,55349,2025,1,winter (Dec-Feb),test (2025+),normal
+2025-01-19,24,67246,55641,56609,68519,2025,1,winter (Dec-Feb),test (2025+),normal
+2025-01-20,24,73937,67246,60975,74562,2025,1,winter (Dec-Feb),test (2025+),normal
+2025-01-21,24,74053,73937,63196,77574,2025,1,winter (Dec-Feb),test (2025+),normal
+2025-01-22,24,77426,74053,56827,77923,2025,1,winter (Dec-Feb),test (2025+),normal
+2025-01-23,24,69195,77426,60391,70172,2025,1,winter (Dec-Feb),test (2025+),normal
+2025-01-24,24,70603,69195,55664,68873,2025,1,winter (Dec-Feb),test (2025+),normal
+2025-01-25,24,59456,70603,55641,58221,2025,1,winter (Dec-Feb),test (2025+),normal
+2025-01-26,24,53576,59456,67246,50114,2025,1,winter (Dec-Feb),test (2025+),normal
+2025-01-27,24,57502,53576,73937,55952,2025,1,winter (Dec-Feb),test (2025+),normal
+2025-01-28,24,52923,57502,74053,53550,2025,1,winter (Dec-Feb),test (2025+),normal
+2025-01-29,24,50961,52923,77426,51602,2025,1,winter (Dec-Feb),test (2025+),normal
+2025-01-30,24,49063,50961,69195,50933,2025,1,winter (Dec-Feb),test (2025+),normal
+2025-01-31,24,51719,49063,70603,51257,2025,1,winter (Dec-Feb),test (2025+),normal
+2025-02-01,24,50789,51719,59456,51449,2025,2,winter (Dec-Feb),test (2025+),normal
+2025-02-02,24,48344,50789,53576,48230,2025,2,winter (Dec-Feb),test (2025+),normal
+2025-02-03,24,52346,48344,57502,52588,2025,2,winter (Dec-Feb),test (2025+),normal
+2025-02-04,24,51822,52346,52923,52794,2025,2,winter (Dec-Feb),test (2025+),normal
+2025-02-05,24,52214,51822,50961,52934,2025,2,winter (Dec-Feb),test (2025+),normal
+2025-02-06,24,54767,52214,49063,54396,2025,2,winter (Dec-Feb),test (2025+),normal
+2025-02-07,24,53446,54767,51719,54428,2025,2,winter (Dec-Feb),test (2025+),normal
+2025-02-08,24,55702,53446,50789,54563,2025,2,winter (Dec-Feb),test (2025+),normal
+2025-02-09,24,52528,55702,48344,51233,2025,2,winter (Dec-Feb),test (2025+),normal
+2025-02-10,24,54468,52528,52346,54542,2025,2,winter (Dec-Feb),test (2025+),normal
+2025-02-11,24,55218,54468,51822,52895,2025,2,winter (Dec-Feb),test (2025+),normal
+2025-02-12,24,57951,55218,52214,55126,2025,2,winter (Dec-Feb),test (2025+),normal
+2025-02-13,24,64400,57951,54767,63266,2025,2,winter (Dec-Feb),test (2025+),normal
+2025-02-14,24,59965,64400,53446,61907,2025,2,winter (Dec-Feb),test (2025+),normal
+2025-02-15,24,50159,59965,55702,51801,2025,2,winter (Dec-Feb),test (2025+),normal
+2025-02-16,24,56104,50159,52528,56945,2025,2,winter (Dec-Feb),test (2025+),normal
+2025-02-17,24,62734,56104,54468,63004,2025,2,winter (Dec-Feb),test (2025+),normal
+2025-02-18,24,63368,62734,55218,57929,2025,2,winter (Dec-Feb),test (2025+),normal
+2025-02-19,24,76612,63368,57951,71986,2025,2,winter (Dec-Feb),test (2025+),normal
+2025-02-20,24,80150,76612,64400,83413,2025,2,winter (Dec-Feb),test (2025+),normal
+2025-02-21,24,72413,80150,59965,79437,2025,2,winter (Dec-Feb),test (2025+),normal
+2025-02-22,24,66329,72413,50159,70046,2025,2,winter (Dec-Feb),test (2025+),normal
+2025-02-23,24,55073,66329,56104,58498,2025,2,winter (Dec-Feb),test (2025+),normal
+2025-02-24,24,55432,55073,62734,57011,2025,2,winter (Dec-Feb),test (2025+),normal
+2025-02-25,24,49641,55432,63368,53123,2025,2,winter (Dec-Feb),test (2025+),normal
+2025-02-26,24,50868,49641,76612,53490,2025,2,winter (Dec-Feb),test (2025+),normal
+2025-02-27,24,47986,50868,80150,49348,2025,2,winter (Dec-Feb),test (2025+),normal
+2025-02-28,24,49463,47986,72413,48827,2025,2,winter (Dec-Feb),test (2025+),normal
+2025-03-01,24,49370,49463,66329,48729,2025,3,shoulder,test (2025+),normal
+2025-03-02,24,48678,49370,55073,48269,2025,3,shoulder,test (2025+),normal
+2025-03-03,24,52921,48678,55432,50722,2025,3,shoulder,test (2025+),normal
+2025-03-04,24,49561,52921,49641,49637,2025,3,shoulder,test (2025+),normal
+2025-03-05,24,48139,49561,50868,49989,2025,3,shoulder,test (2025+),normal
+2025-03-06,24,51061,48139,47986,50443,2025,3,shoulder,test (2025+),normal
+2025-03-07,24,52069,51061,49463,53676,2025,3,shoulder,test (2025+),normal
+2025-03-08,24,52572,52069,49370,50473,2025,3,shoulder,test (2025+),normal
+2025-03-09,23,48559,52572,48678,48681,2025,3,shoulder,test (2025+),normal
+2025-03-10,24,52189,48559,52921,53125,2025,3,shoulder,test (2025+),normal
+2025-03-11,24,50592,52189,49561,50339,2025,3,shoulder,test (2025+),normal
+2025-03-12,24,54604,50592,48139,55892,2025,3,shoulder,test (2025+),normal
+2025-03-13,24,57122,54604,51061,60051,2025,3,shoulder,test (2025+),normal
+2025-03-14,24,57156,57122,52069,56369,2025,3,shoulder,test (2025+),normal
+2025-03-15,24,47985,57156,52572,48314,2025,3,shoulder,test (2025+),normal
+2025-03-16,24,47366,47985,48559,47824,2025,3,shoulder,test (2025+),normal
+2025-03-17,24,52081,47366,52189,52275,2025,3,shoulder,test (2025+),normal
+2025-03-18,24,54986,52081,50592,53405,2025,3,shoulder,test (2025+),normal
+2025-03-19,24,50817,54986,54604,51384,2025,3,shoulder,test (2025+),normal
+2025-03-20,24,47811,50817,57122,48763,2025,3,shoulder,test (2025+),normal
+2025-03-21,24,49012,47811,57156,49906,2025,3,shoulder,test (2025+),normal
+2025-03-22,24,52014,49012,47985,51948,2025,3,shoulder,test (2025+),normal
+2025-03-23,24,55729,52014,47366,54798,2025,3,shoulder,test (2025+),normal
+2025-03-24,24,58034,55729,52081,56592,2025,3,shoulder,test (2025+),normal
+2025-03-25,24,62827,58034,54986,62112,2025,3,shoulder,test (2025+),normal
+2025-03-26,24,54665,62827,50817,58310,2025,3,shoulder,test (2025+),normal
+2025-03-27,24,50342,54665,47811,50659,2025,3,shoulder,test (2025+),normal
+2025-03-28,24,50659,50342,49012,51255,2025,3,shoulder,test (2025+),normal
+2025-03-29,24,59654,50659,52014,55805,2025,3,shoulder,test (2025+),normal
+2025-03-30,24,57517,59654,55729,58956,2025,3,shoulder,test (2025+),normal
+2025-03-31,24,57548,57517,58034,58099,2025,3,shoulder,test (2025+),normal
+2025-04-01,24,57816,57548,62827,57421,2025,4,shoulder,test (2025+),normal
+2025-04-02,24,58668,57816,54665,64691,2025,4,shoulder,test (2025+),normal
+2025-04-03,24,59774,58668,50342,59331,2025,4,shoulder,test (2025+),normal
+2025-04-04,24,57801,59774,50659,56621,2025,4,shoulder,test (2025+),normal
+2025-04-05,24,50935,57801,59654,52569,2025,4,shoulder,test (2025+),normal
+2025-04-06,24,48754,50935,57517,48194,2025,4,shoulder,test (2025+),normal
+2025-04-07,24,51152,48754,57548,53653,2025,4,shoulder,test (2025+),normal
+2025-04-08,24,50358,51152,57816,49685,2025,4,shoulder,test (2025+),normal
+2025-04-09,24,54486,50358,58668,54176,2025,4,shoulder,test (2025+),normal
+2025-04-10,24,60803,54486,59774,61372,2025,4,shoulder,test (2025+),normal
+2025-04-11,24,60021,60803,57801,58897,2025,4,shoulder,test (2025+),normal
+2025-04-12,24,58704,60021,50935,57289,2025,4,shoulder,test (2025+),normal
+2025-04-13,24,62907,58704,48754,64025,2025,4,shoulder,test (2025+),normal
+2025-04-14,24,65585,62907,51152,65002,2025,4,shoulder,test (2025+),normal
+2025-04-15,24,56115,65585,50358,57819,2025,4,shoulder,test (2025+),normal
+2025-04-16,24,60197,56115,54486,60730,2025,4,shoulder,test (2025+),normal
+2025-04-17,24,62727,60197,60803,63175,2025,4,shoulder,test (2025+),normal
+2025-04-18,24,62387,62727,60021,65810,2025,4,shoulder,test (2025+),normal
+2025-04-19,24,55202,62387,58704,58886,2025,4,shoulder,test (2025+),normal
+2025-04-20,24,54835,55202,62907,54987,2025,4,shoulder,test (2025+),normal
+2025-04-21,24,61176,54835,65585,60324,2025,4,shoulder,test (2025+),normal
+2025-04-22,24,64861,61176,56115,62653,2025,4,shoulder,test (2025+),normal
+2025-04-23,24,59694,64861,60197,60310,2025,4,shoulder,test (2025+),normal
+2025-04-24,24,58247,59694,62727,62152,2025,4,shoulder,test (2025+),normal
+2025-04-25,24,62266,58247,62387,63398,2025,4,shoulder,test (2025+),normal
+2025-04-26,24,61231,62266,55202,61329,2025,4,shoulder,test (2025+),normal
+2025-04-27,24,62915,61231,54835,62896,2025,4,shoulder,test (2025+),normal
+2025-04-28,24,63269,62915,61176,65701,2025,4,shoulder,test (2025+),normal
+2025-04-29,24,63230,63269,64861,65273,2025,4,shoulder,test (2025+),normal
+2025-04-30,24,59353,63230,59694,61483,2025,4,shoulder,test (2025+),normal
+2025-05-01,24,61665,59353,58247,66042,2025,5,shoulder,test (2025+),normal
+2025-05-02,24,55847,61665,62266,58784,2025,5,shoulder,test (2025+),normal
+2025-05-03,24,52832,55847,61231,53826,2025,5,shoulder,test (2025+),normal
+2025-05-04,24,55562,52832,62915,53328,2025,5,shoulder,test (2025+),normal
+2025-05-05,24,52643,55562,63269,56883,2025,5,shoulder,test (2025+),normal
+2025-05-06,24,56409,52643,63230,58993,2025,5,shoulder,test (2025+),normal
+2025-05-07,24,61516,56409,59353,61718,2025,5,shoulder,test (2025+),normal
+2025-05-08,24,59722,61516,61665,60485,2025,5,shoulder,test (2025+),normal
+2025-05-09,24,57372,59722,55847,57880,2025,5,shoulder,test (2025+),normal
+2025-05-10,24,55028,57372,52832,54412,2025,5,shoulder,test (2025+),normal
+2025-05-11,24,54380,55028,55562,56059,2025,5,shoulder,test (2025+),normal
+2025-05-12,24,65242,54380,52643,65411,2025,5,shoulder,test (2025+),normal
+2025-05-13,24,74451,65242,56409,75705,2025,5,shoulder,test (2025+),normal
+2025-05-14,24,77174,74451,61516,81415,2025,5,shoulder,test (2025+),normal
+2025-05-15,24,73665,77174,59722,75821,2025,5,shoulder,test (2025+),normal
+2025-05-16,24,74739,73665,57372,74417,2025,5,shoulder,test (2025+),normal
+2025-05-17,24,74456,74739,55028,72899,2025,5,shoulder,test (2025+),normal
+2025-05-18,24,68547,74456,54380,71876,2025,5,shoulder,test (2025+),normal
+2025-05-19,24,70323,68547,65242,73305,2025,5,shoulder,test (2025+),normal
+2025-05-20,24,71733,70323,74451,73490,2025,5,shoulder,test (2025+),normal
+2025-05-21,24,70784,71733,77174,71050,2025,5,shoulder,test (2025+),normal
+2025-05-22,24,76173,70784,73665,73998,2025,5,shoulder,test (2025+),normal
+2025-05-23,24,78327,76173,74739,74980,2025,5,shoulder,test (2025+),normal
+2025-05-24,24,76224,78327,74456,76552,2025,5,shoulder,test (2025+),normal
+2025-05-25,24,75902,76224,68547,76731,2025,5,shoulder,test (2025+),normal
+2025-05-26,24,61599,75902,70323,71364,2025,5,shoulder,test (2025+),normal
+2025-05-27,24,70000,61599,71733,66306,2025,5,shoulder,test (2025+),normal
+2025-05-28,24,64061,70000,70784,63070,2025,5,shoulder,test (2025+),normal
+2025-05-29,24,72152,64061,76173,71221,2025,5,shoulder,test (2025+),normal
+2025-05-30,24,65279,72152,78327,66220,2025,5,shoulder,test (2025+),normal
+2025-05-31,24,68693,65279,76224,67296,2025,5,shoulder,test (2025+),normal
+2025-06-01,24,72334,68693,75902,72237,2025,6,summer (Jun-Sep),test (2025+),normal
+2025-06-02,24,76162,72334,61599,76216,2025,6,summer (Jun-Sep),test (2025+),normal
+2025-06-03,24,74753,76162,70000,75898,2025,6,summer (Jun-Sep),test (2025+),normal
+2025-06-04,24,69455,74753,64061,70217,2025,6,summer (Jun-Sep),test (2025+),normal
+2025-06-05,24,75902,69455,72152,74980,2025,6,summer (Jun-Sep),test (2025+),normal
+2025-06-06,24,75912,75902,65279,77843,2025,6,summer (Jun-Sep),test (2025+),normal
+2025-06-07,24,75505,75912,68693,78918,2025,6,summer (Jun-Sep),test (2025+),normal
+2025-06-08,24,76397,75505,72334,80329,2025,6,summer (Jun-Sep),test (2025+),normal
+2025-06-09,24,75752,76397,76162,77765,2025,6,summer (Jun-Sep),test (2025+),normal
+2025-06-10,24,70282,75752,74753,72353,2025,6,summer (Jun-Sep),test (2025+),normal
+2025-06-11,24,63494,70282,69455,63029,2025,6,summer (Jun-Sep),test (2025+),normal
+2025-06-12,24,63517,63494,75902,65205,2025,6,summer (Jun-Sep),test (2025+),normal
+2025-06-13,24,75650,63517,75912,72607,2025,6,summer (Jun-Sep),test (2025+),normal
+2025-06-14,24,74529,75650,75505,71709,2025,6,summer (Jun-Sep),test (2025+),normal
+2025-06-15,24,66435,74529,76397,70720,2025,6,summer (Jun-Sep),test (2025+),normal
+2025-06-16,24,75437,66435,75752,73881,2025,6,summer (Jun-Sep),test (2025+),normal
+2025-06-17,24,75920,75437,70282,77561,2025,6,summer (Jun-Sep),test (2025+),normal
+2025-06-18,24,75845,75920,63494,79503,2025,6,summer (Jun-Sep),test (2025+),normal
+2025-06-19,24,77295,75845,63517,79182,2025,6,summer (Jun-Sep),test (2025+),normal
+2025-06-20,24,77040,77295,75650,76450,2025,6,summer (Jun-Sep),test (2025+),normal
+2025-06-21,24,75679,77040,74529,78067,2025,6,summer (Jun-Sep),test (2025+),normal
+2025-06-22,24,76170,75679,66435,77203,2025,6,summer (Jun-Sep),test (2025+),normal
+2025-06-23,24,76817,76170,75437,78245,2025,6,summer (Jun-Sep),test (2025+),normal
+2025-06-24,24,76587,76817,75920,78189,2025,6,summer (Jun-Sep),test (2025+),normal
+2025-06-25,24,74251,76587,75845,75308,2025,6,summer (Jun-Sep),test (2025+),normal
+2025-06-26,24,75475,74251,77295,76444,2025,6,summer (Jun-Sep),test (2025+),normal
+2025-06-27,24,76489,75475,77040,78185,2025,6,summer (Jun-Sep),test (2025+),normal
+2025-06-28,24,76668,76489,75679,78296,2025,6,summer (Jun-Sep),test (2025+),normal
+2025-06-29,24,73931,76668,76170,75854,2025,6,summer (Jun-Sep),test (2025+),normal
+2025-06-30,24,75994,73931,76817,78423,2025,6,summer (Jun-Sep),test (2025+),normal
+2025-07-01,24,75436,75994,76587,77926,2025,7,summer (Jun-Sep),test (2025+),normal
+2025-07-02,24,74595,75436,74251,76323,2025,7,summer (Jun-Sep),test (2025+),normal
+2025-07-03,24,67540,74595,75475,73979,2025,7,summer (Jun-Sep),test (2025+),normal
+2025-07-04,24,67627,67540,76489,68799,2025,7,summer (Jun-Sep),test (2025+),normal
+2025-07-05,24,65326,67627,76668,68137,2025,7,summer (Jun-Sep),test (2025+),normal
+2025-07-06,24,69511,65326,73931,72015,2025,7,summer (Jun-Sep),test (2025+),normal
+2025-07-07,24,74405,69511,75994,73452,2025,7,summer (Jun-Sep),test (2025+),normal
+2025-07-08,24,73453,74405,75436,73964,2025,7,summer (Jun-Sep),test (2025+),normal
+2025-07-09,24,73767,73453,74595,75310,2025,7,summer (Jun-Sep),test (2025+),normal
+2025-07-10,24,76708,73767,67540,78134,2025,7,summer (Jun-Sep),test (2025+),normal
+2025-07-11,24,75255,76708,67627,78854,2025,7,summer (Jun-Sep),test (2025+),normal
+2025-07-12,24,73722,75255,65326,72791,2025,7,summer (Jun-Sep),test (2025+),normal
+2025-07-13,24,69088,73722,69511,71238,2025,7,summer (Jun-Sep),test (2025+),normal
+2025-07-14,24,75725,69088,74405,75496,2025,7,summer (Jun-Sep),test (2025+),normal
+2025-07-15,24,77946,75725,73453,78717,2025,7,summer (Jun-Sep),test (2025+),normal
+2025-07-16,24,78536,77946,73767,81431,2025,7,summer (Jun-Sep),test (2025+),normal
+2025-07-17,24,78048,78536,76708,81007,2025,7,summer (Jun-Sep),test (2025+),normal
+2025-07-18,24,77952,78048,75255,79999,2025,7,summer (Jun-Sep),test (2025+),normal
+2025-07-19,24,77751,77952,73722,79675,2025,7,summer (Jun-Sep),test (2025+),normal
+2025-07-20,24,77406,77751,69088,80152,2025,7,summer (Jun-Sep),test (2025+),normal
+2025-07-21,24,79258,77406,75725,82522,2025,7,summer (Jun-Sep),test (2025+),normal
+2025-07-22,24,79751,79258,77946,83239,2025,7,summer (Jun-Sep),test (2025+),normal
+2025-07-23,24,80856,79751,78536,82927,2025,7,summer (Jun-Sep),test (2025+),normal
+2025-07-24,24,81629,80856,78048,84325,2025,7,summer (Jun-Sep),test (2025+),extreme (top 5% of year)
+2025-07-25,24,78506,81629,77952,79980,2025,7,summer (Jun-Sep),test (2025+),normal
+2025-07-26,24,75783,78506,77751,75430,2025,7,summer (Jun-Sep),test (2025+),normal
+2025-07-27,24,77593,75783,77406,78194,2025,7,summer (Jun-Sep),test (2025+),normal
+2025-07-28,24,81354,77593,79258,81812,2025,7,summer (Jun-Sep),test (2025+),extreme (top 5% of year)
+2025-07-29,24,81572,81354,79751,84226,2025,7,summer (Jun-Sep),test (2025+),extreme (top 5% of year)
+2025-07-30,24,81707,81572,80856,84598,2025,7,summer (Jun-Sep),test (2025+),extreme (top 5% of year)
+2025-07-31,24,81473,81707,81629,82806,2025,7,summer (Jun-Sep),test (2025+),extreme (top 5% of year)
+2025-08-01,24,81229,81473,78506,80770,2025,8,summer (Jun-Sep),test (2025+),extreme (top 5% of year)
+2025-08-02,24,75182,81229,75783,76961,2025,8,summer (Jun-Sep),test (2025+),normal
+2025-08-03,24,77603,75182,77593,80717,2025,8,summer (Jun-Sep),test (2025+),normal
+2025-08-04,24,76565,77603,81354,79024,2025,8,summer (Jun-Sep),test (2025+),normal
+2025-08-05,24,80773,76565,81572,81131,2025,8,summer (Jun-Sep),test (2025+),normal
+2025-08-06,24,80995,80773,81707,81825,2025,8,summer (Jun-Sep),test (2025+),normal
+2025-08-07,24,82049,80995,81473,84362,2025,8,summer (Jun-Sep),test (2025+),extreme (top 5% of year)
+2025-08-08,24,82468,82049,81229,85282,2025,8,summer (Jun-Sep),test (2025+),extreme (top 5% of year)
+2025-08-09,24,81957,82468,75182,82239,2025,8,summer (Jun-Sep),test (2025+),extreme (top 5% of year)
+2025-08-10,24,81217,81957,77603,80335,2025,8,summer (Jun-Sep),test (2025+),normal
+2025-08-11,24,81974,81217,76565,83226,2025,8,summer (Jun-Sep),test (2025+),extreme (top 5% of year)
+2025-08-12,24,81389,81974,80773,82054,2025,8,summer (Jun-Sep),test (2025+),extreme (top 5% of year)
+2025-08-13,24,81228,81389,80995,81923,2025,8,summer (Jun-Sep),test (2025+),extreme (top 5% of year)
+2025-08-14,24,82553,81228,82049,83550,2025,8,summer (Jun-Sep),test (2025+),extreme (top 5% of year)
+2025-08-15,24,81087,82553,82468,82426,2025,8,summer (Jun-Sep),test (2025+),normal
+2025-08-16,24,79347,81087,81957,79082,2025,8,summer (Jun-Sep),test (2025+),normal
+2025-08-17,24,81806,79347,81217,81199,2025,8,summer (Jun-Sep),test (2025+),extreme (top 5% of year)
+2025-08-18,24,83597,81806,81974,84779,2025,8,summer (Jun-Sep),test (2025+),extreme (top 5% of year)
+2025-08-19,24,81909,83597,81389,83890,2025,8,summer (Jun-Sep),test (2025+),extreme (top 5% of year)
+2025-08-20,24,79723,81909,81228,83728,2025,8,summer (Jun-Sep),test (2025+),normal
+2025-08-21,24,79366,79723,82553,76777,2025,8,summer (Jun-Sep),test (2025+),normal
+2025-08-22,24,77258,79366,81087,77879,2025,8,summer (Jun-Sep),test (2025+),normal
+2025-08-23,24,77553,77258,79347,78637,2025,8,summer (Jun-Sep),test (2025+),normal
+2025-08-24,24,81744,77553,81806,79171,2025,8,summer (Jun-Sep),test (2025+),extreme (top 5% of year)
+2025-08-25,24,82503,81744,83597,82260,2025,8,summer (Jun-Sep),test (2025+),extreme (top 5% of year)
+2025-08-26,24,77453,82503,81909,79618,2025,8,summer (Jun-Sep),test (2025+),normal
+2025-08-27,24,79714,77453,79723,79948,2025,8,summer (Jun-Sep),test (2025+),normal
+2025-08-28,24,82827,79714,79366,84281,2025,8,summer (Jun-Sep),test (2025+),extreme (top 5% of year)
+2025-08-29,24,76485,82827,77258,81982,2025,8,summer (Jun-Sep),test (2025+),normal
+2025-08-30,24,71496,76485,77553,74722,2025,8,summer (Jun-Sep),test (2025+),normal
+2025-08-31,24,66557,71496,81744,69310,2025,8,summer (Jun-Sep),test (2025+),normal
+2025-09-01,24,71881,66557,82503,68953,2025,9,summer (Jun-Sep),test (2025+),normal
+2025-09-02,24,75992,71881,77453,76039,2025,9,summer (Jun-Sep),test (2025+),normal
+2025-09-03,24,75972,75992,79714,77587,2025,9,summer (Jun-Sep),test (2025+),normal
+2025-09-04,24,79872,75972,82827,83848,2025,9,summer (Jun-Sep),test (2025+),normal
+2025-09-05,24,78953,79872,76485,82433,2025,9,summer (Jun-Sep),test (2025+),normal
+2025-09-06,24,65640,78953,71496,70993,2025,9,summer (Jun-Sep),test (2025+),normal
+2025-09-07,24,62206,65640,66557,68521,2025,9,summer (Jun-Sep),test (2025+),normal
+2025-09-08,24,69966,62206,71881,71470,2025,9,summer (Jun-Sep),test (2025+),normal
+2025-09-09,24,72242,69966,75992,72102,2025,9,summer (Jun-Sep),test (2025+),normal
+2025-09-10,24,76612,72242,75972,76219,2025,9,summer (Jun-Sep),test (2025+),normal
+2025-09-11,24,78093,76612,79872,79568,2025,9,summer (Jun-Sep),test (2025+),normal
+2025-09-12,24,78402,78093,78953,80298,2025,9,summer (Jun-Sep),test (2025+),normal
+2025-09-13,24,76015,78402,65640,77793,2025,9,summer (Jun-Sep),test (2025+),normal
+2025-09-14,24,75346,76015,62206,77384,2025,9,summer (Jun-Sep),test (2025+),normal
+2025-09-15,24,78201,75346,69966,77569,2025,9,summer (Jun-Sep),test (2025+),normal
+2025-09-16,24,77894,78201,72242,77980,2025,9,summer (Jun-Sep),test (2025+),normal
+2025-09-17,24,77980,77894,76612,79505,2025,9,summer (Jun-Sep),test (2025+),normal
+2025-09-18,24,76831,77980,78093,77560,2025,9,summer (Jun-Sep),test (2025+),normal
+2025-09-19,24,77758,76831,78402,77216,2025,9,summer (Jun-Sep),test (2025+),normal
+2025-09-20,24,75900,77758,76015,76493,2025,9,summer (Jun-Sep),test (2025+),normal
+2025-09-21,24,76402,75900,75346,75371,2025,9,summer (Jun-Sep),test (2025+),normal
+2025-09-22,24,78863,76402,78201,80856,2025,9,summer (Jun-Sep),test (2025+),normal
+2025-09-23,24,79113,78863,77894,81753,2025,9,summer (Jun-Sep),test (2025+),normal
+2025-09-24,24,72299,79113,77980,72478,2025,9,summer (Jun-Sep),test (2025+),normal
+2025-09-25,24,71868,72299,76831,70429,2025,9,summer (Jun-Sep),test (2025+),normal
+2025-09-26,24,72230,71868,77758,72081,2025,9,summer (Jun-Sep),test (2025+),normal
+2025-09-27,24,70961,72230,75900,71717,2025,9,summer (Jun-Sep),test (2025+),normal
+2025-09-28,24,69128,70961,76402,69405,2025,9,summer (Jun-Sep),test (2025+),normal
+2025-09-29,24,70624,69128,78863,72354,2025,9,summer (Jun-Sep),test (2025+),normal
+2025-09-30,24,73968,70624,79113,73092,2025,9,summer (Jun-Sep),test (2025+),normal
+2025-10-01,24,75558,73968,72299,75660,2025,10,shoulder,test (2025+),normal
+2025-10-02,24,75866,75558,71868,76769,2025,10,shoulder,test (2025+),normal
+2025-10-03,24,74935,75866,72230,74193,2025,10,shoulder,test (2025+),normal
+2025-10-04,24,69959,74935,70961,69816,2025,10,shoulder,test (2025+),normal
+2025-10-05,24,71888,69959,69128,72723,2025,10,shoulder,test (2025+),normal
+2025-10-06,24,75476,71888,70624,74437,2025,10,shoulder,test (2025+),normal
+2025-10-07,24,74854,75476,73968,75636,2025,10,shoulder,test (2025+),normal
+2025-10-08,24,73756,74854,75558,75061,2025,10,shoulder,test (2025+),normal
+2025-10-09,24,73884,73756,75866,73444,2025,10,shoulder,test (2025+),normal
+2025-10-10,24,70801,73884,74935,70876,2025,10,shoulder,test (2025+),normal
+2025-10-11,24,68479,70801,69959,67781,2025,10,shoulder,test (2025+),normal
+2025-10-12,24,68091,68479,71888,69295,2025,10,shoulder,test (2025+),normal
+2025-10-13,24,70568,68091,75476,72474,2025,10,shoulder,test (2025+),normal
+2025-10-14,24,70126,70568,74854,72557,2025,10,shoulder,test (2025+),normal
+2025-10-15,24,69240,70126,73756,70018,2025,10,shoulder,test (2025+),normal
+2025-10-16,24,65355,69240,73884,67609,2025,10,shoulder,test (2025+),normal
+2025-10-17,24,70842,65355,70801,70630,2025,10,shoulder,test (2025+),normal
+2025-10-18,24,66943,70842,68479,67542,2025,10,shoulder,test (2025+),normal
+2025-10-19,24,61269,66943,68091,60145,2025,10,shoulder,test (2025+),normal
+2025-10-20,24,70153,61269,70568,69729,2025,10,shoulder,test (2025+),normal
+2025-10-21,24,67020,70153,70126,66359,2025,10,shoulder,test (2025+),normal
+2025-10-22,24,61450,67020,69240,61813,2025,10,shoulder,test (2025+),normal
+2025-10-23,24,64670,61450,65355,66521,2025,10,shoulder,test (2025+),normal
+2025-10-24,24,62253,64670,70842,63587,2025,10,shoulder,test (2025+),normal
+2025-10-25,24,56131,62253,66943,56700,2025,10,shoulder,test (2025+),normal
+2025-10-26,24,59015,56131,61269,57633,2025,10,shoulder,test (2025+),normal
+2025-10-27,24,65771,59015,70153,62986,2025,10,shoulder,test (2025+),normal
+2025-10-28,24,61743,65771,67020,63124,2025,10,shoulder,test (2025+),normal
+2025-10-29,24,49382,61743,61450,54135,2025,10,shoulder,test (2025+),normal
+2025-10-30,24,49538,49382,64670,53160,2025,10,shoulder,test (2025+),normal
+2025-10-31,24,49637,49538,62253,51438,2025,10,shoulder,test (2025+),normal
+2025-11-01,24,48881,49637,56131,50793,2025,11,shoulder,test (2025+),normal
+2025-11-02,24,48989,48881,59015,51202,2025,11,shoulder,test (2025+),normal
+2025-11-03,24,52518,48989,65771,54304,2025,11,shoulder,test (2025+),normal
+2025-11-04,24,54022,52518,61743,53769,2025,11,shoulder,test (2025+),normal
+2025-11-05,24,58236,54022,49382,57580,2025,11,shoulder,test (2025+),normal
+2025-11-06,24,59457,58236,49538,58598,2025,11,shoulder,test (2025+),normal
+2025-11-07,24,61496,59457,49637,62254,2025,11,shoulder,test (2025+),normal
+2025-11-08,24,59834,61496,48881,60959,2025,11,shoulder,test (2025+),normal
+2025-11-09,24,50033,59834,48989,50429,2025,11,shoulder,test (2025+),normal
+2025-11-10,24,52088,50033,52518,60216,2025,11,shoulder,test (2025+),normal
+2025-11-11,24,53364,52088,54022,56777,2025,11,shoulder,test (2025+),normal
+2025-11-12,24,53933,53364,58236,56320,2025,11,shoulder,test (2025+),normal
+2025-11-13,24,57809,53933,59457,58172,2025,11,shoulder,test (2025+),normal
+2025-11-14,24,59985,57809,61496,59873,2025,11,shoulder,test (2025+),normal
+2025-11-15,24,60337,59985,59834,60364,2025,11,shoulder,test (2025+),normal
+2025-11-16,24,60837,60337,50033,62516,2025,11,shoulder,test (2025+),normal
+2025-11-17,24,64759,60837,52088,64976,2025,11,shoulder,test (2025+),normal
+2025-11-18,24,63731,64759,53364,66254,2025,11,shoulder,test (2025+),normal
+2025-11-19,24,62626,63731,53933,63384,2025,11,shoulder,test (2025+),normal
+2025-11-20,24,58830,62626,57809,58959,2025,11,shoulder,test (2025+),normal
+2025-11-21,24,59466,58830,59985,59950,2025,11,shoulder,test (2025+),normal
+2025-11-22,24,53409,59466,60337,54296,2025,11,shoulder,test (2025+),normal
+2025-11-23,24,50897,53409,60837,51272,2025,11,shoulder,test (2025+),normal
+2025-11-24,24,54480,50897,64759,58881,2025,11,shoulder,test (2025+),normal
+2025-11-25,24,56040,54480,63731,55121,2025,11,shoulder,test (2025+),normal
+2025-11-26,24,50883,56040,62626,52641,2025,11,shoulder,test (2025+),normal
+2025-11-27,24,49115,50883,58830,52459,2025,11,shoulder,test (2025+),normal
+2025-11-28,24,49683,49115,59466,50340,2025,11,shoulder,test (2025+),normal
+2025-11-29,24,50988,49683,53409,51477,2025,11,shoulder,test (2025+),normal
+2025-11-30,24,55294,50988,50897,54542,2025,11,shoulder,test (2025+),normal
+2025-12-01,24,58992,55294,54480,62189,2025,12,winter (Dec-Feb),test (2025+),normal
+2025-12-02,24,60649,58992,56040,67934,2025,12,winter (Dec-Feb),test (2025+),normal
+2025-12-03,24,57989,60649,50883,59570,2025,12,winter (Dec-Feb),test (2025+),normal
+2025-12-04,24,58347,57989,49115,57821,2025,12,winter (Dec-Feb),test (2025+),normal
+2025-12-05,24,58433,58347,49683,NA,2025,12,winter (Dec-Feb),test (2025+),normal
+2025-12-06,24,51172,58433,50988,NA,2025,12,winter (Dec-Feb),test (2025+),normal
+2025-12-07,24,52970,51172,55294,52599,2025,12,winter (Dec-Feb),test (2025+),normal
+2025-12-08,24,58317,52970,58992,60518,2025,12,winter (Dec-Feb),test (2025+),normal
+2025-12-09,24,60236,58317,60649,59255,2025,12,winter (Dec-Feb),test (2025+),normal
+2025-12-10,24,54387,60236,57989,54844,2025,12,winter (Dec-Feb),test (2025+),normal
+2025-12-11,24,57001,54387,58347,56376,2025,12,winter (Dec-Feb),test (2025+),normal
+2025-12-12,24,52026,57001,58433,53157,2025,12,winter (Dec-Feb),test (2025+),normal
+2025-12-13,24,51508,52026,51172,51163,2025,12,winter (Dec-Feb),test (2025+),normal
+2025-12-14,24,57137,51508,52970,57937,2025,12,winter (Dec-Feb),test (2025+),normal
+2025-12-15,24,63114,57137,58317,66453,2025,12,winter (Dec-Feb),test (2025+),normal
+2025-12-16,24,57713,63114,60236,58802,2025,12,winter (Dec-Feb),test (2025+),normal
+2025-12-17,24,50894,57713,54387,52092,2025,12,winter (Dec-Feb),test (2025+),normal
+2025-12-18,24,52889,50894,57001,53072,2025,12,winter (Dec-Feb),test (2025+),normal
+2025-12-19,24,55591,52889,52026,54063,2025,12,winter (Dec-Feb),test (2025+),normal
+2025-12-20,24,50848,55591,51508,51445,2025,12,winter (Dec-Feb),test (2025+),normal
+2025-12-21,24,52069,50848,57137,52807,2025,12,winter (Dec-Feb),test (2025+),normal
+2025-12-22,24,55137,52069,63114,54971,2025,12,winter (Dec-Feb),test (2025+),normal
+2025-12-23,24,56432,55137,57713,55475,2025,12,winter (Dec-Feb),test (2025+),normal
+2025-12-24,24,55640,56432,50894,54885,2025,12,winter (Dec-Feb),test (2025+),normal
+2025-12-25,24,52347,55640,52889,54567,2025,12,winter (Dec-Feb),test (2025+),normal
+2025-12-26,24,57395,52347,55591,58070,2025,12,winter (Dec-Feb),test (2025+),normal
+2025-12-27,24,55912,57395,50848,55627,2025,12,winter (Dec-Feb),test (2025+),normal
+2025-12-28,24,54722,55912,52069,54936,2025,12,winter (Dec-Feb),test (2025+),normal
+2025-12-29,24,59782,54722,55137,55144,2025,12,winter (Dec-Feb),test (2025+),normal
+2025-12-30,24,59568,59782,56432,59401,2025,12,winter (Dec-Feb),test (2025+),normal

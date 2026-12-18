@@ -1,0 +1,10 @@
+season,forecast,days,mae_mw,mape_pct,rmse_mw,bias_mw,worst_mw
+shoulder,ercot,612,1402,2.6,1961.8,556.4,9765
+shoulder,same_hour_yesterday,612,3126.9,5.7,4292,22.2,20926
+shoulder,same_hour_last_week,612,5577.6,10.2,7347.7,297.1,24938
+summer (Jun-Sep),ercot,488,1693.6,2.3,2230.3,1198.2,10518
+summer (Jun-Sep),same_hour_yesterday,488,2179.5,3,3144.1,-5.2,15908
+summer (Jun-Sep),same_hour_last_week,488,4818.6,6.7,6488.7,-188.7,26472
+winter (Dec-Feb),ercot,358,1521.3,2.8,2079.8,361,8900
+winter (Dec-Feb),same_hour_yesterday,360,3341.9,6.2,4552.2,-67.1,19524
+winter (Dec-Feb),same_hour_last_week,354,6547.9,12,9137.4,-369.6,32164

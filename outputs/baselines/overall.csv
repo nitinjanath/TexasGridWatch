@@ -1,0 +1,4 @@
+forecast,days,mae_mw,mape_pct,rmse_mw,bias_mw,worst_mw
+ercot,1458,1528.9,2.6,2083.8,723.2,10518
+same_hour_yesterday,1460,2863.2,4.9,4016.9,-9,20926
+same_hour_last_week,1454,5559.1,9.5,7561.9,-28.3,32164
