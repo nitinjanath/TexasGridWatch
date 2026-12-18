@@ -9,6 +9,7 @@ sources:
       - name: weather_forecast_hourly
       - name: weather_observed_hourly
       - name: ercot_report_rows
+      - name: ercot_rt_hub_price
       - name: fetch_log
   - name: ref
     tables:

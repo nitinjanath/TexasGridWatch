@@ -14,7 +14,7 @@ range and a chance that the grid will be stressed.
 | `db/migrations` | SQL schema (applied by `collector migrate`) |
 | `data/raw` | Every raw API response, gzipped (gitignored) |
 | `dbt/` | Clean tables and data tests (`staging` views, `marts` tables) |
-| `models/R` | `01_baselines.R`, `02_forecast_model.R` (forecast), `03_ranges.R` (80% ranges); shared code in `features.R` |
+| `models/R` | `01_baselines.R`, `02_forecast_model.R` (forecast), `03_ranges.R` (80% ranges), `04_stress_risk.R`; shared code in `features.R` |
 | `outputs/` | Scored results (CSV) |
 | `scripts/make_holidays.py` | Regenerates `dbt/seeds/holidays.csv` |
 
@@ -27,6 +27,7 @@ cd dbt && ../.venv/bin/dbt build && cd ..   # build tables + run all data tests
 Rscript models/R/01_baselines.R             # baseline and ERCOT errors
 Rscript models/R/02_forecast_model.R        # forecast: tune, validate on 2024, test on 2025
 Rscript models/R/03_ranges.R                # 80% ranges, coverage checked on 2025
+Rscript models/R/04_stress_risk.R           # chance of a price-spike day, 2023-2025 out of sample
 ```
 
 `marts.fct_daily_features` has one row per Central date: the actual peak plus only
@@ -75,6 +76,26 @@ after misses and narrows after hits, using only outcomes known at issue time. Wi
 extreme days, anything from 63% to 95% is within chance, so the extreme-day number is
 not conclusive. Design notes are at the top of `models/R/03_ranges.R`.
 
+## Stress risk: out of sample, 2023-2025
+
+A stress day has at least one hour with real-time hub-average price >= $500/MWh.
+Stress days fell from 26-34 a year (2022-2023) to 9 (2024) and 3 (2025), most likely
+because of the battery and solar build-out, so every quarter of 2023-2025 is predicted
+by a model refit on earlier data only (1,068 days, 45 stress days).
+
+| Model | Brier | Skill vs base rate | AUC |
+|---|---|---|---|
+| Simple: share of past days with similar temperatures | 0.0350 | 0.155 | 0.75 |
+| Weather GAM | 0.0350 | 0.154 | 0.85 |
+| Weather + recent stress rate (used live) | 0.0365 | 0.119 | 0.85 |
+
+- The GAMs rank risky days much better than the simple version but do not beat it on
+  Brier overall. The recent-stress model is best in 2024 and 2025 (the post-shift grid)
+  and worse in 2023, which is why it is used for live forecasts.
+- Calibrated up to ~35% (days given 20-35% were stressed 34% of the time); overconfident
+  above that (15 days given 41-53%, 2 stressed). Show high values as "elevated".
+- 2025 has 3 stress days, too few to judge. At the $1,000 threshold: skill 0.197, AUC 0.84.
+
 ## Known data limits
 
 - Open-Meteo archived day-ahead forecasts have **temperature only before 2024-01-20**
@@ -102,6 +123,7 @@ go build -o bin/collector ./cmd/collector
 ./bin/collector backfill -source eia-fuel         -start 2022-01-01 -end 2025-12-31
 ./bin/collector backfill -source weather-forecast -start 2021-07-01 -end 2025-12-31
 ./bin/collector backfill -source weather-observed -start 2021-01-01 -end 2025-12-31
+./bin/collector backfill -source ercot-price-archive -start 2021-01-01 -end 2025-12-31
 ./bin/collector daily      # re-pulls the last 10 days of everything + today's live forecast
 ```
 
@@ -111,6 +133,7 @@ go build -o bin/collector ./cmd/collector
 | `eia-fuel` | `raw.eia_fuel_hourly` | Generation by fuel |
 | `weather-forecast` | `raw.weather_forecast_hourly` | Forecasts as issued ~1 day (`day1`) and ~2 days (`day2`) ahead; from mid-2021 |
 | `weather-observed` | `raw.weather_observed_hourly` | What actually happened (ERA5). **Evaluation only, never a feature** |
+| `ercot-price-archive` | `raw.ercot_rt_hub_price` | Real-time hub prices (15-min) from ERCOT's public yearly archive. No account needed |
 | `ercot-load`, `ercot-forecast`, `ercot-prices` | `raw.ercot_report_rows` | Needs a free ERCOT API account. Untested so far |
 
 Weather covers one city per ERCOT weather zone (`ref.locations`).

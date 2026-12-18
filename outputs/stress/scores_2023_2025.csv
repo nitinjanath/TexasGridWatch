@@ -1,0 +1,5 @@
+model,days,stress_days,mean_predicted_pct,observed_pct,brier,brier_skill,auc
+climatology,1068,45,6.4,4.2,0.0414,0,NA
+simple,1068,45,6.2,4.2,0.035,0.155,0.748
+weather,1068,45,5.7,4.2,0.035,0.154,0.854
+regime,1068,45,5.4,4.2,0.0365,0.119,0.848

@@ -30,7 +30,8 @@ const usage = `usage:
   collector daily [-lookback-days N]
 
 sources: eia-region, eia-fuel, weather-forecast, weather-observed,
-         ercot-load, ercot-forecast, ercot-prices`
+         ercot-price-archive (public yearly RT hub prices, no account),
+         ercot-load, ercot-forecast, ercot-prices (need an ERCOT API account)`
 
 func main() {
 	log.SetFlags(log.Ltime)
@@ -51,6 +52,7 @@ type app struct {
 	eia     *eia.Collector
 	weather *weather.Collector
 	ercot   *ercot.Collector
+	archive *ercot.ArchiveCollector
 }
 
 func run(ctx context.Context, cmd string, args []string) error {
@@ -68,6 +70,7 @@ func run(ctx context.Context, cmd string, args []string) error {
 		weather: &weather.Collector{Store: st, Fetch: fc},
 		ercot: &ercot.Collector{Store: st, Fetch: fc, Username: cfg.ERCOTUsername,
 			Password: cfg.ERCOTPassword, SubscriptionKey: cfg.ERCOTSubscriptionKey},
+		archive: &ercot.ArchiveCollector{Store: st, Fetch: fc},
 	}
 
 	switch cmd {
@@ -114,6 +117,8 @@ func (a *app) collect(ctx context.Context, source string, start, end time.Time) 
 		return a.weather.PreviousRuns(ctx, start, end, 92)
 	case "weather-observed":
 		return a.weather.Observed(ctx, start, end, 366)
+	case "ercot-price-archive":
+		return a.archive.RTHubPrices(ctx, start.Year(), end.Year())
 	case "ercot-load", "ercot-forecast", "ercot-prices":
 		if !a.cfg.HasERCOT() {
 			return errors.New("ERCOT_USERNAME, ERCOT_PASSWORD and ERCOT_SUBSCRIPTION_KEY must be set (free account at apiexplorer.ercot.com)")
@@ -130,7 +135,7 @@ func (a *app) collect(ctx context.Context, source string, start, end time.Time) 
 func (a *app) daily(ctx context.Context, lookback int) error {
 	today := time.Now().UTC().Truncate(24 * time.Hour)
 	start := today.AddDate(0, 0, -lookback)
-	sources := []string{"eia-region", "eia-fuel", "weather-forecast"}
+	sources := []string{"eia-region", "eia-fuel", "weather-forecast", "ercot-price-archive"}
 	if a.cfg.HasERCOT() {
 		sources = append(sources, "ercot-load", "ercot-forecast", "ercot-prices")
 	} else {
