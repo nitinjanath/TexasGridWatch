@@ -1,0 +1,16 @@
+# secrets
+.env
+# local tooling and builds
+.venv/
+bin/
+# raw API responses (re-creatable; can be large)
+data/
+# dbt
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+# R
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store

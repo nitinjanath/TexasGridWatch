@@ -1,0 +1,66 @@
+# Texas Grid Watch
+
+Forecasts tomorrow's peak electricity demand on the ERCOT grid, with an honest
+range and a chance that the grid will be stressed.
+
+> Grid Watch is an independent project. It is **not affiliated with ERCOT**.
+> Forecasts are estimates and must not be used for emergency or safety decisions.
+
+## Layout
+
+| Path | What it is |
+|---|---|
+| `cmd/collector`, `internal/` | Go collector: pulls EIA, Open-Meteo and ERCOT data into PostgreSQL |
+| `db/migrations` | SQL schema (applied by `collector migrate`) |
+| `data/raw` | Every raw API response, gzipped (gitignored) |
+
+Coming next: `dbt/` (clean hourly tables), `models/` (R), `api/` (Go), `dashboard/` (Tableau).
+
+## Setup
+
+```sh
+brew install go postgresql@16 && brew services start postgresql@16
+createdb gridwatch
+cp .env.example .env          # add your EIA key (and ERCOT login, once you have one)
+go build -o bin/collector ./cmd/collector
+./bin/collector migrate
+```
+
+## Collecting data
+
+```sh
+./bin/collector backfill -source eia-region       -start 2022-01-01 -end 2025-12-31
+./bin/collector backfill -source eia-fuel         -start 2022-01-01 -end 2025-12-31
+./bin/collector backfill -source weather-forecast -start 2021-07-01 -end 2025-12-31
+./bin/collector backfill -source weather-observed -start 2021-01-01 -end 2025-12-31
+./bin/collector daily      # re-pulls the last 10 days of everything + today's live forecast
+```
+
+| Source | Table | Notes |
+|---|---|---|
+| `eia-region` | `raw.eia_region_hourly` | ERCOT demand (`D`), **ERCOT's day-ahead forecast (`DF`)**, net generation, interchange |
+| `eia-fuel` | `raw.eia_fuel_hourly` | Generation by fuel |
+| `weather-forecast` | `raw.weather_forecast_hourly` | Forecasts as issued ~1 day (`day1`) and ~2 days (`day2`) ahead; from mid-2021 |
+| `weather-observed` | `raw.weather_observed_hourly` | What actually happened (ERA5). **Evaluation only, never a feature** |
+| `ercot-load`, `ercot-forecast`, `ercot-prices` | `raw.ercot_report_rows` | Needs a free ERCOT API account. Untested so far |
+
+Weather covers one city per ERCOT weather zone (`ref.locations`).
+
+## How "what was known at the time" works
+
+- Raw tables are **append-only and change-only**. A row is stored only when it is
+  new or differs from the latest stored version, stamped with `first_seen_at`.
+  Re-pulling a window is free, and revisions are kept, not overwritten.
+- The state of the data at time T = for each key, the latest row with
+  `first_seen_at <= T`.
+- `raw.fetch_log` records every request: parameters, HTTP status, row counts,
+  errors and the path + SHA-256 of the saved raw response.
+- `daily` re-pulls a 10-day lookback, so a missed day fills itself on the next run.
+
+**Limit to report honestly:** history backfilled today is stamped with today's
+`first_seen_at`, so it cannot show past revisions of demand data. The weather
+features avoid leakage anyway, because `day1`/`day2` are the forecasts as issued
+at the time. True as-of snapshots for demand start from the first live `daily` run.
+
+Times are stored in UTC. EIA `period_utc` marks the **end** of the hour, and
+Open-Meteo `valid_time_utc` marks the **start**. The dbt layer aligns them.
