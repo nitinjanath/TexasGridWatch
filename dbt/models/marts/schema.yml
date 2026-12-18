@@ -1,0 +1,21 @@
+version: 2
+
+models:
+  - name: fct_demand_hourly
+    description: Every hour between the first and last EIA hour, with ERCOT demand and ERCOT's day-ahead forecast.
+    columns:
+      - name: hour_start_utc
+        data_tests: [unique, not_null]
+  - name: fct_daily_peak
+    columns:
+      - name: local_date
+        data_tests: [unique, not_null]
+  - name: fct_weather_forecast_hourly
+    columns:
+      - name: hour_start_utc
+        data_tests: [unique, not_null]
+      - name: n_locations
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [9]

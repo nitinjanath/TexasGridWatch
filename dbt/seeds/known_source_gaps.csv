@@ -1,0 +1,2 @@
+source,gap_start_utc,gap_end_utc,reason
+openmeteo-previous-runs,2023-12-30 00:00:00+00,2024-01-19 11:00:00+00,"Open-Meteo returns null for previous_day1/day2 here (checked 2026-12-18). Includes the Jan 15-17 2024 cold snap. Not filled: same-day forecasts would leak."

@@ -1,0 +1,13 @@
+# dbt reads this file when run from the dbt/ directory.
+gridwatch:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: "{{ env_var('PGHOST', 'localhost') }}"
+      port: 5432
+      user: "{{ env_var('PGUSER', env_var('USER', 'postgres')) }}"
+      password: "{{ env_var('PGPASSWORD', '') }}"
+      dbname: "{{ env_var('PGDATABASE', 'gridwatch') }}"
+      schema: dbt
+      threads: 4

@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: raw
+    description: Append-only, change-only tables written by the Go collector.
+    tables:
+      - name: eia_region_hourly
+      - name: eia_fuel_hourly
+      - name: weather_forecast_hourly
+      - name: weather_observed_hourly
+      - name: ercot_report_rows
+      - name: fetch_log
+  - name: ref
+    tables:
+      - name: locations

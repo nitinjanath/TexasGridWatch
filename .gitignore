@@ -14,3 +14,4 @@ dbt/dbt_packages/
 .RData
 .Rproj.user/
 .DS_Store
+dbt/.user.yml
