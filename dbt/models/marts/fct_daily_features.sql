@@ -67,6 +67,10 @@ base as (
         lag7.peak_mw                                as peak_lag7_mw,
         (select avg(x.peak_mw) from peaks x
           where x.local_date between p.local_date - 8 and p.local_date - 2) as peak_mean_lag2_8_mw,
+        -- Trailing one-year average peak (D-366 .. D-2): the grid's current size, with
+        -- seasons averaged out. Null until 300+ days of history exist.
+        (select case when count(*) >= 300 then avg(x.peak_mw) end from peaks x
+          where x.local_date between p.local_date - 366 and p.local_date - 2) as peak_trailing365_mw,
 
         -- data quality
         p.n_hours,

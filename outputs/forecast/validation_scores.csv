@@ -1,0 +1,31 @@
+group,forecast,days,mae_mw,mape_pct,bias_mw,worst_mw
+all days,ercot,342,1337,2.18,448,10518
+all days,grid_watch,342,1973,3.4,-43,12180
+all days,xgboost,342,2001,3.41,-61,11710
+all days,gam,342,2122,3.69,-25,12651
+all days,same_hour_last_week,342,5408,8.79,220,26472
+extreme (top 5% of year),gam,18,827,0.99,-374,1922
+extreme (top 5% of year),grid_watch,18,913,1.1,-136,1705
+extreme (top 5% of year),ercot,18,1186,1.43,188,2393
+extreme (top 5% of year),xgboost,18,1248,1.5,103,2469
+extreme (top 5% of year),same_hour_last_week,18,2432,2.93,-2324,3938
+normal,ercot,324,1346,2.22,463,10518
+normal,grid_watch,324,2032,3.53,-38,12180
+normal,xgboost,324,2042,3.51,-70,11710
+normal,gam,324,2194,3.84,-6,12651
+normal,same_hour_last_week,324,5574,9.12,361,26472
+shoulder,ercot,153,1238,2.2,247,9272
+shoulder,xgboost,153,1987,3.59,-8,11710
+shoulder,grid_watch,153,2044,3.73,163,12180
+shoulder,gam,153,2280,4.19,333,12651
+shoulder,same_hour_last_week,153,5103,8.86,-44,18608
+summer (Jun-Sep),ercot,122,1673,2.33,709,10518
+summer (Jun-Sep),grid_watch,122,1772,2.48,-327,10837
+summer (Jun-Sep),gam,122,1777,2.49,-339,11514
+summer (Jun-Sep),xgboost,122,1908,2.65,-315,10160
+summer (Jun-Sep),same_hour_last_week,122,6508,9.06,23,26472
+winter (Dec-Feb),ercot,67,952,1.87,433,4538
+winter (Dec-Feb),grid_watch,67,2178,4.31,3,6916
+winter (Dec-Feb),xgboost,67,2201,4.38,279,7398
+winter (Dec-Feb),gam,67,2390,4.72,-273,8644
+winter (Dec-Feb),same_hour_last_week,67,4104,8.14,1180,20076

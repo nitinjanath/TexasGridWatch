@@ -14,7 +14,7 @@ range and a chance that the grid will be stressed.
 | `db/migrations` | SQL schema (applied by `collector migrate`) |
 | `data/raw` | Every raw API response, gzipped (gitignored) |
 | `dbt/` | Clean tables and data tests (`staging` views, `marts` tables) |
-| `models/R` | Baselines (`01_baselines.R`) and the forecast starter (`02_forecast_starter.R`) |
+| `models/R` | Baselines (`01_baselines.R`) and the day-ahead forecast (`02_forecast_model.R`) |
 | `outputs/` | Scored results (CSV) |
 | `scripts/make_holidays.py` | Regenerates `dbt/seeds/holidays.csv` |
 
@@ -25,7 +25,7 @@ Coming next: `api/` (Go), `dashboard/` (Tableau).
 ```sh
 cd dbt && ../.venv/bin/dbt build && cd ..   # build tables + run all data tests
 Rscript models/R/01_baselines.R             # baseline and ERCOT errors
-Rscript models/R/02_forecast_starter.R      # your model, scored on 2024 validation
+Rscript models/R/02_forecast_model.R        # forecast: tune, validate on 2024, test on 2025
 ```
 
 `marts.fct_daily_features` has one row per Central date: the actual peak plus only
@@ -42,6 +42,34 @@ from D-1 or D.
 | Same hour last week | 5,559 MW | 9.5% | ~0 |
 
 Details by year, season and normal vs extreme days are in `outputs/baselines/`.
+
+## Forecast results: 2025 test year (never seen in training or design)
+
+Grid Watch = average of a GAM and gradient-boosted trees, predicting tomorrow's peak
+relative to last week's level from day-ahead temperature forecasts. Design notes are
+at the top of `models/R/02_forecast_model.R`.
+
+| Forecast | All days | Summer (Jun-Sep) | Top 5% days (n=19) | Bias |
+|---|---|---|---|---|
+| ERCOT day-ahead | **1,613 MW** | 1,771 MW | 1,450 MW | +901 MW |
+| Grid Watch | 2,121 MW | **1,733 MW** | **1,349 MW** | +197 MW |
+| Same hour last week | 5,731 MW | 3,726 MW | 1,786 MW | -157 MW |
+
+- 63% lower error than "same hour last week" and 29% lower than "same hour yesterday".
+- 1.31x ERCOT's error overall (plan goal: within 1.10x). Missed.
+- Slightly better than ERCOT in summer and on the highest-demand days, where ERCOT
+  over-forecasts. The extreme-day sample is small (19 days), so treat that as a hint.
+- Worse than ERCOT in winter and spring/fall.
+
+## Known data limits
+
+- Open-Meteo archived day-ahead forecasts have **temperature only before 2024-01-20**
+  (no humidity, wind, cloud, solar), so the model uses temperature only.
+- No day-ahead weather for 2023-12-30 .. 2024-01-19 (includes the Jan 2024 cold snap).
+- Winter Storm Uri (Feb 2021) predates archived day-ahead forecasts; any Uri backtest
+  must use observed weather and will look better than a live forecast would have.
+- EIA is missing one demand hour (2021-11-07 05:00 UTC). Documented gaps live in
+  `dbt/seeds/known_source_gaps.csv`; tests fail on any undocumented gap.
 
 ## Setup
 
