@@ -1,0 +1,61 @@
+group,forecast,days,mae_mw,mape_pct,bias_mw,worst_mw,period
+all days,ERCOT,362,1613,2.52,901,9765,2025 test
+all days,Grid Watch,364,2121,3.44,197,8672,2025 test
+all days,Boosted trees only,364,2152,3.45,327,8409,2025 test
+all days,GAM only,364,2304,3.78,67,10586,2025 test
+all days,Same hour last week,364,5731,9.31,-157,32164,2025 test
+extreme (top 5% of year),GAM only,19,1277,1.56,16,4192,2025 test
+extreme (top 5% of year),Grid Watch,19,1349,1.65,-190,3724,2025 test
+extreme (top 5% of year),ERCOT,19,1450,1.77,1041,2891,2025 test
+extreme (top 5% of year),Boosted trees only,19,1514,1.85,-396,3256,2025 test
+extreme (top 5% of year),Same hour last week,19,1786,2.18,-1648,6775,2025 test
+normal,ERCOT,343,1622,2.56,894,9765,2025 test
+normal,Grid Watch,345,2163,3.54,219,8672,2025 test
+normal,Boosted trees only,345,2187,3.54,367,8409,2025 test
+normal,GAM only,345,2361,3.91,70,10586,2025 test
+normal,Same hour last week,345,5948,9.71,-75,32164,2025 test
+shoulder,ERCOT,153,1465,2.49,735,9765,2025 test
+shoulder,Boosted trees only,153,2195,3.74,70,8409,2025 test
+shoulder,Grid Watch,153,2404,4.16,51,7920,2025 test
+shoulder,GAM only,153,2770,4.84,33,10586,2025 test
+shoulder,Same hour last week,153,5787,9.81,207,19428,2025 test
+summer (Jun-Sep),Grid Watch,122,1733,2.3,306,5653,2025 test
+summer (Jun-Sep),GAM only,122,1748,2.32,242,6421,2025 test
+summer (Jun-Sep),ERCOT,122,1771,2.36,1317,6439,2025 test
+summer (Jun-Sep),Boosted trees only,122,1818,2.42,371,5975,2025 test
+summer (Jun-Sep),Same hour last week,122,3726,5.05,-192,15187,2025 test
+winter (Dec-Feb),ERCOT,87,1653,2.78,611,7285,2025 test
+winter (Dec-Feb),Grid Watch,89,2166,3.77,298,8672,2025 test
+winter (Dec-Feb),GAM only,89,2267,3.96,-112,9487,2025 test
+winter (Dec-Feb),Boosted trees only,89,2534,4.38,709,7858,2025 test
+winter (Dec-Feb),Same hour last week,89,8383,14.3,-736,32164,2025 test
+all days,ERCOT,342,1337,2.18,448,10518,2024 validation
+all days,Grid Watch,342,1973,3.4,-43,12180,2024 validation
+all days,Boosted trees only,342,2001,3.41,-61,11710,2024 validation
+all days,GAM only,342,2122,3.69,-25,12651,2024 validation
+all days,Same hour last week,342,5408,8.79,220,26472,2024 validation
+extreme (top 5% of year),GAM only,18,827,0.99,-374,1922,2024 validation
+extreme (top 5% of year),Grid Watch,18,913,1.1,-136,1705,2024 validation
+extreme (top 5% of year),ERCOT,18,1186,1.43,188,2393,2024 validation
+extreme (top 5% of year),Boosted trees only,18,1248,1.5,103,2469,2024 validation
+extreme (top 5% of year),Same hour last week,18,2432,2.93,-2324,3938,2024 validation
+normal,ERCOT,324,1346,2.22,463,10518,2024 validation
+normal,Grid Watch,324,2032,3.53,-38,12180,2024 validation
+normal,Boosted trees only,324,2042,3.51,-70,11710,2024 validation
+normal,GAM only,324,2194,3.84,-6,12651,2024 validation
+normal,Same hour last week,324,5574,9.12,361,26472,2024 validation
+shoulder,ERCOT,153,1238,2.2,247,9272,2024 validation
+shoulder,Boosted trees only,153,1987,3.59,-8,11710,2024 validation
+shoulder,Grid Watch,153,2044,3.73,163,12180,2024 validation
+shoulder,GAM only,153,2280,4.19,333,12651,2024 validation
+shoulder,Same hour last week,153,5103,8.86,-44,18608,2024 validation
+summer (Jun-Sep),ERCOT,122,1673,2.33,709,10518,2024 validation
+summer (Jun-Sep),Grid Watch,122,1772,2.48,-327,10837,2024 validation
+summer (Jun-Sep),GAM only,122,1777,2.49,-339,11514,2024 validation
+summer (Jun-Sep),Boosted trees only,122,1908,2.65,-315,10160,2024 validation
+summer (Jun-Sep),Same hour last week,122,6508,9.06,23,26472,2024 validation
+winter (Dec-Feb),ERCOT,67,952,1.87,433,4538,2024 validation
+winter (Dec-Feb),Grid Watch,67,2178,4.31,3,6916,2024 validation
+winter (Dec-Feb),Boosted trees only,67,2201,4.38,279,7398,2024 validation
+winter (Dec-Feb),GAM only,67,2390,4.72,-273,8644,2024 validation
+winter (Dec-Feb),Same hour last week,67,4104,8.14,1180,20076,2024 validation
