@@ -136,6 +136,8 @@ for (n in c(19, 345, 364)) cat(sprintf("  n=%d days: coverage within %.0f%%..%.0
                                        n, 100 * qbinom(0.025, n, 0.8) / n, 100 * qbinom(0.975, n, 0.8) / n))
 
 dir.create("outputs/ranges", recursive = TRUE, showWarnings = FALSE)
+write_csv(calib |> select(local_date, peak_mw, grid_watch, gam, xgboost),
+          "outputs/ranges/calibration_forecasts_2023_2024.csv")
 write_csv(bind_rows(tables), "outputs/ranges/coverage_2025.csv")
 write_csv(test |> select(local_date, peak_mw, grid_watch, a_lo, a_hi, b_lo, b_hi, c_lo, c_hi),
           "outputs/ranges/test_ranges_2025.csv")

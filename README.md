@@ -18,7 +18,9 @@ range and a chance that the grid will be stressed.
 | `outputs/` | Scored results (CSV) |
 | `scripts/make_holidays.py` | Regenerates `dbt/seeds/holidays.csv` |
 
-Coming next: `api/` (Go), `dashboard/` (Tableau).
+| `dashboard/` | CSVs for Tableau Public and a build guide (`dashboard/README.md`) |
+
+Coming next: daily live forecasts and the `api/` (Go).
 
 ## Cleaning and modeling
 
@@ -28,6 +30,7 @@ Rscript models/R/01_baselines.R             # baseline and ERCOT errors
 Rscript models/R/02_forecast_model.R        # forecast: tune, validate on 2024, test on 2025
 Rscript models/R/03_ranges.R                # 80% ranges, coverage checked on 2025
 Rscript models/R/04_stress_risk.R           # chance of a price-spike day, 2023-2025 out of sample
+Rscript models/R/05_export_tableau.R        # CSVs for the Tableau dashboard
 ```
 
 `marts.fct_daily_features` has one row per Central date: the actual peak plus only
