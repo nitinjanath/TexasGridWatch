@@ -1,0 +1,19 @@
+group,method,days,coverage_pct,below_pct,above_pct,avg_width_mw
+all days,A fixed,364,79.1,11,9.9,6704
+all days,B scaled conformal,364,77.2,11,11.8,6661
+all days,C adaptive,364,80.8,9.6,9.6,7404
+extreme (top 5% of year),A fixed,19,100,0,0,8416
+extreme (top 5% of year),B scaled conformal,19,63.2,15.8,21.1,3757
+extreme (top 5% of year),C adaptive,19,89.5,0,10.5,5226
+normal,A fixed,345,78,11.6,10.4,6610
+normal,B scaled conformal,345,78,10.7,11.3,6821
+normal,C adaptive,345,80.3,10.1,9.6,7524
+shoulder,A fixed,153,69.9,14.4,15.7,6187
+shoulder,B scaled conformal,153,81.7,8.5,9.8,7634
+shoulder,C adaptive,153,80.4,9.2,10.5,8120
+summer (Jun-Sep),A fixed,122,95.1,4.1,0.8,7870
+summer (Jun-Sep),B scaled conformal,122,68,16.4,15.6,4692
+summer (Jun-Sep),C adaptive,122,79.5,10.7,9.8,5767
+winter (Dec-Feb),A fixed,89,73,14.6,12.4,5996
+winter (Dec-Feb),B scaled conformal,89,82,7.9,10.1,7688
+winter (Dec-Feb),C adaptive,89,83.1,9,7.9,8418

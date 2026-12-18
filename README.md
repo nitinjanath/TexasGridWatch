@@ -14,7 +14,7 @@ range and a chance that the grid will be stressed.
 | `db/migrations` | SQL schema (applied by `collector migrate`) |
 | `data/raw` | Every raw API response, gzipped (gitignored) |
 | `dbt/` | Clean tables and data tests (`staging` views, `marts` tables) |
-| `models/R` | Baselines (`01_baselines.R`) and the day-ahead forecast (`02_forecast_model.R`) |
+| `models/R` | `01_baselines.R`, `02_forecast_model.R` (forecast), `03_ranges.R` (80% ranges); shared code in `features.R` |
 | `outputs/` | Scored results (CSV) |
 | `scripts/make_holidays.py` | Regenerates `dbt/seeds/holidays.csv` |
 
@@ -26,6 +26,7 @@ Coming next: `api/` (Go), `dashboard/` (Tableau).
 cd dbt && ../.venv/bin/dbt build && cd ..   # build tables + run all data tests
 Rscript models/R/01_baselines.R             # baseline and ERCOT errors
 Rscript models/R/02_forecast_model.R        # forecast: tune, validate on 2024, test on 2025
+Rscript models/R/03_ranges.R                # 80% ranges, coverage checked on 2025
 ```
 
 `marts.fct_daily_features` has one row per Central date: the actual peak plus only
@@ -60,6 +61,19 @@ at the top of `models/R/02_forecast_model.R`.
 - Slightly better than ERCOT in summer and on the highest-demand days, where ERCOT
   over-forecasts. The extreme-day sample is small (19 days), so treat that as a hint.
 - Worse than ERCOT in winter and spring/fall.
+
+## 80% ranges: 2025 test year (target: 77-83% coverage)
+
+| Method | All | Normal | Top 5% (n=19) | Summer | Spring/fall | Winter | Avg width |
+|---|---|---|---|---|---|---|---|
+| A. Fixed % from past errors | 79.1% | 78.0% | 100% | 95% | 70% | 73% | 6.7 GW |
+| B. Scaled split conformal | 77.2% | 78.0% | 63% | 68% | 82% | 82% | 6.7 GW |
+| **C. Adaptive conformal** (used) | **80.8%** | **80.3%** | 89.5% | **79.5%** | **80.4%** | **83.1%** | 7.4 GW |
+
+The fixed range is right on average but wrong in every season. The adaptive range widens
+after misses and narrows after hits, using only outcomes known at issue time. With 19
+extreme days, anything from 63% to 95% is within chance, so the extreme-day number is
+not conclusive. Design notes are at the top of `models/R/03_ranges.R`.
 
 ## Known data limits
 

@@ -39,64 +39,14 @@
 #    expanding-window CV inside the training years (never random folds).
 # ---------------------------------------------------------------------------
 
-suppressPackageStartupMessages({
-  library(dplyr); library(tidyr); library(readr)
-  library(tidymodels); library(mgcv)
-})
-tidymodels_prefer()
-source("models/R/db.R")
+source("models/R/features.R")
 set.seed(2026)
 
-TRAIN_END  <- as.Date("2023-12-31")
-VALID_END  <- as.Date("2024-12-31")
 SCORE_TEST <- TRUE   # design frozen on 2024 validation before this was turned on
 
 # ---- Data -------------------------------------------------------------------
-con <- gw_connect()
-raw <- dbGetQuery(con, "select * from marts.fct_daily_features order by local_date")
-dbDisconnect(con)
-stopifnot(!anyDuplicated(raw$local_date), all(diff(raw$local_date) == 1))  # lags below assume one row per day
-
-temp_cols <- c("wx_temp_max_f", "wx_temp_min_f", "wx_temp_mean_f", "wx_temp_5pm_f", "wx_temp_7am_f",
-               grep("^wx_(abilene|austin|corpus|dallas|houston|midland|san_antonio|tyler|wichita_falls)_(max|min)_f$",
-                    names(raw), value = TRUE))
-
-# Mean of x over the rows D-8 .. D-2 (needs at least 5 non-missing days).
-last_week_mean <- function(x) {
-  vapply(seq_along(x), function(i) {
-    j <- (i - 8):(i - 2)
-    j <- j[j > 0]
-    v <- x[j]
-    if (sum(!is.na(v)) < 5) NA_real_ else mean(v, na.rm = TRUE)
-  }, numeric(1))
-}
-
-d <- raw
-for (col in temp_cols) {
-  wk <- last_week_mean(d[[col]])
-  d[[paste0(col, "_wk")]]    <- wk
-  d[[paste0(col, "_delta")]] <- d[[col]] - wk
-}
-
-features <- d |>
-  mutate(
-    level      = peak_mean_lag2_8_mw,          # last known week's average daily peak
-    ratio      = peak_mw / level,              # target
-    cdd        = pmax(wx_temp_mean_f - 65, 0), # cooling / heating degrees, statewide
-    hdd        = pmax(65 - wx_temp_mean_f, 0),
-    cdd_wk     = pmax(wx_temp_mean_f_wk - 65, 0),
-    hdd_wk     = pmax(65 - wx_temp_mean_f_wk, 0),
-    day_of_week = factor(day_of_week, levels = 1:7),
-    is_holiday = as.integer(is_holiday),
-    split = case_when(local_date <= TRAIN_END ~ "train",
-                      local_date <= VALID_END ~ "valid",
-                      TRUE ~ "test")
-  ) |>
-  filter(n_hours >= 23, has_weather_forecast, !is.na(level), !is.na(wx_temp_max_f_wk),
-         local_date >= as.Date("2021-09-27"))
-
-predictors <- c(temp_cols, paste0(temp_cols, "_delta"),
-                "cdd", "hdd", "cdd_wk", "hdd_wk", "day_of_week", "is_holiday", "day_of_year")
+features <- load_features()
+predictors <- predictor_names(features)
 
 train <- filter(features, split == "train")
 valid <- filter(features, split == "valid")
@@ -104,29 +54,10 @@ test  <- filter(features, split == "test")
 cat(sprintf("Days: train %d (%s..%s), valid %d, test %d\n",
             nrow(train), min(train$local_date), max(train$local_date), nrow(valid), nrow(test)))
 
-# ---- Model A: GAM ------------------------------------------------------------
-# Smooth curves for tomorrow's forecast high and low and last week's high and low:
-# demand responds to the change, and to how extreme the level is (AC and heating
-# both kick in nonlinearly). Cyclic spline for time of year; weekday and holiday shifts.
-fit_gam <- function(df) {
-  gam(ratio ~ s(wx_temp_max_f) + s(wx_temp_min_f) + s(wx_temp_max_f_wk) + s(wx_temp_min_f_wk) +
-        s(day_of_year, bs = "cc", k = 12) + day_of_week + is_holiday,
-      data = df, method = "REML", knots = list(day_of_year = c(0.5, 366.5)))
-}
 gam_fit <- fit_gam(train)
 
 # ---- Model B: gradient-boosted trees, tuned with time-ordered CV --------------
-rec <- recipe(ratio ~ ., data = train[, c("ratio", predictors)]) |>
-  step_dummy(day_of_week, one_hot = TRUE) |>
-  step_zv(all_predictors())
-
-xgb_spec <- boost_tree(
-  trees = 1000, tree_depth = tune(), learn_rate = tune(), min_n = tune(),
-  mtry = tune(), sample_size = tune(), stop_iter = 50
-) |>
-  set_engine("xgboost", nthread = 4) |>
-  set_mode("regression")
-wf <- workflow(rec, xgb_spec)
+wf <- xgb_workflow(train, predictors)
 
 # Expanding window: first 12 months train, next 3 assess, slide by 3 months.
 folds <- sliding_period(train, index = local_date, period = "month",
@@ -141,14 +72,13 @@ best <- select_best(tuned, metric = "mae")
 cat("Best xgboost settings (CV MAE on ratio):\n")
 print(as.data.frame(best |> select(-.config)), row.names = FALSE)
 xgb_wf <- finalize_workflow(wf, best)
+dir.create("outputs/forecast", recursive = TRUE, showWarnings = FALSE)
+write_csv(best |> select(-.config), "outputs/forecast/xgb_params.csv")
 xgb_fit <- fit(xgb_wf, data = train)
 
 # ---- Predict and score -------------------------------------------------------
 predict_all <- function(df, gam_model, xgb_model) {
-  df |> mutate(
-    gam                 = as.numeric(predict(gam_model, newdata = df)) * level,
-    xgboost             = predict(xgb_model, new_data = df)$.pred * level,
-    grid_watch          = (gam + xgboost) / 2,
+  predict_ensemble(df, gam_model, xgb_model) |> mutate(
     ercot               = ercot_forecast_peak_mw,
     same_hour_last_week = peak_lag7_mw
   )
