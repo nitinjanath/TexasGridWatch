@@ -32,35 +32,9 @@
 
 source("models/R/features.R")
 
-con <- gw_connect()
-prices <- dbGetQuery(con, "select local_date, is_stress, is_stress_1000, max_hourly_price_usd_mwh from marts.fct_daily_prices")
-peaks  <- dbGetQuery(con, "select local_date, peak_mw from marts.fct_daily_peak order by local_date")
-dbDisconnect(con)
-
-# Rolling quantities known at issue time (only days up to D-2).
-peaks <- peaks |> arrange(local_date) |> left_join(prices, by = "local_date")
-known_window <- function(x, from, to, f, min_n) {
-  vapply(seq_along(x), function(i) {
-    j <- (i - from):(i - to); j <- j[j > 0]; v <- x[j]; v <- v[!is.na(v)]
-    if (length(v) < min_n) NA_real_ else f(v)
-  }, numeric(1))
-}
-peaks <- peaks |> mutate(
-  record_365     = known_window(peak_mw, 366, 2, max, 300),
-  stress_rate_90 = known_window(as.numeric(is_stress), 92, 2, mean, 60)
-)
-
-d <- load_features() |>
-  select(local_date, year, month, day_of_year, level, wx_temp_max_f, wx_temp_min_f, wx_temp_mean_f_delta) |>
-  inner_join(peaks |> select(local_date, is_stress, is_stress_1000, max_hourly_price_usd_mwh,
-                             record_365, stress_rate_90), by = "local_date") |>
-  filter(!is.na(is_stress), !is.na(record_365), !is.na(stress_rate_90)) |>
-  mutate(near_record = level / record_365,
-         y = as.integer(is_stress), y1000 = as.integer(is_stress_1000)) |>
-  arrange(local_date)
+d <- stress_data()
 cat(sprintf("Days %d (%s..%s), stress days %d\n", nrow(d), min(d$local_date), max(d$local_date), sum(d$y)))
 
-# ---- Models -------------------------------------------------------------------
 simple_prob <- function(train, test) {
   vapply(seq_len(nrow(test)), function(i) {
     sim <- abs(train$wx_temp_max_f - test$wx_temp_max_f[i]) <= 3 &
@@ -68,16 +42,10 @@ simple_prob <- function(train, test) {
     if (sum(sim) >= 10) mean(train$y[sim]) else mean(train$y)
   }, numeric(1))
 }
-f_weather <- y ~ s(wx_temp_max_f, k = 5) + s(wx_temp_min_f, k = 5) + s(near_record, k = 4)
-f_regime  <- update(f_weather, . ~ . + s(stress_rate_90, k = 4))
-gam_prob <- function(formula, train, test, outcome = "y") {
-  formula <- update(formula, as.formula(paste(outcome, "~ .")))
-  m <- gam(formula, data = train, family = binomial, method = "REML")
-  as.numeric(predict(m, newdata = test, type = "response"))
-}
 
-# ---- Rolling-origin out-of-sample predictions, 2023 Q1 .. 2025 Q4 -------------
-quarters <- seq(as.Date("2023-01-01"), as.Date("2025-10-01"), by = "quarter")
+# ---- Rolling-origin out-of-sample predictions, 2023 Q1 .. latest quarter ---------
+# Headline scores use 2023-2025; 2026 (second holdout) is reported separately by year.
+quarters <- seq(as.Date("2023-01-01"), max(d$local_date), by = "quarter")
 oos <- bind_rows(lapply(quarters, function(q) {
   q_end <- seq(q, by = "quarter", length.out = 2)[2] - 1
   # Training rows must be fully known before the first forecast of the quarter (D-2).
@@ -86,9 +54,9 @@ oos <- bind_rows(lapply(quarters, function(q) {
   te |> mutate(
     climatology = mean(tr$y),
     simple  = simple_prob(tr, te),
-    weather = gam_prob(f_weather, tr, te),
-    regime  = gam_prob(f_regime, tr, te),
-    regime_1000 = gam_prob(f_regime, tr, te, outcome = "y1000")
+    weather = stress_prob(STRESS_F_WEATHER, tr, te),
+    regime  = stress_prob(STRESS_F_REGIME, tr, te),
+    regime_1000 = stress_prob(STRESS_F_REGIME, tr, te, outcome = "y1000")
   )
 }))
 
@@ -112,12 +80,14 @@ score_tbl <- function(df, outcome = "y", models = c("climatology", "simple", "we
   )))
 }
 
+oos_all <- oos
+oos <- filter(oos_all, year <= 2025)
 cat("\n==== STRESS RISK, out of sample 2023-2025 (stress = any hour >= $500/MWh) ====\n")
 overall <- score_tbl(oos)
 print(as.data.frame(overall), row.names = FALSE)
 
 cat("\nBy year (does the model follow the regime change?):\n")
-by_year <- bind_rows(lapply(split(oos, oos$year), function(df)
+by_year <- bind_rows(lapply(split(oos_all, oos_all$year), function(df)
   score_tbl(df) |> mutate(year = df$year[1]))) |> relocate(year)
 print(as.data.frame(by_year |> filter(model %in% c("weather", "regime"))), row.names = FALSE)
 
@@ -139,5 +109,5 @@ dir.create("outputs/stress", recursive = TRUE, showWarnings = FALSE)
 write_csv(overall, "outputs/stress/scores_2023_2025.csv")
 write_csv(by_year, "outputs/stress/scores_by_year.csv")
 write_csv(reliability, "outputs/stress/reliability.csv")
-write_csv(oos |> select(local_date, is_stress, max_hourly_price_usd_mwh, climatology, simple, weather, regime),
+write_csv(oos_all |> select(local_date, is_stress, max_hourly_price_usd_mwh, climatology, simple, weather, regime),
           "outputs/stress/oos_predictions.csv")

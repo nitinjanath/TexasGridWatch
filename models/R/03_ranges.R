@@ -32,8 +32,7 @@
 source("models/R/features.R")
 set.seed(2026)
 
-ALPHA <- 0.20   # 80% range: 10% allowed below, 10% above
-GAMMA <- 0.01   # adaptive step size
+ALPHA <- RANGE_ALPHA   # 80% range (features.R)
 
 features   <- load_features()
 predictors <- predictor_names(features)
@@ -80,26 +79,9 @@ test <- test |> mutate(a_lo = grid_watch * (1 + qa[1]), a_hi = grid_watch * (1 +
 qb <- quantile(calib_score$score, c(ALPHA / 2, 1 - ALPHA / 2))
 test <- test |> mutate(b_lo = grid_watch * (1 + size * qb[1]), b_hi = grid_watch * (1 + size * qb[2]))
 
-# C. adaptive: walk forward through 2025 one day at a time.
-pool <- calib_score$score
-a_lo <- ALPHA / 2; a_hi <- ALPHA / 2
-test$c_lo <- NA_real_; test$c_hi <- NA_real_
-test$score <- (test$peak_mw / test$grid_watch - 1) / test$size
-for (i in seq_len(nrow(test))) {
-  # outcomes known at issue time: days up to D-2
-  known <- which(test$local_date <= test$local_date[i] - 2)
-  scores_now <- c(pool, test$score[known])
-  lo_q <- quantile(scores_now, min(max(a_lo, 0.001), 0.5))
-  hi_q <- quantile(scores_now, 1 - min(max(a_hi, 0.001), 0.5))
-  test$c_lo[i] <- test$grid_watch[i] * (1 + test$size[i] * lo_q)
-  test$c_hi[i] <- test$grid_watch[i] * (1 + test$size[i] * hi_q)
-  # Update with the day that just became known (D-2 relative to the next forecast).
-  j <- which(test$local_date == test$local_date[i] - 1)
-  if (length(j) == 1 && !is.na(test$c_lo[j])) {
-    a_lo <- a_lo + GAMMA * (ALPHA / 2 - (test$peak_mw[j] < test$c_lo[j]))
-    a_hi <- a_hi + GAMMA * (ALPHA / 2 - (test$peak_mw[j] > test$c_hi[j]))
-  }
-}
+# C. adaptive: walk forward through 2025 one day at a time (features.R: aci_walk).
+walk <- aci_walk(test |> select(local_date, grid_watch, size, peak_mw), pool = calib_score$score)
+test <- test |> left_join(walk$df |> select(local_date, c_lo = lo, c_hi = hi), by = "local_date")
 
 # ---- 5. Score ------------------------------------------------------------------
 long <- test |>
@@ -139,5 +121,10 @@ dir.create("outputs/ranges", recursive = TRUE, showWarnings = FALSE)
 write_csv(calib |> select(local_date, peak_mw, grid_watch, gam, xgboost),
           "outputs/ranges/calibration_forecasts_2023_2024.csv")
 write_csv(bind_rows(tables), "outputs/ranges/coverage_2025.csv")
-write_csv(test |> select(local_date, peak_mw, grid_watch, a_lo, a_hi, b_lo, b_hi, c_lo, c_hi),
+write_csv(test |> select(local_date, peak_mw, grid_watch, size, a_lo, a_hi, b_lo, b_hi, c_lo, c_hi),
           "outputs/ranges/test_ranges_2025.csv")
+# Starting point for later range walks (06 backtest, 07 live): the error-size model
+# and the 2024 conformal scores.
+dir.create("outputs/state", recursive = TRUE, showWarnings = FALSE)
+saveRDS(size_model, "outputs/state/size_model.rds")
+write_csv(calib_score |> select(local_date, score), "outputs/ranges/calibration_scores_2024.csv")

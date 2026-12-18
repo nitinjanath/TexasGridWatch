@@ -1,0 +1,7 @@
+group,days,coverage_pct,below_pct,above_pct,avg_width_mw
+all days,351,81.2,8.5,10.3,6495
+extreme (top 5% of year),19,84.2,0,15.8,5180
+normal,332,81,9,9.9,6570
+shoulder,153,84.3,6.5,9.2,7074
+summer (Jun-Sep),122,78.7,9.8,11.5,5222
+winter (Dec-Feb),76,78.9,10.5,10.5,7372

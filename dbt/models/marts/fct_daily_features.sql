@@ -1,6 +1,9 @@
 -- One row per Central local date: the target (actual peak) plus only features that
 -- would have been known when a day-ahead forecast is issued.
 --
+-- Rows run through the last date with a day-ahead weather forecast, so tomorrow has a
+-- row (peak_mw is null until it happens) that the live forecast can use.
+--
 -- Assumed issue time: ~10:00 Central on the day before (D-1). So:
 --   * Weather = day1 forecasts (issued ~1 day before each hour), never observed weather.
 --   * Demand  = complete days up to D-2. Day D-1 is still in progress at issue time
@@ -37,6 +40,16 @@ weather_daily as (
         {%- endfor %}
     from weather_hourly
     group by local_date
+),
+days as (
+    -- every date from the first actual through the last forecast date
+    select g::date as local_date,
+           pk.n_hours, pk.n_missing, pk.peak_mw, pk.peak_local_hour, pk.ercot_forecast_peak_mw
+    from generate_series(
+            (select min(local_date) from peaks),
+            greatest((select max(local_date) from peaks), (select max(local_date) from weather_daily)),
+            interval '1 day') g
+    left join peaks pk on pk.local_date = g::date
 ),
 holidays as (
     select observed_date::date as local_date,
@@ -75,7 +88,7 @@ base as (
         -- data quality
         p.n_hours,
         p.n_missing
-    from peaks p
+    from days p
     left join peaks lag2 on lag2.local_date = p.local_date - 2
     left join peaks lag7 on lag7.local_date = p.local_date - 7
     left join holidays h on h.local_date = p.local_date

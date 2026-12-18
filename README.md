@@ -31,6 +31,7 @@ Rscript models/R/02_forecast_model.R        # forecast: tune, validate on 2024, 
 Rscript models/R/03_ranges.R                # 80% ranges, coverage checked on 2025
 Rscript models/R/04_stress_risk.R           # chance of a price-spike day, 2023-2025 out of sample
 Rscript models/R/05_export_tableau.R        # CSVs for the Tableau dashboard
+Rscript models/R/06_backtest_2026.R         # second holdout year, scored like live
 ```
 
 `marts.fct_daily_features` has one row per Central date: the actual peak plus only
@@ -79,18 +80,35 @@ after misses and narrows after hits, using only outcomes known at issue time. Wi
 extreme days, anything from 63% to 95% is within chance, so the extreme-day number is
 not conclusive. Design notes are at the top of `models/R/03_ranges.R`.
 
+## Second holdout: 2026 (Jan 1 - Dec 17, never seen)
+
+Each quarter predicted by the frozen design refit on all earlier data, as live retraining
+would. Script: `models/R/06_backtest_2026.R`.
+
+| | Grid Watch | ERCOT |
+|---|---|---|
+| All days | 1,944 MW | **1,226 MW** (1.59x) |
+| Top 5% days (n=19) | **1,280 MW** | 1,476 MW |
+| Summer | 1,595 MW | **1,451 MW** |
+| Winter | 2,330 MW | **1,031 MW** |
+| 80% range coverage | 81.2% (normal 81.0%, extreme 84.2%, seasons 78.7-84.3%) | |
+
+ERCOT's own forecast improved in 2026 (summer over-forecast fell from +1,317 to +469 MW),
+which removed most of Grid Watch's 2025 summer edge. Grid Watch beat ERCOT on the
+highest-demand days in both holdout years. The adaptive ranges stayed calibrated.
+
 ## Stress risk: out of sample, 2023-2025
 
 A stress day has at least one hour with real-time hub-average price >= $500/MWh.
 Stress days fell from 26-34 a year (2022-2023) to 9 (2024) and 3 (2025), most likely
 because of the battery and solar build-out, so every quarter of 2023-2025 is predicted
-by a model refit on earlier data only (1,068 days, 45 stress days).
+by a model refit on earlier data only (1,069 days, 45 stress days).
 
 | Model | Brier | Skill vs base rate | AUC |
 |---|---|---|---|
 | Simple: share of past days with similar temperatures | 0.0350 | 0.155 | 0.75 |
 | Weather GAM | 0.0350 | 0.154 | 0.85 |
-| Weather + recent stress rate (used live) | 0.0365 | 0.119 | 0.85 |
+| Weather + recent stress rate (used live) | 0.0366 | 0.116 | 0.85 |
 
 - The GAMs rank risky days much better than the simple version but do not beat it on
   Brier overall. The recent-stress model is best in 2024 and 2025 (the post-shift grid)
@@ -98,6 +116,8 @@ by a model refit on earlier data only (1,068 days, 45 stress days).
 - Calibrated up to ~35% (days given 20-35% were stressed 34% of the time); overconfident
   above that (15 days given 41-53%, 2 stressed). Show high values as "elevated".
 - 2025 has 3 stress days, too few to judge. At the $1,000 threshold: skill 0.197, AUC 0.84.
+- 2026 (second holdout, 6 stress days): the recent-stress model again beats weather-only
+  (Brier skill 0.132 vs 0.069, AUC 0.76).
 
 ## Known data limits
 

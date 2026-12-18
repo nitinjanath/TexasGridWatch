@@ -1,0 +1,19 @@
+group,forecast,days,mae_mw,mape_pct,bias_mw
+all days,ercot,347,1226,1.8,311
+all days,grid_watch,351,1944,3.01,95
+all days,same_hour_last_week,351,5699,8.89,-53
+extreme (top 5% of year),grid_watch,19,1280,1.43,-418
+extreme (top 5% of year),ercot,19,1476,1.64,-140
+extreme (top 5% of year),same_hour_last_week,19,3646,4.04,-3125
+normal,ercot,328,1212,1.81,338
+normal,grid_watch,332,1982,3.11,125
+normal,same_hour_last_week,332,5816,9.17,123
+shoulder,ercot,152,1148,1.85,120
+shoulder,grid_watch,153,2030,3.34,87
+shoulder,same_hour_last_week,153,7270,11.91,362
+summer (Jun-Sep),ercot,119,1451,1.8,469
+summer (Jun-Sep),grid_watch,122,1595,1.95,-6
+summer (Jun-Sep),same_hour_last_week,122,3975,4.95,-504
+winter (Dec-Feb),ercot,76,1031,1.7,448
+winter (Dec-Feb),grid_watch,76,2330,4.05,275
+winter (Dec-Feb),same_hour_last_week,76,5302,9.16,-165

@@ -26,8 +26,6 @@ models:
     columns:
       - name: local_date
         data_tests: [unique, not_null]
-      - name: peak_mw
-        data_tests: [not_null]
   - name: fct_daily_prices
     description: Daily real-time hub-average price summary and stress-day labels.
     columns:

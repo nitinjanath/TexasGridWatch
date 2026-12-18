@@ -143,7 +143,12 @@ func (a *app) daily(ctx context.Context, lookback int) error {
 	}
 	var failed []string
 	for _, s := range sources {
-		if err := a.collect(ctx, s, start, today); err != nil {
+		end := today
+		if s == "weather-forecast" {
+			// Day-ahead (day1) values for tomorrow are what the live forecast uses.
+			end = today.AddDate(0, 0, 2)
+		}
+		if err := a.collect(ctx, s, start, end); err != nil {
 			log.Printf("FAILED %s: %v", s, err)
 			failed = append(failed, s)
 		}
