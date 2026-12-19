@@ -14,10 +14,18 @@ TEST_END  <- as.Date("2025-12-31")   # 2026+ = second holdout (06_backtest_2026.
 
 # Returns the modeling table (one row per day, all features known ~10:00 CT the day
 # before) with a `split` column: train (to 2023), valid (2024), test (2025+).
-load_features <- function(keep_dates = as.Date(character())) {
-  con <- gw_connect()
-  raw <- dbGetQuery(con, "select * from marts.fct_daily_features order by local_date")
-  dbDisconnect(con)
+#
+# `raw` (optional) replaces marts.fct_daily_features with a table of the same columns,
+# e.g. one whose wx_* columns hold observed weather (Uri backtest). `min_date` is the
+# first day kept (the default is the first day with archived day-ahead weather and a
+# full week of features).
+load_features <- function(keep_dates = as.Date(character()), raw = NULL,
+                          min_date = as.Date("2021-09-27")) {
+  if (is.null(raw)) {
+    con <- gw_connect()
+    raw <- dbGetQuery(con, "select * from marts.fct_daily_features order by local_date")
+    dbDisconnect(con)
+  }
   stopifnot(!anyDuplicated(raw$local_date), all(diff(raw$local_date) == 1))  # lags below assume one row per day
 
   temp_cols <- c("wx_temp_max_f", "wx_temp_min_f", "wx_temp_mean_f", "wx_temp_5pm_f", "wx_temp_7am_f",
@@ -59,7 +67,7 @@ load_features <- function(keep_dates = as.Date(character())) {
     # Rows with a complete actual, plus requested future dates (no actual yet).
     filter(n_hours >= 23 | local_date %in% keep_dates,
            has_weather_forecast, !is.na(level), !is.na(wx_temp_max_f_wk),
-           local_date >= as.Date("2021-09-27"))
+           local_date >= min_date)
 
   predictors <- c(temp_cols, paste0(temp_cols, "_delta"),
                   "cdd", "hdd", "cdd_wk", "hdd_wk", "day_of_week", "is_holiday", "day_of_year")
@@ -148,7 +156,7 @@ aci_walk <- function(df, pool, a_lo = RANGE_ALPHA / 2, a_hi = RANGE_ALPHA / 2,
 # ---- Stress risk --------------------------------------------------------------------
 # Daily rows with stress labels and the stress-model inputs, all known at issue time.
 # Future dates (no price yet) are kept when listed in keep_dates.
-stress_data <- function(keep_dates = as.Date(character())) {
+stress_data <- function(keep_dates = as.Date(character()), raw = NULL, min_date = as.Date("2021-09-27")) {
   con <- gw_connect()
   prices <- dbGetQuery(con, "select local_date, is_stress, is_stress_1000, max_hourly_price_usd_mwh from marts.fct_daily_prices")
   peaks  <- dbGetQuery(con, "select local_date, peak_mw from marts.fct_daily_peak where n_hours >= 23 order by local_date")
@@ -159,7 +167,7 @@ stress_data <- function(keep_dates = as.Date(character())) {
       if (length(v) < min_n) NA_real_ else f(v)
     }, numeric(1))
   }
-  base <- load_features(keep_dates = keep_dates) |>
+  base <- load_features(keep_dates = keep_dates, raw = raw, min_date = min_date) |>
     select(local_date, year, month, day_of_year, level, wx_temp_max_f, wx_temp_min_f, wx_temp_mean_f_delta) |>
     left_join(prices, by = "local_date")
   base |>

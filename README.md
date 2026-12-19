@@ -35,6 +35,8 @@ Rscript models/R/03_ranges.R                # 80% ranges, coverage checked on 20
 Rscript models/R/04_stress_risk.R           # chance of a price-spike day, 2023-2025 out of sample
 Rscript models/R/05_export_tableau.R        # CSVs for the Tableau dashboard
 Rscript models/R/06_backtest_2026.R         # second holdout year, scored like live
+Rscript models/R/08_uri_backtest.R          # Winter Storm Uri, Feb 2021
+./scripts/test_outage_recovery.sh           # plan test: recover from a one-day outage
 ```
 
 `marts.fct_daily_features` has one row per Central date: the actual peak plus only
@@ -136,7 +138,9 @@ go build -o bin/api ./cmd/api && ./bin/api   # http://localhost:8080
 - dbt scores each official forecast once its day is over (`marts.fct_live_scores`) and
   `marts.fct_live_monitor` flags drift over the last 28 scored days.
 - If a run is missed, the next one fills the data gap (10-day lookback); the missed day
-  simply has no official forecast.
+  simply has no official forecast. `scripts/test_outage_recovery.sh` proves it on a copy of
+  the database: it deletes a day, checks the data tests fail, runs the daily job and checks
+  all 24 hours are back and every test passes (passed 2026-12-19).
 
 API:
 
@@ -155,6 +159,33 @@ sed "s#REPO_PATH#$PWD#g" scripts/com.gridwatch.daily.plist > ~/Library/LaunchAge
 launchctl load ~/Library/LaunchAgents/com.gridwatch.daily.plist
 # remove: launchctl unload ~/Library/LaunchAgents/com.gridwatch.daily.plist
 ```
+
+## Winter Storm Uri backtest (February 2021)
+
+Script: `models/R/08_uri_backtest.R`, results in `outputs/uri_2021/daily.csv`. The plan sets
+no target here: report what Grid Watch would have flagged and where it failed.
+
+| Day | Statewide low | Recorded peak | ERCOT | Grid Watch | Stress chance | Max hourly price |
+|---|---|---|---|---|---|---|
+| Feb 12 | 26 F | 63.7 GW | 60.4 GW | 59.4 GW | 10% Moderate | $1,244 |
+| Feb 13 | 25 F | 63.7 GW | 63.1 GW | 61.2 GW | 22% Elevated | $5,385 |
+| Feb 14 | 15 F | 69.2 GW | 72.1 GW | 66.2 GW | 60% Elevated | $7,552 |
+| Feb 15 | 8 F | 65.3 GW* | 76.8 GW | 71.4 GW | 84% Elevated | $8,995 |
+| Feb 16 | 6 F | 46.8 GW* | 75.1 GW | 77.5 GW | 30% Elevated | $9,000 |
+| Feb 17 | 24 F | 49.3 GW* | 63.6 GW | 69.1 GW | 4% Low | $9,024 |
+| Feb 19 | 16 F | 58.4 GW* | 66.2 GW | 67.8 GW | 3% Low | $8,992 |
+
+\* Load served during rotating outages, not true demand.
+
+- **Flagged:** stress risk turned Elevated on Feb 13, two days before outages began.
+- **Failed:** it rated Feb 17-19 Low while prices sat at the $9,000 cap. Uri was a supply
+  failure (frozen plants and gas supply); Grid Watch sees only weather and demand, so risk
+  fell as soon as temperatures rose. It also missed the Feb 9-11 price spikes and
+  under-forecast the demand run-up (Feb 10-14 MAE 4.2 GW, ERCOT 4.5 GW).
+- Uri was colder (5.8 F statewide low) than anything in training (15.7 F), so the model
+  was extrapolating.
+- **Caveats (all flatter Grid Watch):** observed weather instead of day-ahead forecasts
+  (none archived before mid-2021), a model trained on later years, and non-adaptive ranges.
 
 ## Known data limits
 
@@ -180,11 +211,11 @@ go build -o bin/collector ./cmd/collector
 ## Collecting data
 
 ```sh
-./bin/collector backfill -source eia-region       -start 2022-01-01 -end 2025-12-31
+./bin/collector backfill -source eia-region       -start 2019-12-01 -end 2026-12-17
 ./bin/collector backfill -source eia-fuel         -start 2022-01-01 -end 2025-12-31
 ./bin/collector backfill -source weather-forecast -start 2021-07-01 -end 2025-12-31
 ./bin/collector backfill -source weather-observed -start 2021-01-01 -end 2025-12-31
-./bin/collector backfill -source ercot-price-archive -start 2021-01-01 -end 2025-12-31
+./bin/collector backfill -source ercot-price-archive -start 2020-01-01 -end 2026-12-31
 ./bin/collector daily      # re-pulls the last 10 days of everything + today's live forecast
 ```
 
