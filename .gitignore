@@ -18,3 +18,4 @@ dbt/.user.yml
 outputs/state/
 logs/
 dashboard/*.twb
+dashboard/extracts/

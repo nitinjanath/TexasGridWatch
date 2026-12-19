@@ -5,7 +5,8 @@ Tableau Public cannot connect to PostgreSQL, so the workbook reads the CSVs in
 file path, so it is not committed):
 
 ```sh
-python3 scripts/make_tableau_workbook.py   # writes "dashboard/Texas Grid Watch.twb"
+.venv/bin/pip install tableauhyperapi   # once
+.venv/bin/python scripts/make_tableau_workbook.py   # builds extracts + "dashboard/Texas Grid Watch.twb"
 open "dashboard/Texas Grid Watch.twb"               # opens in Tableau Public
 ```
 

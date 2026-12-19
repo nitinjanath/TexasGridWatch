@@ -1,6 +1,10 @@
 """Write dashboard/Texas Grid Watch.twb: a Tableau workbook over the CSVs in dashboard/data.
 
-    python3 scripts/make_tableau_workbook.py
+    .venv/bin/python scripts/make_tableau_workbook.py      # needs: pip install tableauhyperapi
+
+Tableau Public only publishes workbooks whose data are extracts, so each CSV is first
+loaded into a Hyper extract (dashboard/extracts/<name>.hyper, table "Extract"."Extract")
+and the workbook connects to those files.
 
 Checked by opening it in Tableau Public 2026.3 (no load errors). Tableau validates the XML
 strictly: no <simple-id>, dashboards need <datasources> and <devicelayouts>, and windows
@@ -15,11 +19,18 @@ columns change; otherwise just refresh the data in Tableau.
 from pathlib import Path
 from xml.sax.saxutils import escape, quoteattr
 
+from tableauhyperapi import (Connection, CreateMode, HyperProcess, SqlType, TableDefinition,
+                             TableName, Telemetry, escape_string_literal)
+
 REPO = Path(__file__).resolve().parent.parent
 DATA_DIR = REPO / "dashboard" / "data"
+EXTRACT_DIR = REPO / "dashboard" / "extracts"
 OUT = REPO / "dashboard" / "Texas Grid Watch.twb"
 
-# Tableau remote-type codes for text-file connections.
+HYPER_TYPES = {"string": SqlType.text(), "integer": SqlType.big_int(), "real": SqlType.double(),
+               "date": SqlType.date(), "boolean": SqlType.bool()}
+
+# Tableau remote-type codes.
 REMOTE = {"string": 129, "integer": 20, "real": 5, "date": 133, "boolean": 11}
 
 # name -> (file, [(column, datatype, role)])
@@ -58,19 +69,33 @@ def col_type(datatype, role):
     return "ordinal" if datatype in ("integer", "date") else "nominal"
 
 
+def build_extracts():
+    """Load every CSV into its own Hyper extract file."""
+    EXTRACT_DIR.mkdir(parents=True, exist_ok=True)
+    with HyperProcess(telemetry=Telemetry.DO_NOT_SEND_USAGE_DATA_TO_TABLEAU) as hyper:
+        for key, (fname, cols) in SOURCES.items():
+            table = TableDefinition(TableName("Extract", "Extract"),
+                                    [TableDefinition.Column(c, HYPER_TYPES[dt]) for c, dt, _ in cols])
+            with Connection(hyper.endpoint, str(EXTRACT_DIR / f"{key}.hyper"), CreateMode.CREATE_AND_REPLACE) as conn:
+                conn.catalog.create_schema("Extract")
+                conn.catalog.create_table(table)
+                n = conn.execute_command(
+                    f"COPY {table.table_name} FROM {escape_string_literal(str(DATA_DIR / fname))} "
+                    "WITH (format csv, header true, NULL '')")
+            print(f"  extract {key}.hyper: {n} rows")
+
+
 def datasource_xml(key):
     fname, cols = SOURCES[key]
-    table = f"[{fname.replace('.', '#')}]"
-    conn = f"textscan.gw_{key}"
-    cols_xml = "\n".join(
-        f"            <column datatype='{dt}' name='{c}' ordinal='{i}' />" for i, (c, dt, _) in enumerate(cols))
+    conn = f"hyper.gw_{key}"
     meta = "\n".join(f"""          <metadata-record class='column'>
             <remote-name>{c}</remote-name>
             <remote-type>{REMOTE[dt]}</remote-type>
             <local-name>[{c}]</local-name>
-            <parent-name>[{fname}]</parent-name>
+            <parent-name>[Extract]</parent-name>
             <remote-alias>{c}</remote-alias>
             <ordinal>{i}</ordinal>
+            <family>{fname}</family>
             <local-type>{dt}</local-type>
             <aggregation>{'Sum' if role == 'measure' else ('Year' if dt == 'date' else 'Count')}</aggregation>
             <contains-null>true</contains-null>
@@ -78,18 +103,15 @@ def datasource_xml(key):
     col_defs = "\n".join(
         f"      <column datatype='{dt}' name='[{c}]' role='{role}' type='{col_type(dt, role)}' />"
         for c, dt, role in cols)
+    dbname = quoteattr(str(EXTRACT_DIR / f"{key}.hyper"))
     return f"""    <datasource caption='{key}' inline='true' name='{ds_name(key)}' version='18.1'>
       <connection class='federated'>
         <named-connections>
-          <named-connection caption='{fname}' name='{conn}'>
-            <connection class='textscan' directory={quoteattr(str(DATA_DIR))} filename='{fname}' password='' server='' />
+          <named-connection caption='{key}' name='{conn}'>
+            <connection authentication='auth-none' author-locale='en_US' class='hyper' dbname={dbname} default-settings='yes' port='' sslmode='' username='tableau_internal_user' />
           </named-connection>
         </named-connections>
-        <relation connection='{conn}' name='{fname}' table='{table}' type='table'>
-          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
-{cols_xml}
-          </columns>
-        </relation>
+        <relation connection='{conn}' name='Extract' table='[Extract].[Extract]' type='table' />
         <metadata-records>
 {meta}
         </metadata-records>
@@ -300,5 +322,6 @@ xml = f"""<?xml version='1.0' encoding='utf-8' ?>
 missing = [f for f, _ in SOURCES.values() if not (DATA_DIR / f).exists()]
 if missing:
     raise SystemExit(f"missing data files (run Rscript models/R/05_export_tableau.R): {missing}")
+build_extracts()
 OUT.write_text(xml, encoding="utf-8")
 print(f"wrote {OUT.relative_to(REPO)} ({len(xml):,} bytes), data from {DATA_DIR}")
