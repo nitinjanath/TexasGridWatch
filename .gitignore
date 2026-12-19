@@ -19,3 +19,6 @@ outputs/state/
 logs/
 dashboard/*.twb
 dashboard/extracts/
+# Tableau lock/recovery files and Hyper API logs
+*.twbr
+hyperd*.log
