@@ -145,7 +145,8 @@ API:
 | `GET /v1/status` | Drift check |
 | `GET /v1/downloads`, `GET /v1/downloads/{file}.csv` | Out-of-sample history for download |
 
-Schedule it every morning (macOS):
+Schedule it every morning (macOS). Keep the repo outside Desktop/Documents/Downloads:
+macOS blocks background jobs from reading those folders.
 
 ```sh
 sed "s#REPO_PATH#$PWD#g" scripts/com.gridwatch.daily.plist > ~/Library/LaunchAgents/com.gridwatch.daily.plist
@@ -168,6 +169,7 @@ launchctl load ~/Library/LaunchAgents/com.gridwatch.daily.plist
 ```sh
 brew install go postgresql@16 && brew services start postgresql@16
 createdb gridwatch
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt   # dbt
 cp .env.example .env          # add your EIA key (and ERCOT login, once you have one)
 go build -o bin/collector ./cmd/collector
 ./bin/collector migrate
