@@ -17,3 +17,4 @@ dbt/dbt_packages/
 dbt/.user.yml
 outputs/state/
 logs/
+dashboard/*.twb

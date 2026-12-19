@@ -147,3 +147,11 @@ write_csv(latest |> transmute(target_date = format(target_date, "%Y-%m-%d"),
                               risk_level, model_version),
           file.path(out, "latest_forecast.csv"))
 cat("Wrote combined files: history_2023_2026, accuracy_summary, range_coverage, latest_forecast\n")
+
+# Long form of the 2023-2026 history for Tableau line charts (one row per day and series).
+history |>
+  select(date, year, Actual = actual_mw, `Grid Watch` = grid_watch_mw, ERCOT = ercot_mw,
+         `Range low` = range_low_mw, `Range high` = range_high_mw) |>
+  pivot_longer(-c(date, year), names_to = "series", values_to = "peak_mw") |>
+  filter(!is.na(peak_mw)) |>
+  write_csv(file.path(out, "history_long_2023_2026.csv"))
