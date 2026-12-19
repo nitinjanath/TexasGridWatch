@@ -5,8 +5,8 @@ Tableau Public cannot connect to PostgreSQL, so the workbook reads the CSVs in
 file path, so it is not committed):
 
 ```sh
-python3 scripts/make_tableau_workbook.py   # writes dashboard/GridWatch.twb
-open dashboard/GridWatch.twb               # opens in Tableau Public
+python3 scripts/make_tableau_workbook.py   # writes "dashboard/Texas Grid Watch.twb"
+open "dashboard/Texas Grid Watch.twb"               # opens in Tableau Public
 ```
 
 Regenerate the CSVs after re-running the models:

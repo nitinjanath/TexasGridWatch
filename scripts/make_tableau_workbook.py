@@ -1,6 +1,10 @@
-"""Write dashboard/GridWatch.twb: a Tableau workbook over the CSVs in dashboard/data.
+"""Write dashboard/Texas Grid Watch.twb: a Tableau workbook over the CSVs in dashboard/data.
 
     python3 scripts/make_tableau_workbook.py
+
+Checked by opening it in Tableau Public 2026.3 (no load errors). Tableau validates the XML
+strictly: no <simple-id>, dashboards need <datasources> and <devicelayouts>, and windows
+need <cards> or <viewpoints>.
 
 Sheets: forecast vs actual (2023-2026, year filter), average error by type of day,
 80% range coverage, stress-chance calibration, plus a dashboard that puts them together
@@ -8,13 +12,12 @@ with the required disclaimer. Open the file in Tableau Public, check it, then
 File > Save to Tableau Public. Rerun this script after re-exporting the CSVs only if the
 columns change; otherwise just refresh the data in Tableau.
 """
-import uuid
 from pathlib import Path
 from xml.sax.saxutils import escape, quoteattr
 
 REPO = Path(__file__).resolve().parent.parent
 DATA_DIR = REPO / "dashboard" / "data"
-OUT = REPO / "dashboard" / "GridWatch.twb"
+OUT = REPO / "dashboard" / "Texas Grid Watch.twb"
 
 # Tableau remote-type codes for text-file connections.
 REMOTE = {"string": 129, "integer": 20, "real": 5, "date": 133, "boolean": 11}
@@ -144,7 +147,6 @@ def worksheet(name, key, instances, rows, cols, mark, encodings="", filters="", 
         <rows>{rows}</rows>
         <cols>{cols}</cols>
       </table>
-      <simple-id uuid='{{{str(uuid.uuid4()).upper()}}}' />
     </worksheet>"""
 
 
@@ -216,6 +218,9 @@ dashboard = f"""  <dashboards>
     <dashboard name='Texas Grid Watch'>
       <style />
       <size maxheight='1500' maxwidth='1200' minheight='1500' minwidth='1200' sizing-mode='fixed' />
+      <datasources>
+{chr(10).join(f"        <datasource caption='{k}' name='{ds_name(k)}' />" for k in SOURCES)}
+      </datasources>
       <zones>
         <zone h='100000' id='1' type-v2='layout-basic' w='100000' x='0' y='0'>
 {text_zone(2, 1000, 6000, [("Texas Grid Watch", 22, True), (chr(10) + "Day-ahead ERCOT peak demand forecasts, honest ranges and grid-stress risk. Every forecast shown is out of sample.", 11, False)])}
@@ -226,12 +231,49 @@ dashboard = f"""  <dashboards>
 {text_zone(7, 92000, 7000, [(DISCLAIMER, 9, False)])}
         </zone>
       </zones>
-      <simple-id uuid='{{{str(uuid.uuid4()).upper()}}}' />
+      <devicelayouts>
+        <devicelayout name='Tablet'>
+          <size sizing-mode='automatic' />
+        </devicelayout>
+      </devicelayouts>
     </dashboard>
   </dashboards>"""
 
-windows = "\n".join(f"    <window class='worksheet' name={quoteattr(s)} />" for s in SHEETS)
-windows += "\n    <window class='dashboard' maximized='true' name='Texas Grid Watch' />"
+ws_window = """    <window class='worksheet' name={name}>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+    </window>"""
+viewpoints = "\n".join(f"        <viewpoint name={quoteattr(s)}>\n          <zoom type='entire-view' />\n        </viewpoint>"
+                        for s in SHEETS)
+windows = "\n".join(ws_window.format(name=quoteattr(s)) for s in SHEETS)
+windows += f"""
+    <window class='dashboard' maximized='true' name='Texas Grid Watch'>
+      <viewpoints>
+{viewpoints}
+      </viewpoints>
+      <active id='-1' />
+      <device-preview>
+        <device is-portrait='true' name='Generic Phone' type='Phone' />
+      </device-preview>
+    </window>"""
 
 xml = f"""<?xml version='1.0' encoding='utf-8' ?>
 <workbook original-version='18.1' source-build='2026.3.0' source-platform='mac' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
