@@ -1,0 +1,37 @@
+period,group,forecast,days,mae_mw,bias_mw
+2025 test,All days,ERCOT,362,1613,901
+2025 test,All days,Grid Watch,364,2121,197
+2025 test,All days,Same hour last week,364,5731,-157
+2025 test,Top 5% days,Grid Watch,19,1349,-190
+2025 test,Top 5% days,ERCOT,19,1450,1041
+2025 test,Top 5% days,Same hour last week,19,1786,-1648
+2025 test,Normal days,ERCOT,343,1622,894
+2025 test,Normal days,Grid Watch,345,2163,219
+2025 test,Normal days,Same hour last week,345,5948,-75
+2025 test,Spring/fall,ERCOT,153,1465,735
+2025 test,Spring/fall,Grid Watch,153,2404,51
+2025 test,Spring/fall,Same hour last week,153,5787,207
+2025 test,Summer,Grid Watch,122,1733,306
+2025 test,Summer,ERCOT,122,1771,1317
+2025 test,Summer,Same hour last week,122,3726,-192
+2025 test,Winter,ERCOT,87,1653,611
+2025 test,Winter,Grid Watch,89,2166,298
+2025 test,Winter,Same hour last week,89,8383,-736
+2026 holdout,All days,ERCOT,347,1226,311
+2026 holdout,All days,Grid Watch,351,1944,95
+2026 holdout,All days,Same hour last week,351,5699,-53
+2026 holdout,Top 5% days,Grid Watch,19,1280,-418
+2026 holdout,Top 5% days,ERCOT,19,1476,-140
+2026 holdout,Top 5% days,Same hour last week,19,3646,-3125
+2026 holdout,Normal days,ERCOT,328,1212,338
+2026 holdout,Normal days,Grid Watch,332,1982,125
+2026 holdout,Normal days,Same hour last week,332,5816,123
+2026 holdout,Spring/fall,ERCOT,152,1148,120
+2026 holdout,Spring/fall,Grid Watch,153,2030,87
+2026 holdout,Spring/fall,Same hour last week,153,7270,362
+2026 holdout,Summer,ERCOT,119,1451,469
+2026 holdout,Summer,Grid Watch,122,1595,-6
+2026 holdout,Summer,Same hour last week,122,3975,-504
+2026 holdout,Winter,ERCOT,76,1031,448
+2026 holdout,Winter,Grid Watch,76,2330,275
+2026 holdout,Winter,Same hour last week,76,5302,-165

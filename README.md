@@ -18,7 +18,7 @@ range and a chance that the grid will be stressed.
 | `outputs/` | Scored results (CSV) |
 | `scripts/make_holidays.py` | Regenerates `dbt/seeds/holidays.csv` |
 
-| `dashboard/` | CSVs for Tableau Public and a build guide (`dashboard/README.md`) |
+| `dashboard/` | CSVs for Tableau Public and a build guide (`dashboard/README.md`); also feed the web dashboard |
 
 | `cmd/api`, `internal/api` | Go API (read-only JSON + CSV downloads) |
 | `scripts/daily.sh` | The daily run: collect, test, forecast tomorrow, monitor |
@@ -114,8 +114,8 @@ by a model refit on earlier data only (1,069 days, 45 stress days).
 - The GAMs rank risky days much better than the simple version but do not beat it on
   Brier overall. The recent-stress model is best in 2024 and 2025 (the post-shift grid)
   and worse in 2023, which is why it is used for live forecasts.
-- Calibrated up to ~35% (days given 20-35% were stressed 34% of the time); overconfident
-  above that (15 days given 41-53%, 2 stressed). Show high values as "elevated".
+- Calibrated up to ~35% (days given 20-35% were stressed 33% of the time); overconfident
+  above that (16 days given 40-53%, 3 stressed). Show high values as "elevated".
 - 2025 has 3 stress days, too few to judge. At the $1,000 threshold: skill 0.197, AUC 0.84.
 - 2026 (second holdout, 6 stress days): the recent-stress model again beats weather-only
   (Brier skill 0.132 vs 0.069, AUC 0.76).

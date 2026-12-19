@@ -1,0 +1,2 @@
+target_date,issued_at,peak_mw,range_low_mw,range_high_mw,stress_chance,risk_level,model_version
+2026-12-19,2026-12-18T17:16:03-0600,60625,58143,63659,0.0091,Low,gam+xgb-v1@25240c9

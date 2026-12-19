@@ -1,0 +1,13 @@
+period,group,days,coverage_pct,below_pct,above_pct,avg_width_mw
+2025 test,All days,364,80.8,9.6,9.6,7404
+2025 test,Top 5% days,19,89.5,0,10.5,5226
+2025 test,Normal days,345,80.3,10.1,9.6,7524
+2025 test,Spring/fall,153,80.4,9.2,10.5,8120
+2025 test,Summer,122,79.5,10.7,9.8,5767
+2025 test,Winter,89,83.1,9,7.9,8418
+2026 holdout,All days,351,81.2,8.5,10.3,6495
+2026 holdout,Top 5% days,19,84.2,0,15.8,5180
+2026 holdout,Normal days,332,81,9,9.9,6570
+2026 holdout,Spring/fall,153,84.3,6.5,9.2,7074
+2026 holdout,Summer,122,78.7,9.8,11.5,5222
+2026 holdout,Winter,76,78.9,10.5,10.5,7372
