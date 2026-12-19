@@ -3,6 +3,8 @@
 Forecasts tomorrow's peak electricity demand on the ERCOT grid, with an honest
 range and a chance that the grid will be stressed.
 
+**Dashboard:** [Texas Grid Watch on Tableau Public](https://public.tableau.com/app/profile/nitin.janath/viz/TexasGridWatch/TexasGridWatch)
+
 > Grid Watch is an independent project. It is **not affiliated with ERCOT**.
 > Forecasts are estimates and must not be used for emergency or safety decisions.
 
